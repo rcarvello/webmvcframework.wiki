@@ -82,10 +82,10 @@ Instead, if you tried to type
 or also    
 `http://localhost/hello_world/cant_say_hello`  
 
-in both cases, you will obtain an exception, the first about wrong numbers of parameters for the methods _sayHelloMessage_ and the second about the accessing denied of the protected method _cantSayHello_
+in both cases, you will obtain an exception, the first is about the wrong numbers of parameters for the methods _sayHelloMessage_ and the second regards the access denied when try to call from the URL the protected method _cantSayHello_
 
 ## Summary
-This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of Controller classes and public methods and WebMVC let you to execute them as common HTTP requests.
+This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of Controller classes and public methods and WebMVC let you execute them as common HTTP requests.
 
 ## Whats next
 In the next example, we expose how to manage complex content, rather than a simple "Hello World" message. But this is the purpose of the [View](#)
