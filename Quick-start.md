@@ -70,7 +70,13 @@ Your generated content will be:
 
 Instead, if you tried to type
 
-`http://localhost/hello_world/say_hello_message/Mark/`  
+`http://localhost/hello_world/say_hello_message/Mark/John`  or 
+`http://localhost/hello_world/cant_say_hello`  
 
-This example exposes to you how simple is to coding with WebMVC. Just think e compose your application in Controllers and WebMVC let you execute them as URL requests.
-execute it 
+in both cases, you will obtain an exception, the first about wrong numbers of parameter fro the methods _sayHelloMessage_ and the second about the accessing denied of the protected method _cantSayHello_
+
+**Summary**
+This example exposes to you how simple is to start coding with WebMVC. Just think e compose your application in Controllers and WebMVC let you execute them as URL requests.
+
+In the next example, we expose how to manage complex content by introducivìng the View
+
