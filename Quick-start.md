@@ -32,7 +32,7 @@ The only thing you must remember when you need to request the execution of a Con
 This because WebMVC uses a convention over configuration mechanism for object instantiation by avoiding tedious configurations operations.
 
 ## WebMVC and OOP programming
-WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only knowledge requested is about the **OOP programming**.   
+WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only needed knowledge is about the **OOP programming**.   
 For this purpose, next example regards other OOP programming features about classes methods: **Parameters**and **Visibility**.    
 Look and run the code below in which to the previous controller we added a new public method that accepts parameter
 _sayHelloMessage($message)_ and a new protected method _cantSayHello()_:  
