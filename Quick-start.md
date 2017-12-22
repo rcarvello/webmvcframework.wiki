@@ -18,7 +18,7 @@ class HelloWorld extends Controller
 
 Then open your favorite web browser and type the following address   
 
-`http://localhost/hello_world/say_hello`  - [(Run)](https://www.webmvcframework.com/hello_world/say_hello)     
+`http://localhost/hello_world/say_hello`   [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello)     
 
 You should see:  
 
@@ -63,8 +63,8 @@ class HelloWorld extends Controller
 ```
 Then type the following address twice:   
 
-`http://localhost/hello_world/say_hello_message/Mark`   
-`http://localhost/hello_world/say_hello_message/John`  
+`http://localhost/hello_world/say_hello_message/Mark' [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/Mark)   
+`http://localhost/hello_world/say_hello_message/John` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/John)    
 
 Your generated content will be:   
 
