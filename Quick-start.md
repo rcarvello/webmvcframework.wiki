@@ -27,8 +27,8 @@ You should see:
 congratulations you just joined the WebMVC programmer community.
 
 # WebMVC and OOP programming
-WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only knowledge requested is about the **OOP programming**.
-For this purpose, next example regards other OOP programming features about methods: Parameters and Visibility.
+WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only knowledge requested is about the **OOP programming**.   
+For this purpose, next example regards other OOP programming features about classes methods: **Parameters**and **Visibility**.    
 Look and run the code below in which to the previous controller we added a new public method that accepts parameter
 _sayHelloMessage($message)_ and a new protected method _cantSayHello()_:  
 
@@ -73,7 +73,7 @@ Instead, if you tried to type
 or    
 `http://localhost/hello_world/cant_say_hello`  
 
-in both cases, you will obtain an exception, the first about wrong numbers of parameter for the methods _sayHelloMessage_ and the second about the accessing denied of the protected method _cantSayHello_
+in both cases, you will obtain an exception, the first about wrong numbers of parameters for the methods _sayHelloMessage_ and the second about the accessing denied of the protected method _cantSayHello_
 
 # Summary
 This example exposes to you how simple is to start coding with WebMVC. Just think e compose your application in Controllers and WebMVC let you execute them as URL requests.
