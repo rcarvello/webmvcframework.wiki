@@ -82,6 +82,6 @@ in both cases, you will obtain an exception, the first about wrong numbers of pa
 ## Summary
 This example exposes to you how simple is to start coding with WebMVC. Just think e compose your application in Controller classes and WebMVC let you execute them as URL requests.
 
-# Whats next
+## Whats next
 In the next example, we expose how to manage complex content, rather than a simple "Hello World" message. Bu this is the purpose of the [View](#)
 
