@@ -27,8 +27,9 @@ You should see:
 congratulations, you just joined the WebMVC programmers community.  
 
 ## Explaining the example and its execution
-You just code a simple Controller and to execute it you request it from the browser URL by typing its name and method. 
-The only thing you must remember when you request a class from URL is to convert OOP Camel case notation used from the Controller and Method into a URL notation. URL notation maps to lower case Controller and Method and use underscores for separating composite names.  So, you don't need to configure the execution of a particularly Controller but you must use simply this convention. WebMVC uses a convention over configuration mechanism for object instantiation by avoiding tedious configurations operations.
+We just coded a simple Controller and to execute it we requested it from the browser URL by typing its name and method. 
+The only thing you must remember when you need to request the execution of a Controller from URL is to convert the OOP Camel case notation used for the Controller and Method into a URL notation. The URL notation maps to lower case Controller and Method and use underscores for separating composite names. So, you don't need to configure the execution of a particularly Controller but you must use simply this convention.   
+This because WebMVC uses a convention over configuration mechanism for object instantiation by avoiding tedious configurations operations.
 
 ## WebMVC and OOP programming
 WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only knowledge requested is about the **OOP programming**.   
