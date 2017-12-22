@@ -24,9 +24,13 @@ You should see:
 
 **Hello World**
 
-congratulations you just joined the WebMVC programmer community.
+congratulations you just joined the WebMVC programmer community.  
 
-# WebMVC and OOP programming
+## Explaining the example and its execution
+You just code a simple Controller and to execute it you request it from the browser URL by typing its name and method. 
+The only thing you must remember when you request a class from URL is to convert OOP Camel case notation used from the Controller and Method into a URL notation. URL notation maps to lower case Controller and Method and use underscores for separating composite names.  So, you don't need to configure the execution of a particularly Controller but you must use simply this convention. WebMVC uses a convention over configuration mechanism for object instantiation by avoiding tedious configurations operations.
+
+## WebMVC and OOP programming
 WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only knowledge requested is about the **OOP programming**.   
 For this purpose, next example regards other OOP programming features about classes methods: **Parameters**and **Visibility**.    
 Look and run the code below in which to the previous controller we added a new public method that accepts parameter
@@ -75,8 +79,8 @@ or
 
 in both cases, you will obtain an exception, the first about wrong numbers of parameters for the methods _sayHelloMessage_ and the second about the accessing denied of the protected method _cantSayHello_
 
-# Summary
-This example exposes to you how simple is to start coding with WebMVC. Just think e compose your application in Controllers and WebMVC let you execute them as URL requests.
+## Summary
+This example exposes to you how simple is to start coding with WebMVC. Just think e compose your application in Controller classes and WebMVC let you execute them as URL requests.
 
 # Whats next
 In the next example, we expose how to manage complex content, rather than a simple "Hello World" message. Bu this is the purpose of the [View](#)
