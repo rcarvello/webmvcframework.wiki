@@ -26,6 +26,8 @@ You should see:
 
 congratulations you just joined the WebMVC programmer community.
 
+WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. 
+
 If you want to generate content dynamically add a new method to the previous example as follow;
 ```php
 <?php
@@ -57,3 +59,5 @@ Your generated content will be:
 **Hello Mark**   
 **Hello John**   
 
+This example exposes to you how simple is to coding with WebMVC. Just think e compose your application in Controllers and WebMVC let you execute them as URL requests.
+execute it 
