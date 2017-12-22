@@ -63,7 +63,7 @@ class HelloWorld extends Controller
 ```
 Then type the following address twice:   
 
-`http://localhost/hello_world/say_hello_message/Mark' [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/Mark)   
+`http://localhost/hello_world/say_hello_message/Mark` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/Mark)   
  
 `http://localhost/hello_world/say_hello_message/John` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/John)   
   
