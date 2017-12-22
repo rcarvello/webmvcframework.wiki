@@ -1,5 +1,6 @@
 
-Coding and running your first example is extremly simple. Just write and save the following **HelloWorld.php** into **controllers** folder:  
+Coding and running your first example is extremly simple!   
+Just write and save the following **HelloWorld.php** into **controllers** folder:  
 
 ```php
 <?php
