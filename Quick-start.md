@@ -28,8 +28,8 @@ congratulations, you just joined the WebMVC programmers community.
 
 ## Explaining the example and its execution
 We just coded a simple Controller and to execute it we requested it from the browser URL by typing its name and method. 
-The only thing you must remember when you need to request the execution of a Controller from URL is to convert the OOP Camel case notation used for the Controller and Method into a URL notation. The URL notation maps to lower case Controller and Method and use underscores for separating composite names. So, you don't need to configure the execution of a particularly Controller but you must use simply this convention.   
-This because WebMVC uses a convention over configuration mechanism for object instantiation by avoiding tedious configurations operations.
+The only thing you must remember when you need to request the execution of a Controller from URL is to convert the OOP Camel case notation used for the Controller and Method into a URL notation. The URL notation maps to lower case Controller and Method names by separating them with a slash. It also uses underscores for separating composite names.   
+So, you don't need to configure the execution of a particularly Controller but you must use simply this convention by typing it into browser URL. This because WebMVC uses a convention over configuration mechanism for object instantiation by avoiding tedious configurations operations.
 
 ## WebMVC and OOP programming
 WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only needed knowledge is about the **OOP programming**.   
@@ -73,10 +73,12 @@ Your generated content will be:
 **Hello Mark**   
 **Hello John**   
 
+You can note we request the execution of a method _sayHelloMessage_ and for specifying its parameter we simply type its value into the URL by using a slash after the requested method name. This is the global role for passing one or multiple parameters to a method: simply specify the corresponding values into URL and separate them with slashes. Take care of passing the exact numbers of values that a method requires as input parameters.  
+ 
 Instead, if you tried to type
 
 `http://localhost/hello_world/say_hello_message/Mark/John`   
-or    
+or also    
 `http://localhost/hello_world/cant_say_hello`  
 
 in both cases, you will obtain an exception, the first about wrong numbers of parameters for the methods _sayHelloMessage_ and the second about the accessing denied of the protected method _cantSayHello_
