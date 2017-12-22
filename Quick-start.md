@@ -26,9 +26,12 @@ You should see:
 
 congratulations you just joined the WebMVC programmer community.
 
-WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. 
+WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only knowledge requested is about the OOP programming.
 
-If you want to generate content dynamically add a new method to the previous example as follow;
+For this purpose, next example regards other OOP programming features about methods: Parameters and Visibility.
+Look and run the code below in which to the previous controller we added a new public method that accepts parameter
+_sayHelloMessage($message)_ and a new protected method _cantSayHello()_:  
+
 ```php
 <?php
 namespace controllers;
@@ -43,9 +46,14 @@ class HelloWorld extends Controller
         echo "Hello world";
     }
 	
-	public function sayHelloMessage($message)
+    public function sayHelloMessage($message)
     {
         echo "Hello $message";
+    }
+
+    protected function cantSayHello()
+    {
+        echo "This method cannot be called from Url";
     }
 }
 ```
@@ -58,6 +66,11 @@ Your generated content will be:
 
 **Hello Mark**   
 **Hello John**   
+
+
+Instead, if you tried to type
+
+`http://localhost/hello_world/say_hello_message/Mark/`  
 
 This example exposes to you how simple is to coding with WebMVC. Just think e compose your application in Controllers and WebMVC let you execute them as URL requests.
 execute it 
