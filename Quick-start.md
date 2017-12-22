@@ -32,7 +32,7 @@ We just coded a simple Controller and to execute it we requested it from the bro
 The only thing you must remember when you need to request the execution of a Controller from URL is to convert the OOP Camel case notation used for the Controller and Method into a URL notation. The URL notation maps to lower case Controller and Method names by separating them with a slash. It also uses underscores for separating composite names.   
 So, you don't need to configure the execution of a particularly Controller but simply you must use URL notation by typing it into browser URL and execute it. This because WebMVC uses a "_convention over configuration_" mechanism for object instantiation by avoiding tedious configurations operations.
 
-## WebMVC and OOP programming
+## Insights: WebMVC and OOP programming
 WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only needed knowledge is about the **OOP programming**.   
 For this purpose, next example regards other conjunction of WebMVC and the OOP programming. Specifically, it is about Controller methods **Parameters** and Controller methods **Visibility**.    
 Look and run the code below in which to the previous controller we added a new public method that accepts parameter
