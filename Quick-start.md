@@ -24,7 +24,7 @@ You should see:
 
 **Hello World**
 
-congratulations you just joined the WebMVC programmer community.  
+congratulations, you just joined the WebMVC programmers community.  
 
 ## Explaining the example and its execution
 You just code a simple Controller and to execute it you request it from the browser URL by typing its name and method. 
