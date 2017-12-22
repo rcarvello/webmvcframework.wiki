@@ -33,7 +33,7 @@ The only thing you must remember when you need to request the execution of a Con
 So, you don't need to configure the execution of a particularly Controller but simply you must use URL notation by typing it into browser URL and execute it. This because WebMVC uses a "_convention over configuration_" mechanism for object instantiation by avoiding tedious configurations operations.
 
 ## Insights: WebMVC and OOP programming
-WebMVC wants from you to codes a Controller that must extend the framework\Controller. Then just add public methods inside it to implementing your application logic ready to be executed. The only needed knowledge is about the **OOP programming**.   
+WebMVC requires you codes a Controller that must extend the framework\Controller. Then just by adding public methods inside it, you will be able to implement the application logic ready to be executed. The only knowledge you need is about the **OOP programming**.   
 For this purpose, next example regards other conjunction of WebMVC and the OOP programming. Specifically, it is about Controller methods **Parameters** and Controller methods **Visibility**.    
 Look and run the code below in which to the previous controller we added a new public method that accepts parameter
 _sayHelloMessage($message)_ and a new protected method _cantSayHello()_:  
