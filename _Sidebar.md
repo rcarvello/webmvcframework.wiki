@@ -1,4 +1,5 @@
 1. [Introduction](#)
 2. [Installation](#)
-   1. [First example](#)
-3. [Quick start](https://github.com/rcarvello/webmvcframework/wiki/Quick-start)
+   1. [Software requiremsnts](#)
+   2. [Configuration](#) 
+3. [First example](https://github.com/rcarvello/webmvcframework/wiki/Quick-start)
