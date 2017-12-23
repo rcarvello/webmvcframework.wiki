@@ -1,4 +1,4 @@
-1. [Introduction](https://github.com/rcarvello/webmvcframework/wiki/Introduction)
+1. [Home](https://github.com/rcarvello/webmvcframework/wiki/Home)
 2. [Installation](#)
    1. [Software requiremsnts](#)
    2. [Configuration](#) 
