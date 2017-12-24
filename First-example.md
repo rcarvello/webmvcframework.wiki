@@ -17,7 +17,7 @@ class HelloWorld extends Controller
 }
 ```
 
-Then open your favorite web browser and type the following address   
+Then open your favorite web browser and type the following address:     
 
 `http://localhost/hello_world/say_hello` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello)   
   
