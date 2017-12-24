@@ -25,15 +25,15 @@ You should see:
 
 **Hello World**
 
-congratulations, you just joined the WebMVC developer's community.  
+Congratulations, you have executed your first example using WebMVC!
 
-## Explaining the example and its execution
-We just coded a simple Controller `HelloWord` and to execute it we requested it from the browser URL by typing its name and method. 
-The only thing you must remember when you need to request the execution of a Controller from URL is to convert the OOP Camel case notation used for the Controller and Method names into a URL notation for specifying HTTP request. The URL 
-notation used by WebMVC requires typing the HTTP request by specifying the Controller and Method names in lower case and by separating them with a slash. It also requires an underscore for separating the occurrence of composite names into Controller or methods. Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation in order to avoid tedious operations of configuration for running the controllers.
+## Explanation how to code and execute WebMVC Controller
+WebMVC requires you code a custom Controller for implementing application logic. To do this you must create a PHP Class that extends the framework\Controller and you save it under the controllers directory. In the `HelloWorld`example, in fact, we coded a simple Controller `HelloWord` under `controllers`. Then we ran it by requesting it from browser URL simply by typing its name and method by using the **WebMVC request notation**. This notation is very intuitive because it mirrors the CamelCase notation used in the construction of the Controller and its methods. It simply consists of typing the HTTP request by specifying the Controller and Method names in lower case by separating them with a slash. It also requires an underscore for separating when an eventual occurrence of composite names for the Controller or for methods names. That's it all.    
+Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation in order to avoid tedious operations of configuration for running the controllers.
+
+WebMVC requires you code a custom Controller. To do this create a PHP Class that extends the framework\Controller and save it into the directory controllers. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**.  
 
 ## Insights about example: WebMVC and OOP programming
-WebMVC requires you code a custom Controller. To do this create a PHP Class that extends the framework\Controller and save it into the directory controllers. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**.  
 For this purpose, the next example will show you other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of Controller methods.    
 Look and run the code below in which to the previous example we added:  
 * a new public method that accepts parameter: `sayHelloMessage($message)` 
