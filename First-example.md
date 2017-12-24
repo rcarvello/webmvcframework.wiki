@@ -27,12 +27,12 @@ You should see:
 
 Congratulations, you have executed your first example using WebMVC!
 
-## Explanation:  How to code and execute a WebMVC Controller
+## Explanation: How to code and execute a WebMVC Controller
 WebMVC requires you code a custom Controller for implementing application logic. To do this you must create a PHP Class that extends the framework\Controller and you save it under the controllers directory. In the previous example, in fact, we coded a simple Controller `HelloWorld` under `controllers`. Then we ran it by requesting it from browser URL simply by typing its name and method by using the **WebMVC request notation**. This notation is very intuitive because it mirrors the CamelCase notation used in the construction of the Controller and its methods. It simply consists of typing the HTTP request by specifying the Controller and Method names in lower case by separating them with a slash. It also requires an underscore for separating when an eventual occurrence of composite names for the Controller or for methods names. That's it all.    
 Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation in order to avoid tedious operations of configuration for running the controllers.
 
-## Insights about example: WebMVC and OOP programming
-WebMVC requires you code a custom Controller. To do this create a common PHP Class that extends the framework\Controller and save it into the directory controllers. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**.  
+## Insights: WebMVC and OOP programming
+WebMVC requires you code a custom Controller. To do this create a common PHP Class that extends the abstract framework\Controller class and save it into the directory controllers. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**.  
 For this purpose, the next example will show you other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of Controller methods.    
 Look and run the code below in which to the previous example we added:  
 * a new public method that accepts parameter: `sayHelloMessage($message)` 
