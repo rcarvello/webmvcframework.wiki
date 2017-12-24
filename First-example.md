@@ -33,11 +33,11 @@ The only thing you must remember when you need to request the execution of a Con
 notation used by WebMVC requires typing the HTTP request in lower case the Controller and Method names by separating them with a slash. It also requires an underscore for separating the occurrence of composite names. Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation in order to avoid tedious operations of configuration for running the controllers.
 
 ## Insights about example: WebMVC and OOP programming
-WebMVC requires you code a custom Controller that must extend the framework\Controller. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**.  
-For this purpose, the next example other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of a Controller method.    
+WebMVC requires you code a custom Controller. To do this create a PHP Class that extends the framework\Controller and save it into the directory controllers. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**.  
+For this purpose, the next example will show you other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of Controller methods.    
 Look and run the code below in which to the previous example we added:  
-* a new public method that accepts parameter `sayHelloMessage($message)` 
-* a new protected method `cantSayHello()`:  
+* a new public method that accepts parameter: `sayHelloMessage($message)` 
+* a new protected method: `cantSayHello()`:  
 
 ```php
 <?php
