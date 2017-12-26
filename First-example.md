@@ -16,8 +16,7 @@ class HelloWorld extends Controller
     }
 }
 ```
-
-Then open your favorite web browser and type the following address:     
+At this point, the only thing we have to understand is how to instantiate a controller and execute the method. Then open your favorite web browser and type the following address:     
 
 `http://localhost/hello_world/say_hello` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello)   
   
@@ -25,15 +24,14 @@ You should see:
 
 **Hello World**
 
-Congratulations, you have executed your first example using WebMVC!
+Congratulations, you have just developed and executed your first example using WebMVC!
 
 ## Explanation: How to code and execute a WebMVC Controller
-WebMVC requires you code a custom Controller for implementing application logic. In general, a controller has the responsibility to handle the logic and the control flow of a software application. To do this you must create a PHP Class that extends the `framework\Controller` and you save it under the `controllers` directory. In the previous example, in fact, we coded a simple Controller `HelloWorld` under `controllers`. Then we ran it by requesting it from browser URL simply by typing its name and its `sayHello`method by using the **WebMVC notation for URL requests**. This notation is very intuitive because it mirrors the CamelCase notation used when coding classes and method. It simply consists of typing the HTTP request by specifying both the Controller and its method name to execute in lower case and by separating them with a slash. It also requires an underscore for separating an eventual occurrence of composite names for the controller or for methods names. That's it all.    
+WebMVC requires you code a custom Controller for implementing application logic. In general, a controller has the responsibility to handle the logic and the control flow of a software application. To do this you must create a PHP Class that extends the `framework\Controller` and you save it under the `controllers` directory. In the previous example, in fact, we coded a simple Controller `HelloWorld` under `controllers`. Then we ran it by requesting it from browser URL simply by typing its name and its `sayHello`method by using a **WebMVC convention** for typing the URL request. This notation is very intuitive because it mirrors the CamelCase notation used when coding classes and method. It simply consists of typing the HTTP request by specifying both the Controller and its method name to execute in lower case and by separating them with a slash. It also requires an underscore for separating an eventual occurrence of composite names for the controller or for methods names. That's it all.    
 Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation and method invocation in order to avoid tedious operations of configuration for running the controllers.
 
 ## Insights: WebMVC and OOP programming
-WebMVC requires you code a custom Controller. To do this create a common PHP Class that extends the abstract framework\Controller class and save it into the directory controllers. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**.  
-For this purpose, the next example will show you other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of Controller methods.    
+As you can see in the example to create a Controller you must create a common PHP Class that extends the abstract framework\Controller class and save it into the directory controllers. Then just by adding public methods inside it, you will be able to implement some application logic ready to be executed. The only knowledge you need right now is about the **OOP programming**. For this purpose, the next example will show you other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of Controller methods.    
 Look and run the code below in which to the previous example we added:  
 * a new public method that accepts parameter: `sayHelloMessage($message)` 
 * a new protected method: `cantSayHello()`:  
@@ -74,7 +72,7 @@ The output will be:
 **Hello Mark**   
 **Hello John**   
 
-As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value for its single parameter we simply typed its value into the URL and used a slash after the requested method name. This is the **WebMVC request convention** for passing one or multiple values to a method parameters through URL. In other words, simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown.
+As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` o `John` for its single parameter `$message` we simply typed its value into the URL and used a slash after the requested method name `say_hello_message`. This is the **WebMVC convention** for passing one or multiple values to a method parameters through URL. In other words, simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown.
  
 Instead, if you try to type
 
