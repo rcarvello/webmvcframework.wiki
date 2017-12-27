@@ -72,7 +72,7 @@ The output will be:
 **Hello Mark**   
 **Hello John**   
 
-As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` o `John` for its single parameter `$message` we simply typed its value into the URL and used a slash after the requested method name `say_hello_message`. This is the **WebMVC convention** for passing one or multiple values to a method parameters through URL. In other words, simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown.
+As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` (or `John`) for its single parameter `$message` we simply typed its value into the URL. We also used a slash for separating the requested method name `say_hello_message` and the value for its parameter.  This is the **WebMVC convention** for passing one, or also multiple, values to a method parameters through URL. In other words, simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown. You further note that the requested method is defined as public. We will discuss this aspect later
  
 Instead, if you try to type
 
@@ -80,10 +80,10 @@ Instead, if you try to type
 or also    
 `http://localhost/hello_world/cant_say_hello`  
 
-in both cases, you will obtain an exception, the first is about the wrong numbers of parameters for the methods `sayHelloMessage`and the second regards the access denied when try to call from the URL the protected method `cantSayHello`
+By running this requests, in both cases, you will obtain an exception. The first exception is about the wrong numbers of values for the parameters designed in the method `sayHelloMessage`and the second one regards the access denied when try to call from the URL a protected method like `cantSayHello`.
 
 ## Summary
-This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests.
+This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests.
 
 ## Whats next
 In the next example, we expose how to manage complex content, occurring frequently in a web application, rather than a simple "Hello World" message shown in this example. But this is the purpose of the [View](#)
