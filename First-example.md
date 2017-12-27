@@ -86,5 +86,5 @@ By running this requests, in both cases, you will obtain an exception. The first
 This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests.
 
 ## Whats next
-In the next example, we expose how to manage complex content, occurring frequently in a web application, rather than a simple "Hello World" message shown in this example. But this is the purpose of the [View](#)
+In the next example, we expose how to manage complex content, can frequently occurring in a web application, rather than a simple "Hello World" message shown in this example. But this is the purpose of the [View](#) we are going to discuss from now..
 
