@@ -20,7 +20,7 @@ The figure below show you the path for **HelloWorld.php**
 
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/controller.png)
 
-At this point, the only thing we have to understand is how to instantiate a controller and execute the method. Then open your favorite web browser and type the following address:     
+At this point, the only thing we have to understand is how to instantiate the `HelloWorld` Controller and execute its `sayHello` method. Just open your favorite web browser and type the following address:     
 
 `http://localhost/hello_world/say_hello` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello)   
   
