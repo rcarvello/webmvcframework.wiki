@@ -1,4 +1,4 @@
-The View layer has the prior responsibility to manage and show data in graphical structures like HTML page. 
+The View layer has the prior responsability to manage and show data in graphical structures like HTML page. 
 With WebMVC, this responsibility is designed by making:
 * a template file containing the HTML design of the page you want to be shown
 * a View class for its management and for establishing a link with the Controller class
