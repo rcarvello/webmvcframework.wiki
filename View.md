@@ -1,12 +1,9 @@
-The View layer has the prior responsability to manage and show data in graphical structures like HTML page. 
-With WebMVC, this responsibility is designed by making:
-* a template file containing the HTML design of the page you want to be shown
-* a View class for its management and for establishing a link with the Controller class
+The View layer has the prior responsibility to manage and show data in graphical structures like HTML page. 
+With WebMVC, this responsibility is designed by:
+* making a template file containing the HTML design of the page you want to be shown
+* using the View of WebMVC of for its management and for establishing a link with the Controller 
   
-So, to code and run the previous example `HelloWorld` but having the need to show an HTML page rather than a simple message you must create two new files: 
-* **templates\hello_word.html.tpl**  the template containing the HTML to show
-* **views\HelloWorld.php** the custom View to handle the template.  
-
+So, to code and run the previous example `HelloWorld` but having the need to show an HTML page rather than a simple message you must create a new file  **templates\hello_word.html.tpl**  containing the HTML and then manage it with the concrete **frameworks\View.php** provided by WebMVC.    
 You also need to apply few changes to the controller of the previous example  **controllers\HelloWorld.php** to enabling it to cooperate with the new View.
 
 Below the code regarding template, view, and controller for the new version of HelloWorld:
