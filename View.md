@@ -61,7 +61,7 @@ use views\HelloWorld as HelloWorldView;
 class HelloWorld extends Controller
 {  
     /**
-    * Overridding framework\Controller __construct($tplName = null) for having 
+    * Overridding framework\Controller __construct for having 
     * the ability to set the View managed by the Controller.
     */
     public function __construct() {   
