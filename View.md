@@ -52,7 +52,7 @@ class HelloWorld extends Controller
         parent::__construct($this->view);
     }
     
-    // All the code above is the same of the previous controllers\HelloWorld without any changes
+    // All the code above is the same of the previous controllers\HelloWorld with no changes
 
     public function sayHello()
     {
