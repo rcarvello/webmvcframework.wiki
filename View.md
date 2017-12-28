@@ -75,7 +75,22 @@ class HelloWorld extends Controller
         // manage the View.
         parent::__construct($this->view);
     }
+    
+    // All the code above is the same of the previous HelloWorld
+    public function sayHello()
+    {
+        echo "Hello world";
+    }
+	
+    public function sayHelloMessage($message)
+    {
+        echo "Hello $message";
+    }
 
+    protected function cantSayHello()
+    {
+        echo "This method cannot be called from Url";
+    }
 
 }
 ```
