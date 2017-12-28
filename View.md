@@ -36,8 +36,8 @@ class HelloWorld extends Controller
     * Overridding framework\Controller __construct for having 
     * the ability to set the View instance managed by the Controller.
     */
-    public function __construct() {  
-        
+    public function __construct() 
+    {       
         // First create a reference to the file templates/hello_world.html.tpl 
         // containing the HTML (by omitting path and file extension ".html.tpl.").
         $tplName = "hello_world";
@@ -72,7 +72,7 @@ class HelloWorld extends Controller
 }
 ```
 
-// TO REFACTOR
+// TOdo REFACTOR
 
 To create a custom View you have to:
 * Create an HTML static design into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like HTML, JavaScript or CSS code. This is a constraint specially designed in WebMVC to avoid mixing between server-side and client-side technologies within a single source code file
