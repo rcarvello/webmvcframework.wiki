@@ -15,7 +15,7 @@ The new file **templates\hello_word.html.tpl** containing the HTML to be shown
         <title>Hello World</title>
     </head>
     <body>
-        <p>Hello World!</p>
+       <p>Hello World (now from an HTML Page)</p>
     </body>
 </html>
 ```
@@ -34,7 +34,7 @@ class HelloWorld extends Controller
 {  
     /**
     * Overridding framework\Controller __construct for having 
-    * the ability to set the View instance managed by the Controller.
+    * the ability to create and link a View object to manage.
     */
     public function __construct() 
     {       
