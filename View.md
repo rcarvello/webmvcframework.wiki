@@ -9,9 +9,9 @@ So, to code and run the previous example `HelloWorld` but having the need to sho
 
 You also need to apply few changes to the controller of the previous example  **controllers\HelloWorld.php** to enabling it to cooperate with the new View.
 
-Below the code regarding template, view, and controller for the new version of HelloWorld
+Below the code regarding template, view, and controller for the new version of HelloWorld:
 
-The new file **templates\hello_word.html.tpl** containing the HTML to be shown
+1. The new file **templates\hello_word.html.tpl** containing the HTML to be shown
 ```html
 <html>
     <head>
@@ -22,7 +22,7 @@ The new file **templates\hello_word.html.tpl** containing the HTML to be shown
     </body>
 </html>
 ```
-The new file **views\HelloWorld.php** needed for handling templates\hello_word.html.tpl
+2. The new file **views\HelloWorld.php** needed for handling templates\hello_word.html.tpl
 ```php
 <?php
 namespace views;
@@ -32,10 +32,8 @@ use framework\View;
 class HelloWorld extends View
 {
     /**
-    * Overridding framework\View __construct($tplName = null) for having 
-    * the ability to set the HTML template.
-    *
-    * @param string|null $tplName The html template containing the design.
+    * Overridding framework\View __construct for having 
+    * the ability to set the HTML template of the page.
     */
     public function __construct()
     {
@@ -50,7 +48,7 @@ class HelloWorld extends View
         parent::__construct($tplName);
     }
  ```   
-The previous **controllers\HelloWorld.php** we modified for the management of views\HelloWorld.php
+3. The previous **controllers\HelloWorld.php** we modified for the management of views\HelloWorld.php
 
 ```php
 <?php
@@ -77,6 +75,7 @@ class HelloWorld extends Controller
     }
     
     // All the code above is the same of the previous HelloWorld
+
     public function sayHello()
     {
         echo "Hello world";
