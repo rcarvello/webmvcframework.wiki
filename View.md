@@ -1,12 +1,12 @@
 The View layer has the prior responsibility to manage and show data in graphical structures like HTML page. 
 With WebMVC, this responsibility is designed by:
-* making a template file containing the HTML design of the page you want to be shown
-* using the View provided by WebMVC of for its management and for establishing a link with the concrete Controller 
+* making a custom template file containing the HTML design of the page you want to be shown
+* using the concrete framework\View class provided by WebMVC for its management
   
 So, to code and run the previous example `HelloWorld` but having the need to show an HTML page rather than a simple message you must create a new file  **templates\hello_word.html.tpl**  containing the HTML and then manage it with the concrete **frameworks\View.php** provided by the framework.    
 You also need to apply few changes to the controller **controllers\HelloWorld.php**  of the previous example to enabling the cooperations between Controller and View.
 
-Below the code regarding template for the new version of HelloWorld:
+Below the code new version of HelloWorld in which we also added few lines of comments for better understanding the necessary steps:
 
 The new file **templates\hello_word.html.tpl** containing the HTML to be shown
 ```html
@@ -20,7 +20,7 @@ The new file **templates\hello_word.html.tpl** containing the HTML to be shown
 </html>
 ```
 
-The previous **controllers\HelloWorld.php** we modified for the management of the View
+The previous **controllers\HelloWorld.php** we need to modify for allowing it to use and manage a framework\View object
 
 ```php
 <?php
@@ -42,13 +42,13 @@ class HelloWorld extends Controller
         // path and file extension ".html.tpl.").
         $tplName = "hello_world";
  
-        // Then setting its view with a new instance of framework\View but with
-        // the custom template previouslly defined 
+        // Then set its view with a new object of framework\View (instatiated
+        // with the custom template previouslly defined)
         $this->view = new View($tplName);  
 
         // Finally we call the parent framework\Controller __construct by passing 
         // its view. So we are able to inherit the WebMVC Controller standard behavior, 
-        // that is to link and manage the View.
+        // (that is to link and manage the View).
         parent::__construct($this->view);
     }
     
