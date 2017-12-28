@@ -32,21 +32,53 @@ use framework\View;
 class HelloWorld extends View
 {
     /**
-    * Overriding framework\View __construct($tplName = null) for having the ability to set the HTML template.
+    * Overriding framework\View __construct($tplName = null) for having 
+    * the ability to set the HTML template.
     *
-    * @param string|null $tplName The html template containing the static design.
+    * @param string|null $tplName The html template containing the design.
     */
-    public function __construct($tplName = null)
+    public function __construct()
     {
    
-        // Reference to templates/hello_world.html.tpl by ommitting path and file extension ".html.tpl."
+        // Reference to templates/hello_world.html.tpl by ommitting 
+        // path and file extension ".html.tpl.".
         $tplName = "/hello_world";
 
-        // Then we call the parent framework\View __construct by passing the template reference.
-        // So we inherit framework\View standard behavior, that is to link and manage the template
+        // Then we call the parent framework\View __construct by passing 
+        // the template reference.So we inherit framework\View standard 
+        // behavior, that is to link and manage the template.
         parent::__construct($tplName);
     }
  ```   
+
+
+```php
+<?php
+
+namespace controllers;
+
+use framework\Controller;
+use views\HelloWorld as HelloWorldView;
+
+class HelloWorld extends Controller
+{  
+    /**
+    * Overriding framework\Controller __construct($tplName = null) for having 
+    * the ability to set the View managed by the Controller.
+    */
+    public function __construct() {   
+        // Set the View attribute provided by framework\Controller 
+        $this->view = new HelloWorldView();  
+
+        // Then we call the parent framework\Controller __construct by passing 
+        // its View, So we inherit its standard behavior, that is to link and 
+        // manage the View.
+        parent::__construct($this->view);
+    }
+
+
+}
+```
 
 // TO REFACTOR
 
