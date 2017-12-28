@@ -32,7 +32,7 @@ use framework\View;
 class HelloWorld extends View
 {
     /**
-    * Overriding framework\View __construct($tplName = null) for having 
+    * Overridding framework\View __construct($tplName = null) for having 
     * the ability to set the HTML template.
     *
     * @param string|null $tplName The html template containing the design.
@@ -63,7 +63,7 @@ use views\HelloWorld as HelloWorldView;
 class HelloWorld extends Controller
 {  
     /**
-    * Overriding framework\Controller __construct($tplName = null) for having 
+    * Overridding framework\Controller __construct($tplName = null) for having 
     * the ability to set the View managed by the Controller.
     */
     public function __construct() {   
