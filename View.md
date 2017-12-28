@@ -5,7 +5,7 @@ With WebMVC, this responsibility is designed by making:
   
 So, to code and run the previous example `HelloWorld` but having the need to show an HTML page rather than a simple message you must create two new files: 
 * **templates\hello_word.html.tpl**  the template containing the HTML to show
-* **views\HelloWorld.php** the concrete View to handle the template.  
+* **views\HelloWorld.php** the custom View to handle the template.  
 
 You also need to apply few changes to the controller of the previous example  **controllers\HelloWorld.php** to enabling it to cooperate with the new View.
 
