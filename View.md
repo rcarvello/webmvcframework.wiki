@@ -38,8 +38,8 @@ class HelloWorld extends Controller
     */
     public function __construct() {  
         
-        // First create a reference to templates/hello_world.html.tpl (by omitting 
-        // path and file extension ".html.tpl.").
+        // First create a reference to the file templates/hello_world.html.tpl 
+        // containing the HTML (by omitting path and file extension ".html.tpl.").
         $tplName = "hello_world";
  
         // Then set its view with a new object of framework\View (instatiated
