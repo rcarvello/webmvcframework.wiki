@@ -33,7 +33,7 @@ use framework\View;
 class HelloWorld extends Controller
 {  
     /**
-    * Overridding framework\Controller __construct for having 
+    * Overriding framework\Controller __construct for having 
     * the ability to create and link a View object to manage.
     */
     public function __construct() 
@@ -73,12 +73,13 @@ class HelloWorld extends Controller
 }
 ```
 
-// TOdo REFACTOR
+Now run the controller by typing the following address into your web browser:
 
-To create a custom View you have to:
-* Create an HTML static design into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like HTML, JavaScript or CSS code. This is a constraint specially designed in WebMVC to avoid mixing between server-side and client-side technologies within a single source code file
-* Create a new PHP file containing the custom View class inside the _views_ directory 
-* The created custom View must extend the _framework\View_ base class
+`http://localhost/hello_world`   
 
-In order to render out the static HTML design of a Template, WebMVC let you design a custom View class, that extends `framework\View`,  and that will be responsible for managing the template file and producing the output inside the browser.  
-See the code organization of the Controller, View, and Template shown in the figure below.
+You should see:   
+**Hello World**
+
+## Explanation: Controller, View and Template cooperation 
+We create an HTML static design into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like HTML, JavaScript or CSS code. This is a constraint specially designed in WebMVC to avoid mixing between server-side and client-side technologies within a single source code file.
+Then, in order to manage and render out the static HTML design of  `templates\hello_world.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. Finally, as shown in the code, you can automatically use it inside `controllers\HelloWorld.php` by overriding the __construct of the abstract framework\Controller. This practice gives you the ability to automatically produce the output simply by instantiating the controller without the need of invoking any of its methods (we intentionally put inside the Controller with no change from its previous version). 
