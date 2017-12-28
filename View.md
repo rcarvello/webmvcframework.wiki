@@ -7,7 +7,46 @@ So, to code and run the previous example `HelloWorld` but having the need to sho
 * **templates\hello_word.html.tpl**  the template containing the HTML to show
 * **views\HelloWorld.php** the concrete View to handle the template.  
 
-You need also to apply few modifications to the controller of the previous example  **controllers\HelloWorld.php** to enabling it to cooperate with the new files.
+You also need to apply few changes to the controller of the previous example  **controllers\HelloWorld.php** to enabling it to cooperate with the new View.
+
+Below the code regarding template, view, and controller for the new version of HelloWorld
+
+file **templates\hello_word.html.tpl**
+```html
+<html>
+    <head>
+        <title>Hello World</title>
+    </head>
+    <body>
+        <p>Hello World!</p>
+    </body>
+</html>
+```
+file **views\HelloWorld.php** 
+```php
+<?php
+namespace views;
+
+use framework\View;
+
+class HelloWorld extends View
+{
+    /**
+    * Overriding framework\View __construct($tplName = null) for having the ability to set the HTML template.
+    *
+    * @param string|null $tplName The html template containing the static design.
+    */
+    public function __construct($tplName = null)
+    {
+   
+        // Reference to templates/hello_world.html.tpl by ommitting path and file extension ".html.tpl."
+        $tplName = "/hello_world";
+
+        // Then we call the parent framework\View __construct by passing the template reference.
+        // So we inherit framework\View standard behavior, that is to link and manage the template
+        parent::__construct($tplName);
+    }
+ ```   
 
 // TO REFACTOR
 
