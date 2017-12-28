@@ -11,7 +11,7 @@ You also need to apply few changes to the controller of the previous example  **
 
 Below the code regarding template, view, and controller for the new version of HelloWorld
 
-file **templates\hello_word.html.tpl**
+The new file **templates\hello_word.html.tpl** containing the HTML to be shown
 ```html
 <html>
     <head>
@@ -22,7 +22,7 @@ file **templates\hello_word.html.tpl**
     </body>
 </html>
 ```
-file **views\HelloWorld.php** 
+The new file **views\HelloWorld.php** needed for handling templates\hello_word.html.tpl
 ```php
 <?php
 namespace views;
@@ -50,7 +50,7 @@ class HelloWorld extends View
         parent::__construct($tplName);
     }
  ```   
-
+The previous **controllers\HelloWorld.php** we modified for the management of views\HelloWorld.php
 
 ```php
 <?php
