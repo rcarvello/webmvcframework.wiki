@@ -20,7 +20,7 @@ The new file **templates\hello_word.html.tpl** containing the HTML to be shown
 </html>
 ```
 
-The previous **controllers\HelloWorld.php** we need to modify for allowing it to use and manage a framework\View object
+The previous **controllers\HelloWorld.php**. We need to modify it for allowing it to use and manage a framework\View object
 
 ```php
 <?php
