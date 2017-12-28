@@ -42,8 +42,8 @@ class HelloWorld extends Controller
         // containing the HTML (by omitting path and file extension ".html.tpl.").
         $tplName = "hello_world";
  
-        // Then set its view with a new object of framework\View (instatiated
-        // with the custom template previouslly defined)
+        // Then set the view attribute with a new object of framework\View. We 
+        // instantiate the object with the custom template previouslly defined.
         $this->view = new View($tplName);  
 
         // Finally we call the parent framework\Controller __construct by passing 
