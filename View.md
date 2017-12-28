@@ -1,14 +1,14 @@
 The View layer has the prior responsibility to manage and show data in graphical structures like HTML page. 
 With WebMVC, this responsibility is designed by:
 * making a template file containing the HTML design of the page you want to be shown
-* using the View of WebMVC of for its management and for establishing a link with the Controller 
+* using the View provided by WebMVC of for its management and for establishing a link with the concrete Controller 
   
-So, to code and run the previous example `HelloWorld` but having the need to show an HTML page rather than a simple message you must create a new file  **templates\hello_word.html.tpl**  containing the HTML and then manage it with the concrete **frameworks\View.php** provided by WebMVC.    
-You also need to apply few changes to the controller of the previous example  **controllers\HelloWorld.php** to enabling it to cooperate with the new View.
+So, to code and run the previous example `HelloWorld` but having the need to show an HTML page rather than a simple message you must create a new file  **templates\hello_word.html.tpl**  containing the HTML and then manage it with the concrete **frameworks\View.php** provided by the framework.    
+You also need to apply few changes to the controller **controllers\HelloWorld.php**  of the previous example to enabling the cooperations between Controller and View.
 
-Below the code regarding template, view, and controller for the new version of HelloWorld:
+Below the code regarding template for the new version of HelloWorld:
 
-1. The new file **templates\hello_word.html.tpl** containing the HTML to be shown
+The new file **templates\hello_word.html.tpl** containing the HTML to be shown
 ```html
 <html>
     <head>
@@ -19,33 +19,8 @@ Below the code regarding template, view, and controller for the new version of H
     </body>
 </html>
 ```
-2. The new file **views\HelloWorld.php** needed for handling templates\hello_word.html.tpl
-```php
-<?php
-namespace views;
 
-use framework\View;
-
-class HelloWorld extends View
-{
-    /**
-    * Overridding framework\View __construct for having 
-    * the ability to set the HTML template of the page.
-    */
-    public function __construct()
-    {
-   
-        // Reference to templates/hello_world.html.tpl by ommitting 
-        // path and file extension ".html.tpl.".
-        $tplName = "/hello_world";
-
-        // Then we call the parent framework\View __construct by passing 
-        // the template reference.So we inherit framework\View standard 
-        // behavior, that is to link and manage the template.
-        parent::__construct($tplName);
-    }
- ```   
-3. The previous **controllers\HelloWorld.php** we modified for the management of views\HelloWorld.php
+The previous **controllers\HelloWorld.php** we modified for the management of the View
 
 ```php
 <?php
@@ -53,25 +28,31 @@ class HelloWorld extends View
 namespace controllers;
 
 use framework\Controller;
-use views\HelloWorld as HelloWorldView;
+use framework\View;
 
 class HelloWorld extends Controller
 {  
     /**
     * Overridding framework\Controller __construct for having 
-    * the ability to set the View managed by the Controller.
+    * the ability to set the View instance managed by the Controller.
     */
-    public function __construct() {   
-        // Set the View attribute provided by framework\Controller 
-        $this->view = new HelloWorldView();  
+    public function __construct() {  
+        
+        // First create a reference to templates/hello_world.html.tpl (by omitting 
+        // path and file extension ".html.tpl.").
+        $tplName = "hello_world";
+ 
+        // Then setting its view with a new instance of framework\View but with
+        // the custom template previouslly defined 
+        $this->view = new View($tplName);  
 
-        // Then we call the parent framework\Controller __construct by passing 
-        // its View, So we inherit its standard behavior, that is to link and 
-        // manage the View.
+        // Finally we call the parent framework\Controller __construct by passing 
+        // its view. So we are able to inherit the WebMVC Controller standard behavior, 
+        // that is to link and manage the View.
         parent::__construct($this->view);
     }
     
-    // All the code above is the same of the previous HelloWorld
+    // All the code above is the same of the previous controllers\HelloWorld without any changes
 
     public function sayHello()
     {
