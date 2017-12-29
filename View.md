@@ -52,25 +52,10 @@ class HelloWorld extends Controller
         parent::__construct($this->view);
     }
     
-    // The code below is the same of the previous version of controllers\HelloWorld 
-    // with no changes
+    // We intenionally remove the sayHello(), sayHelloMessage($message) and cantSayHello() 
+    // methods because they are not relevent in this example.
 
-    public function sayHello()
-    {
-        echo "Hello world";
-    }
-	
-    public function sayHelloMessage($message)
-    {
-        echo "Hello $message";
-    }
-
-    protected function cantSayHello()
-    {
-        echo "This method cannot be called from Url";
-    }
-
-}
+}    
 ```
 
 Now run the controller by typing the following address into your web browser:
