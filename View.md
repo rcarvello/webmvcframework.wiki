@@ -5,8 +5,7 @@ With WebMVC, this responsibility is designed by:
 * creating a custom Controller
   
 So, when we having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML and then manage it with an object created by using the concrete **frameworks\View.php**.    
-You also need to build a controller in a way to enabling it to cooperate with the  View object previously introduced.
-This because 
+You also need to build a controller in a way to enabling it to execute the View object previously introduced and produce the output. This because the Controller is the only MVC entity you are able to instantiate and run from HTTP.
 
 Below the code of new version of HelloWorld in which we also added few lines of comments for better understanding the necessary steps:
 
