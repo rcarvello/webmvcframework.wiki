@@ -103,7 +103,7 @@ class HomeBootstrap extends Home
     }
 }
 ```
-The Bootstrap mobile template used is:
+Now we use Bootstrap for the mobile template of GUI. Note that it is ineffective on the server-side code developed so far thanks to the features of WebMVC that isolate client-side technologies in external template files
 ```html
 <!DOCTYPE html>
 <html>
