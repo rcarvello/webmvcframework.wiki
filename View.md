@@ -80,7 +80,8 @@ Then, in order to manage and render out the static HTML design of  `templates\ho
 In OOP  we build classes following the principle of the single responsibility but when we are building a class like a Controller, with the goal of managing a complex a web page, we could involve different computational tasks. Like we have shown in this example we can use the class extension and/or the method overriding to take the advantages of extending a "_single and abstract responsibility_" to "_more and specialized responsibilities_".   
 To make even easier the task of extending "_abstract responsibility_", commonly designed into the object constructor, WebMVC offer you its built-in **controller autorun behavior**.    
 With autorun you have the ability to automatically execute some custom code, you can potentially override, but located outside the controller constructor. You can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor. 
-The code below shows an example, by supposing we want to have a "Bootstrap" mobile version of the previous page. So simply extending the **controllers\Home.php** by creating **controllers\HomeBootstrap.php**. See the code below:
+The code below shows an example, by supposing we want to have a "Bootstrap" mobile version of the previous page. So we do the job simply by extending the **controllers\Home.php** and by creating **controllers\HomeBootstrap.php** in which we override autorun to instructing the controller to load a different design.   
+See the code below:
 ```php
 namespace controllers;
 
@@ -119,7 +120,11 @@ The Bootstrap mobile template used is:
 </body>
 </html>
 ```
+Now run by typing:
 
+`http://localhost/home_bootstrap`
+
+You should see the bootstrap mobile version of the home page 
 
 ## Summary
 This example shows you how WebMVC, by separating GUI Design, View and Controller and by managing their cooperation realizes an efficient implementation of the "Separation of Concern". We will discuss [here](#) in depth about this benefit. Right now consider only the advantage deriving from avoid to mix programming languages into a single source code when you need to show the **static content** of a web page rather than simple string messages.
