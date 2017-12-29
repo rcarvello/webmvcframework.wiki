@@ -77,10 +77,48 @@ We create an HTML static content into a file and save it in the directory _templ
 Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. Finally, as shown in the code, you can automatically use the view object inside `controllers\Home.php` by overriding the __construct of the abstract framework\Controller. This practice gives you the ability to automatically produce the output simply by instantiating the controller without the need of invoking any of its methods. 
 
 ## Insight: WebMVC and OOP class extension and methods overriding 
-In OOP  we build classes following the principle of the single responsibility but when we are building a class like a Controller, with the goal of managing a complex a web page, we could involve different computational tasks. Like we have shown in this example we can use the class extension and/or the method overriding to take the advandage of extending an "abstract responsibility" to "multiple and specific responsibilities".   
-To make even easier the task of extending "abstract responsibility", commonly designed into the object constructor, WebMVC offer you its built-in ** controller autorun behavior**.    
-With autorun you have the ability to automatically execute some custom code, you can potentially override, but located outside the constructor. You can think `autorun` like an event that is generated after a controller object creation. So you can handle this event with any controller, like a child one, to extend the basic responsibility of a parent controller without the need to override the parent constructor. 
+In OOP  we build classes following the principle of the single responsibility but when we are building a class like a Controller, with the goal of managing a complex a web page, we could involve different computational tasks. Like we have shown in this example we can use the class extension and/or the method overriding to take the advantages of extending a "_single and abstract responsibility_" to "_more and specialized responsibilities_".   
+To make even easier the task of extending "_abstract responsibility_", commonly designed into the object constructor, WebMVC offer you its built-in **controller autorun behavior**.    
+With autorun you have the ability to automatically execute some custom code, you can potentially override, but located outside the controller constructor. You can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor. 
 The code below shows an example, by supposing we want to have a "Bootstrap" mobile version of the previous page. So simply extending the **controllers\Home.php** by creating **controllers\HomeBootstrap.php**. See the code below:
+```php
+namespace controllers;
+
+use controllers\Home;
+
+class HomeBootstrap extends Home
+{
+    /**
+     * @override autorun($parameters = null)
+     */
+    protected function autorun($parameters = null)
+    {
+        /**
+         * Replaces the GUI template of the parent with a Bootstrap 
+         * mobile template coded into templates/home.bootstrap.html.tpl
+         * We used loadCustomTemplate method provided by framework\View
+         */
+        $this->view->loadCustomTemplate("templates/home.bootstrap");
+    }
+}
+```
+The Bootstrap mobile template used is:
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Site Home Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap core CSS -->
+    <link href="http://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet" media="screen">
+</head>
+<body>
+<h1>Welcome to the site Home Page</h1>
+<script src="http://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script src="http://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
+</body>
+</html>
+```
 
 
 ## Summary
