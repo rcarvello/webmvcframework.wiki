@@ -1,3 +1,169 @@
+Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. In this paragraph, we expose a solution for a better usage of the View
+
+Suppose we have the same hello_world.html.tpl file of the [previous page](#), but instead of showing a static string or static content, we want to show 'Hello {PersonName}' were {PersonName} can assume different values. With {PersonName} we define a _placeholder_, located somewhere in the template, that we want to substitute with a string representing a name. 
+
+Procede by :
+* Create a new PHP file containing the custom View class that extends framework\View and put it inside the _views_ directory 
+* Modify the HTML static as shown below in which we wish to replace the placeholder {PersonName} with the name Mark:
+
+```html
+<html>
+    <head>
+        <title>Hello</title>
+    </head>
+    <body>
+        <p>Hello {PersonName}</p>
+    </body>
+</html>
+```
+
+Below the code of the `views\HelloWorl.php` a  custom view that extends `framework\View`. It implements a custome method `setPersonName` that uses the setVar method inherited from the parent class to replace {PersonName} with the name of a person.  
+
+```php
+<?php
+namespace views;
+use framework\View;
+
+class HelloWorld extends View
+{
+    public function __construct($tplName = null)
+    {
+        if (empty($tplName)){
+           $tplName = "/hello_world";
+        }
+        parent::__construct($tplName);
+    }
+
+    public function setPersonName($name){
+        // setVar is a method inherited from the framework\View class
+        $this->setVar("PersonName",$name);
+    }
+    
+}
+
+```
+Finally, we rewrite our HelloWorld controller class to call the setPersonName($name) method. The controller provides the method sayHello in order to accept the sayHello command from the user's browser. However, the management of the presentation template is now done by the view HelloWorldView.
+
+```php
+<?php
+
+namespace controllers;
+
+use framework\Controller;
+use views\HelloWorld as HelloWorldView;
+
+class HelloWorld extends Controller
+{  
+    public function __construct() {
+        // set the view variable to an instance of the HelloWorldView class
+        $this->view = new HelloWorldView();
+        parent::__construct($this->view);
+        
+    }
+
+    public function sayHelloMessage($name) {
+        $this->view->setPersonName($name);
+        $this->render();
+    }
+}
+
+
+
+
+
+
+So create :
+* Create a new PHP file containing the custom View class inside the _views_ directory 
+* The created custom View must extend the _framework\View_ base class
+* Create an HTML static design into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like HTML, JavaScript or CSS code. This is a constraint specially designed in WebMVC to avoid mixing between server-side and client-side technologies within a single source code file
+
+In order to render out the static HTML design of a Template, WebMVC let you design a custom View class, that extends `framework\View`,  and that will be responsible for managing the template file and producing the output inside the browser.  
+See the code organization of the Controller, View, and Template shown in the figure below.
+
+![](https://github.com/notafrancescodavid/webmvcframework/blob/master/docs/HelloWorldview.JPG)
+
+We shall use the same class name, that is HelloWorld, for both the controller and the view. The same convention will be applied to the model class in the following sections. The unique identification of a name is possible using the concept of the namespace as shown in the next example; this convention allows avoiding the proliferation of names or naming conflicts in complex projects. The example shows how to create a view called HelloWorld and how to integrate it with the controller; the view `HelloWorld `uses the HTML file `hello_world.html.tpl`.
+
+```php
+<?php
+
+namespace views;
+
+use framework\View;
+
+class HelloWorld extends View
+{
+    /**
+    * Object constructor.
+    *
+    * @param string|null $tplName The html template containing the static design.
+    */
+    public function __construct($tplName = null)
+    {
+        if (empty($tplName)){
+           // if no template has been passed as a parameter instantiate 
+           // a template (HTML file)
+           // whose corresponding file name is hello_world.html.tpl
+           $tplName = "/hello_world";
+        }
+        // call the constructor of the View class of the framework passing 
+        // the template name. The View will load the file corresponding to $tplName
+        parent::__construct($tplName);
+    }
+    
+}
+
+```
+As you can see from the code above we have extended the class framework\View and called a constructor having a parameter representing the name of the HTML file to be manipulated by the view.
+To integrate the HelloWorld view with the controller we need to change the controller code defined in the previous page as follows:
+
+```php
+<?php
+
+namespace controllers;
+
+use framework\Controller;
+use views\HelloWorld as HelloWorldView;
+
+class HelloWorld extends Controller
+{  
+    public function __construct() {
+        // set the view variable to an instance of the HelloWorldView class
+        $this->view = new HelloWorldView();
+ 
+ ***** TO DO *****
+  *** Francesco propone di togliere il riferimento a autorun
+  *** e di discutere il metodo autorun in una sezione a parte dopo aver raccontato 
+  *** l'esempio completo MVC
+  ****      
+        // invokes the autorun method of the class Controller
+        parent::__construct($this->view);
+    }
+}
+```
+Note that the controller does not have anymore the method sayHello because the output presentation is now charged to the view and the related template. We have declared the use of views\HelloWorld also giving it the alias HelloWorldView. Then, we instantiate the HelloWorldView class within the constructor. The variable $this->view is inherited from the framework\Controller class.
+
+Finally, the following code shows the simple static content of the hello_world.html.tpl file managed by the view HelloWorld:
+
+```html
+<html>
+    <head>
+        <title>Hello World</title>
+    </head>
+    <body>
+        <p>Hello World!</p>
+    </body>
+</html>
+```
+
+
+* We can execute our second example simply by instantiating the controller, so type into your browser:
+```
+localhost/hello_world
+```
+
+
+
 The previous example shows in the browser the static data designed into the _hello_world.html.tpl_ file. Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. In this paragraph, we propose the WebMVC solution to this problem.
 
 ## The setVar method and the concept of placeholder
