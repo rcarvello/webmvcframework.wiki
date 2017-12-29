@@ -3,8 +3,8 @@ With WebMVC, this responsibility is designed by:
 * making a custom template file containing the HTML design of the page you want to be shown
 * using the concrete framework\View class provided by WebMVC to create a View object for managing the custom template
   
-So, to code and run the previous example `HelloWorld` but having the need to show an HTML page rather than a simple message you must create a new file  **templates\hello_word.html.tpl**  containing the HTML and then manage it with an object of the concrete **frameworks\View.php**.    
-You also need to apply few changes to the controller **controllers\HelloWorld.php**  of the previous example to enable it to cooperate with the  View object previously introduced.
+So, when we having the need to show an HTML page rather than a simple message you must create a **template ** file   containing the HTML and then manage it with an object of the concrete **frameworks\View.php**.    
+You also need to build a controller in a way to enabling it to cooperate with the  View object previously introduced.
 
 Below the code of new version of HelloWorld in which we also added few lines of comments for better understanding the necessary steps:
 
