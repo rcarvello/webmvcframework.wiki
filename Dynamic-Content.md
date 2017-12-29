@@ -17,7 +17,7 @@ Procede by :
 </html>
 ```
 
-Below the code of the `views\HelloWorl.php` a  custom view that extends `framework\View`. It implements a custome method `setPersonName` that uses the setVar method inherited from the parent class to replace {PersonName} with the name of a person.  
+Below the code of the `views\HelloWorld.php` a  custom view that extends `framework\View`. It implements a custom method `setPersonName` that uses the setVar method inherited from the parent class to replace {PersonName} with the name of a person.  
 
 ```php
 <?php
@@ -26,15 +26,17 @@ use framework\View;
 
 class HelloWorld extends View
 {
+    // Override parent __construct to for using hello_world template
     public function __construct($tplName = null)
     {
-        if (empty($tplName)){
-           $tplName = "/hello_world";
-        }
+        $tplName = "hello_world";
         parent::__construct($tplName);
     }
-
-    public function setPersonName($name){
+    
+    // Custom method designed to manage the dynamic content 
+    // of the placeholder {PersonName}
+    public function setPersonName($name)
+    {
         // setVar is a method inherited from the framework\View class
         $this->setVar("PersonName",$name);
     }
@@ -69,7 +71,7 @@ class HelloWorld extends Controller
 
 
 
-
+// TO DO BELOW
 
 
 So create :
