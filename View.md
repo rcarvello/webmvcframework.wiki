@@ -54,7 +54,7 @@ class Home extends Controller
         $this->view = new View($tplName);
 
         /**
-         *  To starting up the standard WebMVC behaviour of acting
+         *  To starting up the standard WebMVC behavior of acting
          *  cooperation between Controller and the View just
          *  invoke the parent constructor by passing it the view object
          */
@@ -77,7 +77,7 @@ We create an HTML static content into a file and save it in the directory _templ
 Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. Finally, as shown in the code, you can automatically use the view object inside `controllers\Home.php` by overriding the __construct of the abstract framework\Controller. This practice gives you the ability to automatically produce the output simply by instantiating the controller without the need of invoking any of its methods. 
 
 ## Insight: WebMVC and OOP class extension and methods overriding 
-In OOP  we build classes following the principle of the single responsibility but when we are building a class like a controller, having the goal of managing a complex a web page, we could involve different computational tasks. Like we have shown in this example we can use the class extension and/or the method overriding to take the advantages of extending a "_single and abstract responsibility_" to "_more and specialized responsibilities_".   
+In OOP  we build classes following the principle of the '_single responsibility_' but when we are building a class like a controller, having the goal of managing a complex a web page, we could involve different computational tasks. Like we have shown in this example we can use the class extension and/or the method overriding to take the advantages of extending a "_single and abstract responsibility_" to "_more and specialized responsibilities_".   
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor.    
 With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending controller behavior. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.   
 The code below shows an example, by supposing we want to have a "Bootstrap" mobile version of the previous page. So we do the job simply by extending the **controllers\Home.php** and by creating **controllers\HomeBootstrap.php** in which we override autorun to instructing the controller to load a different design.   
