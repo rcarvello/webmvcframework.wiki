@@ -6,6 +6,7 @@ With WebMVC, this responsibility is designed by:
   
 So, when you having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML. Thet you must manage it by creating an object of the concrete **frameworks\View.php**.    
 You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity you are able to instantiate and run from HTTP.   
+
 Pratically:
 
 Create the template **templates\home.html.tpl** containing the HTML of the web page:
@@ -21,7 +22,7 @@ Create the template **templates\home.html.tpl** containing the HTML of the web p
 </body>
 </html>
 ```
-Then create the Hello controller **controllers\Home.php**
+Then create the Hello controller **controllers\Home.php** as follow (read comments):
 
 ```php
 namespace controllers;
@@ -45,15 +46,15 @@ class Home extends Controller
 
 
         /**
-         * Sets the view attribute with a new object of type framework\View.
-         * Create the View object by using the template reference.
+         * Set the view with a new object of type framework\View. 
+         * @note: We create the View object by using the template reference.
          */
         $this->view = new View($tplName);
 
         /**
          *  To starting up the standard WebMVC behavior of acting
          *  cooperation between Controller and the View just
-         *  invoke the parent constructor by passing it the view object
+         *  invoke the parent constructor by passing the current view  
          */
 
         parent::__construct($this->view);
