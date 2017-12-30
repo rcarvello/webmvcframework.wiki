@@ -112,7 +112,8 @@ Now we use Bootstrap for the mobile template of GUI. Note that it is ineffective
     <link href="http://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet" media="screen">
 </head>
 <body>
-<h1>Welcome to the site Home Page</h1>
+<h1>Welcome to the site HomePage</h1>
+<!-- Bootstrap and jQuery core JS -->
 <script src="http://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
 <script src="http://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
 </body>
@@ -122,7 +123,7 @@ Now run by typing:
 
 `http://localhost/home_bootstrap`
 
-You should see the bootstrap mobile version of the home page 
+You should see the bootstrap mobile version of the homepage 
 
 ## Summary
 This example shows you how WebMVC, by separating GUI Design, View and Controller and by managing their cooperation realizes an efficient implementation of the "Separation of Concern". We will discuss [here](#) in depth about this benefit. Right now consider only the advantage deriving from avoid to mix programming languages into a single source code when you need to show the **static content** of a web page rather than simple string messages.   
