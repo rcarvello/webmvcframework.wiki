@@ -4,10 +4,11 @@ With WebMVC, this responsibility is designed by:
 * using the concrete framework\View class provided by WebMVC to create a View object for managing the custom template
 * creating a custom Controller
   
-So, when we having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML and then manage it with an object created by using the concrete **frameworks\View.php**.    
-You also need to build a controller in a way to enabling it to execute the View object previously introduced and produce the output. This because the Controller is the only MVC entity you are able to instantiate and run from HTTP.
+So, when you having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML. Thet you must manage it by creating an object of the concrete **frameworks\View.php**.    
+You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity you are able to instantiate and run from HTTP.   
+Pratically:
 
-To showing a web page we create **templates\home.html.tpl** containing the HTML of the web page:
+Create the template **templates\home.html.tpl** containing the HTML of the web page:
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -20,7 +21,7 @@ To showing a web page we create **templates\home.html.tpl** containing the HTML 
 </body>
 </html>
 ```
-Then create the Hello Controller by writing  **controllers\Home.php**
+Then create the Hello controller **controllers\Home.php**
 
 ```php
 namespace controllers;
@@ -61,7 +62,7 @@ class Home extends Controller
 }
 ```
 
-Now run the controller by typing the following address into your web browser:
+Finally, run the controller by typing the following address into your web browser:
 
 `http://localhost/home`   
 
@@ -70,7 +71,7 @@ You should see the page:
 
 ## Explanation: Controller, View and Template cooperation 
 We create an HTML static content into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like _HTML_, _JavaScript_ or _CSS_ code. This is a constraint specially designed in WebMVC to avoid mixing between server-side, like PHP,  and client-side technologies within a single source code file.
-Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. Finally, as shown in the code, you can automatically use the view object inside `controllers\Home.php` by overriding the __construct of the abstract framework\Controller. This practice gives you the ability to automatically produce the output simply by instantiating the controller without the need of invoking any of its methods. 
+Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. Finally, as shown in the code, you can automatically use the view object inside `controllers\Home.php` by overriding the __construct of the abstract `framework\Controller`. This practice gives you the ability to automatically produce the output simply by instantiating form HTTT the controller without the need of invoking any of its methods. 
 
 ## Insight: WebMVC and OOP inheritance by class extension and methods overriding 
 In OOP we build classes following the principle of the '_single responsibility_' but when we are building a class like a controller, having the goal of managing a complex a web page, we could involve different computational tasks. Like we have shown in this example we can use the class extension and/or the method overriding to take the advantages of extending a "_abstract responsibility_" of `framework\Controller` class to "_more and specialized responsibilities_" of `controllers\Home` class.   
