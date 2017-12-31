@@ -1,6 +1,6 @@
 ## Introduction  
 We are now introducing `frameworks\View.php` which is the WebMVC entity that provides you all the necessary method to interact with the HTML page. You will learn to use it an instance or, when occurring the need to produce dynamic web pages, by extending it with custom classes.
-## The View
+## Using a View
 In MVC Design pattern the View layer has the prior responsibility to manage and show data in graphical structures like HTML page. With WebMVC, this responsibility is managed by a View that operates on a template containing the HTML static design. To create a View you must:   
 
 * making a custom template file containing the HTML design of the page you want to be shown
