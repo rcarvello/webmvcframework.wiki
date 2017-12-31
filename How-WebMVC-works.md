@@ -3,7 +3,7 @@ This section provides you with a high-level overview of models, views, and contr
 After reading this introduction, you should understand how the different parts of a WebMVC application work together. You should also understand how the architecture of a WebMVC application differs from a standard PHP application.
 
 ## Basis concepts of WebMVC
-Building a WebMVC application requires you to put your custom code into four **special folders** of server application root folder: **models**, **views**, **templates**, and **controllers**. As you might guess from the folder names, these folders contain the classes for implementing models, views, and controllers. About the templates folder, the only thing must be known is that it will contain the HTML file of your applications that will be used by WebMVC to generate the dynamic page of your application. The figure below shows the four folders inside your application root   
+Building a WebMVC application requires you to put your custom code into four **special folders** of server application root folder: **models**, **views**, **templates**, and **controllers**. As you might guess from the folder names, these folders contain the classes for implementing models, views, and controllers. About the templates folder, the only thing must be known is that it will contain the HTML code that will be used by WebMVC PHP classes to generate the dynamic page of your application. The figure below shows the tree structure for folders:  
 
 FIGURE HERE FOR SHOWING AND HIGHLIGHTING THE DIRECTORY TREE
 
