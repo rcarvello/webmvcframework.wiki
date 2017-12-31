@@ -1,11 +1,14 @@
-The View layer has the prior responsibility to manage and show data in graphical structures like HTML page. 
-With WebMVC, this responsibility is managed by a View that operates on a template containing the HTML static design. To create a View you must:
+## Introduction  
+We are now introducing `frameworks\View.php` which is the WebMVC entity that provides you all the necessary method to interact with the HTML page. You will learn to use it an instance or, when occurring the need to produce dynamic web pages, by extending it with custom classes.
+## The View
+In MVC Design pattern the View layer has the prior responsibility to manage and show data in graphical structures like HTML page. With WebMVC, this responsibility is managed by a View that operates on a template containing the HTML static design. To create a View you must:   
+
 * making a custom template file containing the HTML design of the page you want to be shown
 * using the concrete framework\View class provided by WebMVC to create a View object for managing the custom template
 * creating a custom Controller to handle the View object
   
-So, when you having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML. Then you must manage it by creating an object of the concrete **frameworks\View.php**.    
-You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity you are able to instantiate and run from HTTP.   
+So, when you having the need to show an HTML page rather than a simple message you must create a template file containing the HTML. Later you also need to manage the template by creating an object of the concrete class  "frameworks\View.php".
+You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity that you are able to instantiate it and run it by an HTTP request.  
 
 Pratically:
 
