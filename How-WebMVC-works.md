@@ -12,3 +12,20 @@ When you build a traditional PHP application, there is a one-to-one corresponden
 When building a WebMVC application, in contrast, there is no correspondence between the URL that you type into your browser's address bar and the files that you find in your application. _**In a WebMVC application, a URL corresponds to a controller action instead of a page on disk**_.
 
 In a traditional PHP application, browser requests are mapped to pages. In a WebMVC application, in contrast, browser requests are mapped to controller actions. A PHP application is content-centric. A _**WebMVC application**_, in contrast, _**is application logic centric**_.
+
+In WebMVC any browser request gets mapped to a controller action through a feature called Routing. Routing uses a "convention over configuration" approach to handle incoming HTTP requests and routes them to the corresponding controller actions. We will give you more details how to call a controller action from an HTTP request in the [#](First Example)
+
+## Understanding Controller
+A controller is responsible for controlling the way that a user interacts with a WebMVC application. A controller contains the flow control logic for an application. A controller determines what response to send back to a user when a user makes a browser request. Technically speaking a controller is just a concrete class of the abstract `framework\Controller` class that you must reside in the `templates `folder. 
+
+## Understanding View and Template
+// TODO  
+
+## Understanding Model
+// TODO  
+
+## Summary
+// TODO  
+
+## Whats next
+// TODO  
