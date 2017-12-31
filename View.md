@@ -4,7 +4,7 @@ With WebMVC, this responsibility is managed by a View that operates on a templat
 * using the concrete framework\View class provided by WebMVC to create a View object for managing the custom template
 * creating a custom Controller to handle the View object
   
-So, when you having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML. Thet you must manage it by creating an object of the concrete **frameworks\View.php**.    
+So, when you having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML. Then you must manage it by creating an object of the concrete **frameworks\View.php**.    
 You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity you are able to instantiate and run from HTTP.   
 
 Pratically:
