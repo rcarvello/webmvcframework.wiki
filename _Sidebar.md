@@ -13,6 +13,6 @@
 6. [Software decompositions](#)
    1. [System Decomposition](#)
    2. [Content Decomposition](#)
-   3. [Internazionalization](#)
+   3. [Decomposition by localization](#)
    4. [Skills and Technologies decomposition](#)
    4. [Component Based Development](#)
