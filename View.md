@@ -1,8 +1,8 @@
 The View layer has the prior responsibility to manage and show data in graphical structures like HTML page. 
-With WebMVC, this responsibility is designed by:
+With WebMVC, this responsibility is managed by a View that operates on a template containing the HTML static design. To create a View you must:
 * making a custom template file containing the HTML design of the page you want to be shown
 * using the concrete framework\View class provided by WebMVC to create a View object for managing the custom template
-* creating a custom Controller
+* creating a custom Controller to handle the View object
   
 So, when you having the need to show an HTML page rather than a simple message you must create a **template** file containing the HTML. Thet you must manage it by creating an object of the concrete **frameworks\View.php**.    
 You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity you are able to instantiate and run from HTTP.   
@@ -22,7 +22,7 @@ Create the template **templates\home.html.tpl** containing the HTML of the web p
 </body>
 </html>
 ```
-Then create the Hello controller **controllers\Home.php** as follow (read comments):
+Then create the Hello controller **controllers\Home.php** as follow (pay attention to the comments):
 
 ```php
 namespace controllers;
