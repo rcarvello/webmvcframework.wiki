@@ -32,7 +32,7 @@
    4. [Paginator](#)
    5. [Searcher](#)
    6. [Record](#)
-   7. [TreeView](#)
+   7. [TreeList](#)
 9. [Helpers](#)
    1. [Email](#)
    2. [File uploader](#)
