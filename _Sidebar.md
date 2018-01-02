@@ -16,7 +16,7 @@
    2. [Business Objects](#)
    3. [Services and API](#)
    4. [Logic Hook](#)
-   5. [Content decomposition](#)
+   5. [Content Based decomposition](#)
    6. [Decomposition by localization](#)
    7. [Skills and technologies decomposition](#)
    8. [Component Based Decomposition](#)
