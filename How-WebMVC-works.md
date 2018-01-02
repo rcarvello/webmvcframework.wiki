@@ -29,4 +29,4 @@ Technically speaking a controller is just a concrete class of the abstract `fram
 // TODO  
 
 ## Whats next
-How to [setup](https://github.com/rcarvello/webmvcframework/wiki/Quick-start)and [configure](https://github.com/rcarvello/webmvcframework/wiki/Quick-start) WebMVC? 
+How to [setup](https://github.com/rcarvello/webmvcframework/wiki/Quick-start) and [configure](https://github.com/rcarvello/webmvcframework/wiki/Quick-start) WebMVC? 
