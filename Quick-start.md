@@ -1,4 +1,4 @@
-# Preconditions
+# Software requirements
 In order to develop using WebMVC framework you need:
 * Operating System: Linux, Mac or Windows
 * Server: Apache web server with mod_rewrite enabled
@@ -7,10 +7,10 @@ In order to develop using WebMVC framework you need:
 
 # Installation
 To install the framework:
-1. download it from Github
-2. create a project in the root folder of your web server
-3. import all the directories downloaded from Github into the project folder
-4. modify the following lines of config/application.config.php" according to your db and web server
+1. Download it from Github
+2. Create a project in the root folder of your web server
+3. Copy all the directories downloaded from Github into the project folder
+4. Modify the following lines of config/application.config.php" according to your db and web server
 ```php
 /**
  *  MySQL User
