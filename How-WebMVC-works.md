@@ -21,8 +21,8 @@ A Controller is responsible for controlling the way that a user interacts with a
 Technically speaking a controller is just a concrete class of the abstract `framework\Controller` class that must reside in the `controllers` folder of your web application to allows its instantiation.
 
 ## Understanding View and Template
-The view has the responsibility to organize and show data in graphical structures.   
-The development of a "view" in the web environment, unlike what happened to the desktop applications, involves the use of different programming languages: some server-side, like PHP, and other client-side, like HTML, CSS and JavaScript. In WebMVC these differences are used respectively by involving two distinct entities rather than just one as was expected by the MVC pattern, originally designed for desktop applications. These entities are the View class, and a common static HTML file, the Template. This feature offers considerable advantages on several sides and that we will discuss in detail later.
+The View has the responsibility to organize and show data in graphical structures.   
+The development of a View in the web environment, unlike what happened to the desktop applications, involves the use of different programming languages: some server-side, like PHP, and other client-side, like HTML, CSS and JavaScript. In WebMVC these differences are used respectively by involving two distinct entities rather than just one as was expected by the MVC pattern, originally designed for desktop applications. These entities are the `framework\View` class of the framework, and a common static HTML file, the _Template_ that will contain the GUI design. View and Template respectively reside into **views** and **templates** folder. Separating HTML design contained into a template from the class View offers considerable advantages on several sides and that we will discuss in detail later.
 
 ## Understanding Model
 // TODO  
