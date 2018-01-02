@@ -22,13 +22,13 @@ Technically speaking a controller is just a concrete class of the abstract `fram
 
 ## Understanding View and Template
 The View has the responsibility to organize and show data in graphical structures.   
-The development of a View in the web environment, unlike what happened to the desktop applications, involves the use of different programming languages: some server-side, like PHP, and other client-side, like HTML, CSS and JavaScript. In WebMVC these differences are used respectively by involving two distinct entities rather than just one as was expected by the MVC pattern, originally designed for desktop applications. These entities are the `framework\View` class of the framework, and a common static HTML file, the _Template_ that will contain the GUI design. View and Template respectively reside into **views** and **templates** folder. Separating HTML design contained into a template from the class View offers considerable advantages on several sides and that we will discuss in detail later.
+The development of a View in the web environment, unlike what happened to the desktop applications, involves the use of different programming languages: some server-side, like PHP, and other client-side, like HTML, CSS, and JavaScript. In WebMVC these differences are used respectively by involving two distinct entities rather than just one as was expected by the MVC pattern, originally designed for desktop applications. These entities are the `framework\View` concrete class of the framework, and a common static HTML file, the _Template_ that will contain the GUI design. Custom views and templates must respectively reside into **views** and **templates** folder. Separating HTML design contained into a template from the class View offers considerable advantages on several sides and that we will discuss in detail later.
 
 ## Understanding Model
-// TODO  
+In WebMVC model is provided by the `framework\Model` concrete class that has the responsibility for data management of MySql. You can use an instance of this class or extend it with a custom class to save into **models** folder.
 
 ## Summary
-In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing application.
+In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application.
 
 ## Whats next
 How to [setup](https://github.com/rcarvello/webmvcframework/wiki/Quick-start) and [configure](https://github.com/rcarvello/webmvcframework/wiki/Quick-start) WebMVC? 
