@@ -5,7 +5,7 @@ In order to develop using WebMVC framework you need:
 * Database: MySql (from 5.0 to the latest version)
 * Programming language: PHP (from 5.3 to the latest version) with DOM and mysqli extensions
 
-# Installation
+# Setup and configuration
 To install the framework:
 1. Download it from Github
 2. Create a project in the root folder of your web server
