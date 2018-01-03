@@ -52,7 +52,7 @@ What if, having now the need to extend HelloSecond to HelloThird, while having t
 
 
 
-
+//TODO - ONLY NOTES 
   "Bootstrap" mobile version of the previous page. So we do the job simply by extending the **controllers\Home.php** and by creating **controllers\HomeBootstrap.php** in which we override autorun to instructing the controller to load a different design.   
 See the code below:
 ```php
