@@ -3,12 +3,42 @@ In OOP we build classes following the principle of the '_single responsibility_'
 In this section, we show how WebMVC provides you a special method **autorun** to facilitate some OOP features, like inheritance and method overriding, you can apply for building controllers.
 
 ## WebMVC and OOP inheritance by class extension and methods overriding 
-Like we have shown in the previous example we can use the class extension and/or the method overriding to take the advantages of extending a "_abstract responsibility_" of `framework\Controller` class to "_more and specialized responsibilities_" of `controllers\Home` class.   
-WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor.    
-With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending controller behavior. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.  
- 
-The code below shows an example of the facilities when using the autorun method.   
-Supposing we want to have a "**_extended_**" version of the previous `controllers\HelloWorld`: the `controllers\HelloSecond` class. HelloSecond must inherit Hello main responsibility, that is showing the message "_Hello World_". We want also that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as additional behavior, HelloSecond must show in a new line an additional message, "_Hello Message from HelloSecond controller_".    
+Like we have shown in the previous example we can use the class extension to take the advantages of extending a "_abstract responsibility_" of `framework\Controller` class to "_more and specialized responsibilities_" of `controllers\HelloWorld` class.   
+WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
+With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.  
+The examples below will show you the facilities using the autorun method.   
+
+First, to make a better representation of a controller main responsibility, we need to refactor, in the code below, the previous `controllers\HelloWord`. We now override __construct to enable the automatic execution of its main responsibility, which is simply to show the message "Hello World main responsibility". Do not take care, right now, of `unsetView` method. We just coded this hook to disable the default behavior of a controller which is to interact automatically with a View entity (we will introduce it later).
+
+```php
+
+<?php
+namespace controllers;
+
+use framework\Controller;
+
+class HelloWorld extends Controller
+{
+    public function __construct()
+    {
+        parent::__construct();
+        $this->unsetView();
+        echo "Hello World main responsibility";
+    }
+
+    /**
+     *  A custom hook to disabling the interaction with a View
+     */
+    protected function unsetView()
+    {
+        $this->view->replaceTpl(" ");
+    }
+}
+```
+
+
+
+Now, suppose we want to have a "**_extended_**" version of `controllers\HelloWorld`: the `controllers\HelloSecond` class. HelloSecond must inherit Hello main responsibility, that is showing the message "_Hello World main responsibility_". We also desire that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as additional behavior, HelloSecond must show in a new line an additional message, "_Hello Message from HelloSecond controller_".    
 To achieve this goal, thanks to the OOP, we can simply override the Home __construct like this:
 ```php
 namespace controllers;
