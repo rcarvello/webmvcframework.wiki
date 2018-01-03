@@ -26,7 +26,7 @@ class HomeSecond extends Home
     }
 }
 ```
-In this case, the overriding of the _costruct can well perform this task, Thas why  we are considering very simple controller. But now consider we add a basic responsability to HelloSecond like this:
+In this case, the overriding of the _costruct can well perform the task, Thas why we are considering very simple controller. But now consider we add a basic class responsibility, represented simpìy by a message, to HelloSecond like this:
   
 ```php
 namespace controllers;
@@ -42,12 +42,12 @@ class HomeSecond extends Home
     public function __construct()
     {
       parent:__construct();
-      echo "<br>" . "HelloSecond basic responsability"; 
+      echo "<br>" . "HelloSecond main responsibility"; 
       echo "<br>" . "Hello Message from HelloSecond controller"; 
     }
 }
 ```
-What if, having now the need to extend HelloSecond with HelloThird, and having to inerhit its main responsablity but also the need to exclude "Hello form HelloSecond Controller" and replace it with "Hello from HelloThird Controller"? Probably we need to exerted Home or, artedesign the constructor
+What if, having now the need to extend HelloSecond to HelloThird, while having to inherit its main responsibility but also the need to replace the  "Hello from HelloSecond Controller" message with a new one like "Hello from HelloThird Controller" ? Probably we need to exerted Home or, artedesign the constructor
 
 
 
