@@ -5,9 +5,78 @@ In this section, we show how WebMVC provides you a special method **autorun** to
 ## WebMVC and OOP inheritance by class extension and methods overriding 
 Like we have shown in the previous example we can use the class extension and/or the method overriding to take the advantages of extending a "_abstract responsibility_" of `framework\Controller` class to "_more and specialized responsibilities_" of `controllers\Home` class.   
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor.    
-With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending controller behavior. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.   
-The code below shows an example, by supposing we want to have an "extended" version of the previous Home controller that shows an additional message after a new line. We also consider that the main responsibility of the Home controller is just to show the (famous) "Hello World" message.   
-To achieve this goal, thanks to the OOP, we can simply override the Home constructor like this:
+With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending controller behavior. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.  
+ 
+The code below shows an example of the facilities when using the autorun method.   
+Supposing we want to have a "**_extended_**" version of the previous `controllers\HelloWorld`: the `controllers\HelloSecond` class. HelloSecond must inherit Hello main responsibility, that is showing the message "_Hello World_". We want also that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as additional behavior, HelloSecond must show in a new line an additional message, "_Hello Message from HelloSecond controller_".    
+To achieve this goal, thanks to the OOP, we can simply override the Home __construct like this:
+```php
+namespace controllers;
+
+use controllers\Home;
+
+class HelloSecond extends HelloWorld
+{
+    /**
+     * @override __construct()
+     * Show and additional message after a new line
+     */
+    public function __construct()
+    {      
+      // Inherit parent responsability
+      parent:__construct();
+
+      // Extending parent responsibility by adding its own one
+      echo "<br>" . "HelloSecond main responsibility";
+ 
+      // Adding a custom behavior
+      echo "<br>" . "Hello message from HelloSecond controller"; 
+    }
+}
+```
+By requesting **http://localhost/hello_second** output will be:   
+**Hello World**   
+**HelloSecond main responsibility**     
+**Hello message from HelloSecond controller**   
+
+In this case, simply by overriding Home __costruct we can well perform the task. But what if, having now the need to extend HelloSecond to HelloThird, while having to inherit its main responsibility but also the need to replace the specific behavior of showing the "Hello from HelloSecond Controller" message with a new one like "Hello from HelloThird Controller"?  
+By using OOP extension and overriding __construct, like we made for HelloSecond we can't do the job.    
+In fact, by coding:   
+
+```php
+namespace controllers;
+
+use controllers\Home;
+
+class HelloThird extends HelloSecond
+{
+    /**
+     * @override __construct()
+     * Show and additional message after a new line
+     */
+    public function __construct()
+    {      
+      // Inherit parent responsability
+      parent:__construct();
+
+      // Extending parent responsibility by adding its own one
+      echo "<br>" . "HelloThird main responsibility";
+ 
+      // Adding a custom behaviour
+      echo "<br>" . "Hello message from HelloThird controller"; 
+    }
+}
+```
+and by requesting **http://localhost/hello_third** output will be:   
+**Hello World**   
+**HelloSecond main responsibility**     
+**Hello message from HelloSecond controller**   
+**HelloThird main responsibility**     
+**Hello message from HelloThird controller**   
+
+The unwanted message "Hello message from HelloSecond controller" will appear. That's why we put a custom behavior into the constructor just for the need we want to have it automatically when instantiating the controller.  
+Fortunately, by using autorun method we can easily reach the goal.    
+Refactor the code of HelloSecond and HelloThird like:
 ```php
 namespace controllers;
 
@@ -20,34 +89,55 @@ class HomeSecond extends Home
      * Show and additional message after a new line
      */
     public function __construct()
-    {
+    {      
+      // Inherit parent responsability
       parent:__construct();
-      echo "<br>" . "Hello Message from HelloSecond controller"; 
+
+      // Extending parent responsibility by adding its own one
+      echo "<br>" . "HelloSecond main responsibility";
+   }
+
+    /**
+     * @override autorun($parameters = null)
+     */
+    protected function autorun($parameters = null)
+    {
+      // Adding a custom behavior
+      echo "<br>" . "Hello message from HelloSecond controller"; 
     }
 }
 ```
-In this case, the overriding of the _costruct can well perform the task, Thas why we are considering very simple controller. But now consider we add a basic class responsibility, represented simpìy by a message, to HelloSecond like this:
-  
 ```php
 namespace controllers;
 
 use controllers\Home;
 
-class HomeSecond extends Home
+class HomeThird extends Home
 {
     /**
      * @override __construct()
      * Show and additional message after a new line
      */
     public function __construct()
-    {
+    {      
+      // Inherit parent responsability
       parent:__construct();
-      echo "<br>" . "HelloSecond main responsibility"; 
-      echo "<br>" . "Hello Message from HelloSecond controller"; 
+
+      // Extending parent responsibility by adding its own one
+      echo "<br>" . "HelloSecond main responsibility";
+   }
+
+    /**
+     * @override autorun($parameters = null)
+     */
+    protected function autorun($parameters = null)
+    {
+      // Adding a custom behavior
+      echo "<br>" . "Hello message from HelloSecond controller"; 
     }
 }
 ```
-What if, having now the need to extend HelloSecond to HelloThird, while having to inherit its main responsibility but also the need to replace the  "Hello from HelloSecond Controller" message with a new one like "Hello from HelloThird Controller" ? Probably we need to exerted Home or, artedesign the constructor
+
 
 
 
