@@ -1,13 +1,16 @@
 ## Introduction
-In OOP we build classes following the principle of the '_single responsibility_' but when we are building a class like a controller, having the goal of managing a complex a web page, we could involve different computational tasks.  
-In this section, we show how WebMVC provides you a special method **autorun** to facilitate some OOP features, like inheritance and method overriding, you can apply for building controllers.
+In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
+However, when we are building a controller class, having the goal of managing a complex a web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard.  
+In this section, you will learn how WebMVC, in conjunction with the OOP inheritance and method overriding, provides you with special features to handle, generalize, reuse and extend controller responsibility.   
+Although this section is focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
 
-## WebMVC and OOP inheritance by class extension and methods overriding 
+## Developing WebMVC controller using OOP inheritance and methods overriding 
 Like we have shown in the previous example we can use the class extension to take the advantages of extending a "_abstract responsibility_" of `framework\Controller` class to "_more and specialized responsibilities_" of `controllers\HelloWorld` class.   
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
 With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.  
 The examples below will show you the facilities using the autorun method.   
 
+##  Examples for inheritance, method overriding and WebMVC controller autorun method
 First, to make a better representation of a controller main responsibility, we need to refactor, in the code below, the previous `controllers\HelloWord`. We now override __construct to enable the automatic execution of its main responsibility, which is simply to show the message "Hello World main responsibility". Do not take care, right now, of `unsetView` method. We just coded this hook to disable the default behavior of a controller which is to interact automatically with a View entity (we will introduce it later).
 
 ```php
