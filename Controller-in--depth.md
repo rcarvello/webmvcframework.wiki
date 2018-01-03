@@ -1,6 +1,6 @@
 ## Introduction
 In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
-However, when we are building a controller class, having the goal of managing a complex a web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard.  
+However, when we are building a controller class, having the goal of managing a complex web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard.  
 In this section, you will learn how WebMVC, in conjunction with the OOP inheritance and method overriding, provides you with special features to handle, generalize, reuse and extend controller responsibility.   
 Although this section is focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
 
