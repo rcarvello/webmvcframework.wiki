@@ -23,22 +23,19 @@ class HelloWorld extends Controller
     {
         parent::__construct();
         $this->unsetView();
-        echo "Hello World main responsibility";
+        echo "HelloWorld main responsibility";
     }
 
     /**
      *  A custom hook to disabling the interaction with a View
      */
-    protected function unsetView()
+    private function unsetView()
     {
         $this->view->replaceTpl(" ");
     }
 }
 ```
-
-
-
-Now, suppose we want to have a "**_extended_**" version of `controllers\HelloWorld`: the `controllers\HelloSecond` class. HelloSecond must inherit Hello main responsibility, that is showing the message "_Hello World main responsibility_". We also desire that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as additional behavior, HelloSecond must show in a new line an additional message, "_Hello Message from HelloSecond controller_".    
+Now, suppose we want to have a "**_extended_**" version of `controllers\HelloWorld` coded by `controllers\HelloSecond` class. HelloSecond must inherit HelloWorld main responsibility, that is showing the message "_Hello World main responsibility_". We also desire that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as additional behavior, HelloSecond must show in a new line an additional message, "_Hello Message from HelloSecond controller_".    
 To achieve this goal, thanks to the OOP, we can simply override the Home __construct like this:
 ```php
 namespace controllers;
@@ -65,7 +62,7 @@ class HelloSecond extends HelloWorld
 }
 ```
 By requesting **http://localhost/hello_second** output will be:   
-**Hello World**   
+**HelloWorld main responsibility*   
 **HelloSecond main responsibility**     
 **Hello message from HelloSecond controller**   
 
