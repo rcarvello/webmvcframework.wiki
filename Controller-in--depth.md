@@ -61,12 +61,12 @@ class HelloSecond extends HelloWorld
     }
 }
 ```
-By requesting **http://localhost/hello_second** output will be:   
-**HelloWorld main responsibility*   
+By requesting `http://localhost/hello_second` output will be:   
+**HelloWorld main responsibility**  
 **HelloSecond main responsibility**     
 **Hello message from HelloSecond controller**   
 
-In this case, simply by overriding Home __costruct we can well perform the task. But what if, having now the need to extend HelloSecond to HelloThird, while having to inherit its main responsibility but also the need to replace the specific behavior of showing the "Hello from HelloSecond Controller" message with a new one like "Hello from HelloThird Controller"?  
+In this case, simply by extending HelloWorld and by overriding its __construct we can well perform the task. But what if, having now the need to extend HelloSecond to HelloThird, while having to inherit its main responsibility but also the need to replace the specific behavior of showing the "Hello message from HelloSecond Controller" message with a new one like "Hello message from HelloThird Controller"?  
 By using OOP extension and overriding __construct, like we made for HelloSecond we can't do the job.    
 In fact, by coding:   
 
