@@ -25,7 +25,7 @@ But now, instead of typing  `http://localhost/hello_world/say_hello`, like we ma
 
 `http://localhost/hello_world`
 
-By now we are requesting the execution of the HelloWorld standard behavior, supplied by its _construct(), and we will now obtain an exception:   
+By now we are requesting the execution of the HelloWorld standard behavior, supplied by its _construct(), and we will obtain an exception:   
 
 `framework\exceptions\NotInitializedViewException`
 
