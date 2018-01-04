@@ -32,7 +32,8 @@ You will now obtain an exception:
 `framework\exceptions\NotInitializedViewException`
 
 That happens because we invoke the controller\HelloWord standard behavior built and inherited from the parent: the __construct() method defined into the abstract framework\Controller class. This __construct(), as standard and automatic behavior, try to connect to a View but when it tries to show the View it throws an exception because the design of the View was never initialized.   
-Fortunately by using the "OOP method overriding" we can design an "Extended and Overridden" version of the framework\Controller class to avoid this exception. With this new version, we are going to be to override the standard Controller behavior with the goal to avoid it to show the View just because we'rent using right now. Take a look to the following class:
+Fortunately by using the "OOP method overriding" we can design an "Extended and Overridden" version of the framework\Controller class to avoid this exception. With this new version, we are going to be to override the standard Controller behavior with the goal to create a hook to the View initialization because we are not using it right now but, in the same time, we want to avoid the `framework\exceptions\NotInitializedViewException`. Take a look at the following class:
+
 ```php
 <?php
 namespace controllers;
@@ -41,23 +42,43 @@ use framework\Controller;
 
 class StandAloneController extends Controller
 {
-     /**
+    /**
      *  @override __construct()
      */
     public function __construct()
     {
         parent::__construct();
-        $this->hookView();
+        $this->hookViewInitialization();
     }
-   /**
-     *  A custom hook to initialize the View design
+   
+    /**
+     * A custom hook to initialize the View design.
+     * We use replaceTpl to initialize View design with null
      */
-    protected function hookView()
+    protected function hookViewInitialization()
     {
         $this->view->replaceTpl(" ");
     }
 }
 ``` 
+Now, you must don't take care of `hookViewInitialization` implementation. Simply you must consider that by calling it we are able to initialize the View avoiding the exception.
+By having a `controllers\StandAloneController` we can use it by refactoring `controllers\HelloWorld` in this way:
+```php
+<?php
+namespace controllers;
+
+use controllers\StandAloneController;
+
+class HelloWorld extends StandAloneController
+{
+    public function sayHello()
+    {
+        echo "Hello World";
+    }
+}
+```  
+
+
 
 
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
