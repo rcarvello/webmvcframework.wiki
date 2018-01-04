@@ -1,12 +1,12 @@
 ## Introduction
-In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
+In OOP we build classes following the principle of the _**single responsibility**_ that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
 In this section, you will learn how to use the OOP inheritance and method overriding to handle, generalize, reuse and extend controller responsibility.  Although the example we will show in current page are focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
 
 ## OOP inheritance and methods overriding
-Like we have shown in the previous example we can use the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class. Now we will give you another example regarding another OOP feature: **method overriding**:   
-The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary entity: View and Model. We will discuss them later but, right now you must take into consideration that any time you use a Controller, its default, and automatic behavior is to require a View to connect with it and then WebMVC shows its design. It contemporary connects to a MySQL Database managed by a Model.  
+Like we showed in the previous example we can use the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class. Now we will give you another example regarding another OOP feature: **method overriding**:   
+The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary entities: View and Model. We will discuss them in depth later but, right now you must take into consideration that any time you use a Controller, its default, and automatic behavior is to require a View to connect with it and then WebMVC automatically shows its design. It contemporary connects to a MySQL Database managed by a Model.  
 
-In fact, if you want to see in action this behavior, first reconsidering the controller\HelloWord:
+In fact, if you want to see in action this behavior, first reconsidering the previous `controller\HelloWord`:
 
 ```php
 <?php
@@ -22,7 +22,7 @@ class HelloWorld extends Controller
     }
 }
 ```  
-But, instead of typing  `http://localhost/hello_world/say_hello`, like we made in the previous example, just invoking HelloWord without any method by typing:
+But now, instead of typing  `http://localhost/hello_world/say_hello`, like we made in the previous example, just invoking HelloWord without any method by typing:
 
 `http://localhost/hello_world`
 
@@ -30,8 +30,9 @@ You will now obtain an exception:
 
 `framework\exceptions\NotInitializedViewException`
 
-That happens because we invoke the controller\HelloWord standard behavior built and inherited from the parent: the __construct() method defined into the abstract framework\Controller class. This __construct(), as standard and automatic behavior, try to connect to a View but when WebMVC tries to show the View it throws an exception because the design of the View was never initialized.   
-Fortunately by using the "OOP method overriding" we can design an "Extended and Overridden" version of the framework\Controller class to avoid this exception. With this new version, we are going to be to override the standard Controller behavior with the goal to create a hook to the View initialization because we are not using it right now but, in the same time, we want to avoid the `framework\exceptions\NotInitializedViewException`. Take a look at the following class:
+That happens because, by typing  `http://localhost/hello_world`, we invoke the controller\HelloWord standard behavior built and inherited from its parent: the __construct() method defined into the abstract framework\Controller class. The parent  __construct(), implements the following standard and automatic behavior: first, it connects to a View and Controller. But when WebMVC tries to show the View it throws an exception because the design of the View, by default, is not initialized. In the example, we intentionally left uninitialized the design because we are only introducing the Controller.
+Fortunately by using the "OOP method overriding" we can design an "Extended and Overridden" version of the framework\Controller class to avoid this exception. With this new version, we are going to be to override the standard Controller behavior with the goal to create a hook to the View initialization because we are not using it right now and , in the same time, we want to avoid the `framework\exceptions\NotInitializedViewException`.   
+Take a look at the following class:
 
 ```php
 <?php
