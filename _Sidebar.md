@@ -18,7 +18,7 @@
    4. [Decomposition by localization](#)
    5. [Skills and technologies decomposition](#)
    6. [Component Based Decomposition](#)
-7. WebMVC and content observing (#)
+7. [Content observing](#)
 8. [Security](#)
    1. [Authentication](#)
    2. [RBAC](#)
