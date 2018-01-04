@@ -31,7 +31,7 @@ You will now obtain an exception:
 `framework\exceptions\NotInitializedViewException`
 
 That happens because, by typing  `http://localhost/hello_world`, we invoke the controller\HelloWord standard behavior built and inherited from its parent: the `__construct()` method defined into the abstract `framework\Controller` class. The parent  `__construct()`, implements the following behavior: first, it connects to a View and Controller. But, when WebMVC tries to show the View it throws an exception because the design of the View, by default, is not initialized. In the example, we intentionally left uninitialized the design because we are just introducing the Controller.
-Fortunately, by using the OOP method overriding we can design an "Extended and Overridden" version, we call it `controllers\EchoController`, starting from  framework\Controller` class to avoid this exception. With this new version, we are going to be to override the standard parent behavior with the goal to create a hook to the View initialization because we are not using it right now and, in the same time, we want to avoid the `framework\exceptions\NotInitializedViewException`.   
+Fortunately, by using the OOP method overriding we can design an "Extended and Overridden" version, we call it `controllers\EchoController`, starting from `framework\Controller` class to avoid this exception. With this new version, we are going to be to override the standard parent behavior with the goal to create a hook to the View initialization because we are not using it right now and, in the same time, we want to avoid the `framework\exceptions\NotInitializedViewException`.   
 Take a look at the following class:
 
 ```php
@@ -79,7 +79,7 @@ class HelloWorld extends EchoController
 ```  
 
 
-##TODO Introduction AUTORUN of next section
+## TODO Introduction AUTORUN of next section
 In the previous section, we speak about the principle of the '_single responsibility_'  and how extends and overrides a controller responsibility with OOP.   
 However, when we are building a controller class, having the goal of managing a complex web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard. 
 
