@@ -62,7 +62,7 @@ class EchoController extends Controller
 }
 ``` 
 Now, you must don't take care of `hookViewInitialization` implementation. Simply you must consider that by calling it we are able to initialize the View avoiding the exception.
-By having a `controllers\StandAloneController` we can use it by refactoring `controllers\HelloWorld` in this way:
+By using  `controllers\EchoController` we can now refactor `controllers\HelloWorld` in this way:
 ```php
 <?php
 namespace controllers;
