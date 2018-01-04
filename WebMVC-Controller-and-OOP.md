@@ -31,9 +31,33 @@ You will now obtain an exception:
 
 `framework\exceptions\NotInitializedViewException`
 
-That happens because we invoke the controller\HelloWord standard behavior built and inherited from the parent: the __construct() method (defined into the abstract framework\Controller class). This __construct(), as standard and automatic behavior, try to connect to a View but when it tries to show the View it throws an exception because the design of the View was never initialized (does not exist anymore).
+That happens because we invoke the controller\HelloWord standard behavior built and inherited from the parent: the __construct() method defined into the abstract framework\Controller class. This __construct(), as standard and automatic behavior, try to connect to a View but when it tries to show the View it throws an exception because the design of the View was never initialized.   
+Fortunately by using the "OOP method overriding" we can design an "Extended and Overridden" version of the framework\Controller class to avoid this exception. With this new version, we are going to be to override the standard Controller behavior with the goal to avoid it to show the View just because we'rent using right now. Take a look to the following class:
+```php
+<?php
+namespace controllers;
 
+use framework\Controller;
 
+class StandAloneController extends Controller
+{
+     /**
+     *  @override __construct()
+     */
+    public function __construct()
+    {
+        parent::__construct();
+        $this->hookView();
+    }
+   /**
+     *  A custom hook to initialize the View design
+     */
+    protected function hookView()
+    {
+        $this->view->replaceTpl(" ");
+    }
+}
+``` 
 
 
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
