@@ -4,7 +4,7 @@ In this section, you will learn how to use the OOP inheritance and method overri
 
 ## OOP inheritance and methods overriding
 In the previous example, we used the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class.   
-Now we will give you another example regarding another OOP feature: **method overriding**, but before you must know that the main responsibility of a WebMVC Controller is to represent a callable interface from HTTP request and also to establish native cooperation with two external classes: View and Model. We will discuss them in depth later but, right now you must take into consideration that any time you invoke a controller from HTTP, its default, and automatic behavior is to connects a View to a Model. Then, automatically, WevMVC will show you the GUI design managed by the connected View.
+Now we will give you another example regarding another OOP feature: **method overriding**, but before you must know that the main responsibility of a WebMVC Controller is to represent a callable interface of some application logic from HTTP request and also to establish automatic cooperation with two external classes: View and Model. We will discuss them in depth later but, right now you must take into consideration that any time you invoke a controller from HTTP, its default, and automatic behavior is to connects a View to a Model. Then, automatically, WevMVC will show you the GUI design managed by the connected View.
 If you want to see in action this behavior, first reconsidering the previous `controller\HelloWord`:
 
 ```php
