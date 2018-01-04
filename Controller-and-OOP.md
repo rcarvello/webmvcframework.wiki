@@ -1,5 +1,5 @@
 ## Introduction
-In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class. 
+In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
 In this section, you will learn how to use the OOP inheritance and method overriding to handle, generalize, reuse and extend controller responsibility.  Although the example we will show in current page are focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
 
 ## OOP inheritance and methods overriding
