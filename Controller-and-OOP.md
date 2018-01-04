@@ -1,6 +1,4 @@
 ## Introduction
-In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
-However, when we are building a controller class, having the goal of managing a complex web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard.  
 In this section, you will learn how to use the OOP inheritance and method overriding to handle, generalize, reuse and extend controller responsibility.  Although the example we will show in current page are focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
 
 ## OOP inheritance and methods overriding
@@ -79,7 +77,9 @@ class HelloWorld extends StandAloneController
 ```  
 
 
-
+##Intruduction
+In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
+However, when we are building a controller class, having the goal of managing a complex web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard. 
 
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
 With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.  
