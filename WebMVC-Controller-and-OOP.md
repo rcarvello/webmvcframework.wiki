@@ -1,11 +1,25 @@
 ## Introduction
 In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
 However, when we are building a controller class, having the goal of managing a complex web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard.  
-In this section, you will learn how WebMVC, in conjunction with the OOP inheritance and method overriding, provides you with special features to handle, generalize, reuse and extend controller responsibility.   
-Although this section is focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
+In this section, you will learn how to use the OOP inheritance and method overriding to handle, generalize, reuse and extend controller responsibility.  Although the example we will show in current page are focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
 
-## Developing WebMVC controller using OOP inheritance and methods overriding 
-Like we have shown in the previous example we can use the class extension to take the advantages of extending a "_abstract responsibility_" of `framework\Controller` class to "_more and specialized responsibilities_" of `controllers\HelloWorld` class.   
+## OOP inheritance and methods overriding applied to Controller 
+Like we have shown in the previous example we can use the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class. Now we will give you another example regarding another OOP feature: **method overriding**:   
+The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary MVC entity: Controller and View. We will discuss the View later but, right now you must take into consideration that any time you use a Controller, its default and automatic behavior is to require a View to connect with it and then show it.   
+
+In fact, if you want to see in action this behavior, by considering controller\HelloWord of just type:  
+ 
+`http://localhost/hello_world`
+
+You will obtain an exception:   
+
+`framework\exceptions\NotInitializedViewException`
+
+That happens because we invoke the controller\HelloWord standard behavior inherited from the parent: the __construct() method defined into the abstract framework\Controller class. This __construct(), as standard and automatic behavior, try to connect and to show a View but the View was never initialized, so it throw an exception.
+
+
+
+
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
 With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.  
 The examples below will show you the facilities using the autorun method.   
