@@ -38,6 +38,6 @@
    4. [Cookies](#)
 10. [Logic Hook](#)
 11. [Services and API](#)
-   1. [Using JSON](#)
-   12 [Developing RESTFUL API](#)
+   1. [JSON](#)
+   2. [REST API](#)
 12. [Error Handling](#)
