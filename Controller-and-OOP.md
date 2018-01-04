@@ -5,7 +5,7 @@ In this section, you will learn how to use the OOP inheritance and method overri
 
 ## OOP inheritance and methods overriding
 Like we have shown in the previous example we can use the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class. Now we will give you another example regarding another OOP feature: **method overriding**:   
-The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary entity: View and Mode. We will discuss them later but, right now you must take into consideration that any time you use a Controller, its default, and automatic behavior is to require a View to connect with it and then show it. It also connects to a MySQL Database managed by a Model.  
+The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary entity: View and Model. We will discuss them later but, right now you must take into consideration that any time you use a Controller, its default, and automatic behavior is to require a View to connect with it and then WebMVC shows its design. It contemporary connects to a MySQL Database managed by a Model.  
 
 In fact, if you want to see in action this behavior, first reconsidering the controller\HelloWord:
 
@@ -31,7 +31,7 @@ You will now obtain an exception:
 
 `framework\exceptions\NotInitializedViewException`
 
-That happens because we invoke the controller\HelloWord standard behavior built and inherited from the parent: the __construct() method defined into the abstract framework\Controller class. This __construct(), as standard and automatic behavior, try to connect to a View but when it tries to show the View it throws an exception because the design of the View was never initialized.   
+That happens because we invoke the controller\HelloWord standard behavior built and inherited from the parent: the __construct() method defined into the abstract framework\Controller class. This __construct(), as standard and automatic behavior, try to connect to a View but when WebMVC tries to show the View it throws an exception because the design of the View was never initialized.   
 Fortunately by using the "OOP method overriding" we can design an "Extended and Overridden" version of the framework\Controller class to avoid this exception. With this new version, we are going to be to override the standard Controller behavior with the goal to create a hook to the View initialization because we are not using it right now but, in the same time, we want to avoid the `framework\exceptions\NotInitializedViewException`. Take a look at the following class:
 
 ```php
