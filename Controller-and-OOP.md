@@ -61,7 +61,7 @@ class EchoController extends Controller
     }
 }
 ``` 
-In this version, we override the standard parent behavior by building ad calling a hook to the View initialization,  because we haven't the need of using a GUI design. You must don't take care, right now, of `hookViewInitialization` implementation. Simply you must consider that by calling it we are able to initialize the View avoiding the exception.   
+In this version, we override the standard parent behavior by building (and automatically calling) a hook to the View initialization,  because we haven't the need of using a GUI design. You must don't take care, right now, of `hookViewInitialization` implementation. Simply you must consider that by calling it we are able to initialize the View avoiding the exception.   
 So with the availability of `controllers\EchoController`, in witch a GUI design is always initialized, we can now refactor the previous  `controllers\HelloWorld` in this way:
 ```php
 <?php
