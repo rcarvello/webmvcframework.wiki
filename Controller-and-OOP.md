@@ -3,9 +3,9 @@ In OOP we build classes following the principle of the '_single responsibility_'
 However, when we are building a controller class, having the goal of managing a complex web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard.  
 In this section, you will learn how to use the OOP inheritance and method overriding to handle, generalize, reuse and extend controller responsibility.  Although the example we will show in current page are focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model entities of WevMVC (which we will discuss later).
 
-## OOP inheritance and methods overriding applied to Controller 
+## OOP inheritance and methods overriding
 Like we have shown in the previous example we can use the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class. Now we will give you another example regarding another OOP feature: **method overriding**:   
-The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary MVC entity: Controller and View. We will discuss the View later but, right now you must take into consideration that any time you use a Controller, its default and automatic behavior is to require a View to connect with it and then show it.   
+The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary entity: View and Mode. We will discuss them later but, right now you must take into consideration that any time you use a Controller, its default, and automatic behavior is to require a View to connect with it and then show it. It also connects to a MySQL Database managed by a Model.  
 
 In fact, if you want to see in action this behavior, by reconsidering the controller\HelloWord:
 
