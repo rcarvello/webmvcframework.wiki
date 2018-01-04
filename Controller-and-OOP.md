@@ -7,7 +7,7 @@ In this section, you will learn how to use the OOP inheritance and method overri
 Like we have shown in the previous example we can use the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class. Now we will give you another example regarding another OOP feature: **method overriding**:   
 The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary entity: View and Mode. We will discuss them later but, right now you must take into consideration that any time you use a Controller, its default, and automatic behavior is to require a View to connect with it and then show it. It also connects to a MySQL Database managed by a Model.  
 
-In fact, if you want to see in action this behavior, by reconsidering the controller\HelloWord:
+In fact, if you want to see in action this behavior, first reconsidering the controller\HelloWord:
 
 ```php
 <?php
