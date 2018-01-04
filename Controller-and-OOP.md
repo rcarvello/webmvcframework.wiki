@@ -78,8 +78,8 @@ class HelloWorld extends StandAloneController
 ```  
 
 
-##Intruduction
-In OOP we build classes following the principle of the '_single responsibility_'  that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
+##TODO Introduction AUTORUN of next section
+In the previous section, we speak about the principle of the '_single responsibility_'  and how extends and overrides a controller responsibility with OOP.   
 However, when we are building a controller class, having the goal of managing a complex web page, we could involve different computational tasks inside a controller and be being compliance to this principle can be hard. 
 
 WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
