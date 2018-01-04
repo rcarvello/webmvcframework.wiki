@@ -13,7 +13,7 @@
    2. [MySQL ORM](#)
 6. [Software decomposition](#)
    1. [System decomposition](#)
-   2. [Custom Business Objects](#)
+   2. [Business Objects](#)
    3. [Content Based decomposition](#)
    4. [Decomposition by localization](#)
    5. [Skills and technologies decomposition](#)
