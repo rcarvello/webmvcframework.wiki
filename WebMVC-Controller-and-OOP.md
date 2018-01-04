@@ -7,15 +7,31 @@ In this section, you will learn how to use the OOP inheritance and method overri
 Like we have shown in the previous example we can use the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class. Now we will give you another example regarding another OOP feature: **method overriding**:   
 The main responsibility of a WebMVC Controller regards to establish native cooperation between two basilary MVC entity: Controller and View. We will discuss the View later but, right now you must take into consideration that any time you use a Controller, its default and automatic behavior is to require a View to connect with it and then show it.   
 
-In fact, if you want to see in action this behavior, by considering controller\HelloWord of just type:  
- 
+In fact, if you want to see in action this behavior, by reconsidering the controller\HelloWord:
+
+```php
+<?php
+namespace controllers;
+
+use framework\Controller;
+
+class HelloWorld extends Controller
+{
+    public function sayHello()
+    {
+        echo "Hello World";
+    }
+}
+```  
+But, instead of typing  `http://localhost/hello_world/say_hello`, like we made in the previous example, just invoking HelloWord without any method by typing:
+
 `http://localhost/hello_world`
 
-You will obtain an exception:   
+You will now obtain an exception:   
 
 `framework\exceptions\NotInitializedViewException`
 
-That happens because we invoke the controller\HelloWord standard behavior inherited from the parent: the __construct() method defined into the abstract framework\Controller class. This __construct(), as standard and automatic behavior, try to connect and to show a View but the View was never initialized, so it throw an exception.
+That happens because we invoke the controller\HelloWord standard behavior built and inherited from the parent: the __construct() method (defined into the abstract framework\Controller class). This __construct(), as standard and automatic behavior, try to connect to a View but when it tries to show the View it throws an exception because the design of the View was never initialized (does not exist anymore).
 
 
 
