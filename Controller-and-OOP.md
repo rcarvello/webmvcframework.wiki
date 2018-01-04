@@ -30,7 +30,7 @@ By now we are requesting the execution of  HelloWorld standard behavior and we w
 `framework\exceptions\NotInitializedViewException`
 
 Are you surprised? That happens because, by typing  `http://localhost/hello_world`, we invoke the controller\HelloWord standard behavior built and inherited from its parent: the `__construct()` method defined into the abstract `framework\Controller` class. The parent  `__construct()`, implements the following behavior: it uses a generic and null View when it does not have any reference to a custom instance of it. It does the same for the Model. But, when WebMVC tries to show the View it throws an exception because the design of a generic null View, by default, is not initialized. In the example, we have an uninitialized design because we are just echoing a message rather than using a GUI design.   
-Fortunately, by using the OOP method overriding we can build an extended version, we call it `controllers\EchoController`,  of `framework\Controller` that will implement an "overridden" behavior with the purpose of avoiding the exception when we don't want use any GUI design.  So, by developing this new version, we are going to be to override the standard parent behavior with the goal to create a hook to the View initialization because we haven't the need of using a GUI design.
+Fortunately, by using the OOP method overriding we can build an extended version, we call it `controllers\EchoController`,  of `framework\Controller` that will implement an "overridden" behavior with the purpose of avoiding the exception when we don't want use any GUI design.   
 Take a look at the following class:
 
 ```php
