@@ -2,9 +2,8 @@
 
 In this section, you will learn about the key design principles and guidelines for software architecture. Software architecture is often described as the organization or structure of a system, where the system represents a collection of components that accomplish a specific function or set of functions. In other words, architecture is focused on organizing components to support specific functionality. This organization of functionality is often referred to as grouping components into “areas of concern.” Th figure below illustrates common application architecture with components grouped by different areas of concern.   
 
-FIGURA.png   
-
-
+![System Architecture](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/sistem_architecture.png)
+   
 In addition to the grouping of components, other areas of concern focus on the interaction between the components and how different components work together. The guidelines in this chapter examine different areas of concern that you should consider when designing the architecture of your application.
 
 ## Key Design Principles
