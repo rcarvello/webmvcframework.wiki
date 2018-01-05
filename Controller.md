@@ -34,7 +34,7 @@ You should see:
 
 Congratulations, you have just developed and executed your first application using WebMVC!
 
-## Explanation: How to code and execute a WebMVC Controller
+## Explanation: How coding and executing Controller
 WebMVC requires you code a custom Controller for implementing application logic. In general, a controller has the responsibility to handle the logic and the control flow of a software application. To do this you must create a PHP Class that extends the `framework\Controller` and you save it under the `controllers` directory. In the previous example, in fact, we coded a simple Controller `HelloWorld` under `controllers`. Then we ran it by requesting it from browser URL simply by typing its name and its `sayHello`method by using a **WebMVC convention** for typing the URL request. This notation is very intuitive because it mirrors the CamelCase notation used when coding classes and method. It simply consists of typing the HTTP request by specifying both the Controller and its method name to execute in lower case and by separating them with a slash. It also requires an underscore for separating an eventual occurrence of composite names for the controller or for methods names. That's it all.    
 Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation and method invocation in order to avoid tedious operations of configuration for running the controllers.
 
