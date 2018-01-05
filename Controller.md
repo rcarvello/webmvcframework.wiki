@@ -44,7 +44,7 @@ WebMVC requires you code a custom Controller for implementing application logic.
 
 then we assembled controller ad method into an HTTP request (by assuming localhost as the application's server root):
 
-**http://localhost/hello_world/say_hello**  
+`http://localhost/hello_world/say_hello`  
 
 That's it all.  
   
