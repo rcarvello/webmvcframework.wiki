@@ -52,75 +52,77 @@ However, you must also make a cost/value determination on the investment you mak
 
 ## Components, Modules, and Functions
 
-A component or an object should not rely on internal details of other components or objects. Each component or object should call a method of another object or component, and that method should have information about how to process the request and, if appropriate, how to route it to appropriate subcomponents or other components. This helps to create an application that is more maintainable and adaptable.
-Do not overload the functionality of a component. For example, a UI processing component should not contain data access code or attempt to provide additional functionality. Overloaded components often have many functions and properties providing business functionality mixed with crosscutting functionality such as logging and exception handling. The result is a design that is very error prone and difficult to maintain. Applying the single responsibility and separation of concerns principles will help you to avoid this.
-Understand how components will communicate with each other. This requires an understanding of the deployment scenarios your application must support. You must determine if all components will run within the same process, or if communication across physical or process boundaries must be supported—perhaps by implementing message-based interfaces.
-Keep crosscutting code abstracted from the application business logic as far as possible. Crosscutting code refers to code related to security, communications, or operational management such as logging and instrumentation. Mixing the code that implements these functions with the business logic can lead to a design that is difficult to extend and maintain. Changes to the crosscutting code require touching all of the business logic code that is mixed with the crosscutting code. Consider using frameworks and techniques (such as aspect oriented programming) that can help to manage crosscutting concerns.
-Define a clear contract for components. Components, modules, and functions should define a contract or interface specification that describes their usage and behavior clearly. The contract should describe how other components can access the internal functionality of the component, module, or function; and the behavior of that functionality in terms of pre-conditions, post-conditions, side effects, exceptions, performance characteristics, and other factors.
-Key Design Considerations
+**A component or an object should not rely on internal details of other components or objects**. Each component or object should call a method of another object or component, and that method should have information about how to process the request and, if appropriate, how to route it to appropriate subcomponents or other components. This helps to create an application that is more maintainable and adaptable.    
+
+**Do not overload the functionality of a component**. For example, a UI processing component should not contain data access code or attempt to provide additional functionality. Overloaded components often have many functions and properties providing business functionality mixed with crosscutting functionality such as logging and exception handling. The result is a design that is very error prone and difficult to maintain. Applying the single responsibility and separation of concerns principles will help you to avoid this.    
+
+**Understand how components will communicate with each other**. This requires an understanding of the deployment scenarios your application must support. You must determine if all components will run within the same process, or if communication across physical or process boundaries must be supported—perhaps by implementing message-based interfaces.    
+
+**Keep crosscutting code abstracted from the application business logic as far as possible**. Crosscutting code refers to code related to security, communications, or operational management such as logging and instrumentation. Mixing the code that implements these functions with the business logic can lead to a design that is difficult to extend and maintain. Changes to the crosscutting code require touching all of the business logic code that is mixed with the crosscutting code. Consider using frameworks and techniques (such as aspect oriented programming) that can help to manage crosscutting concerns.   
+
+**Define a clear contract for components**. Components, modules, and functions should define a contract or interface specification that describes their usage and behavior clearly. The contract should describe how other components can access the internal functionality of the component, module, or function; and the behavior of that functionality in terms of pre-conditions, post-conditions, side effects, exceptions, performance characteristics, and other factors.
+
+## Key Design Considerations
 This guide describes the major decisions that you must make, and which help to ensure that you consider all of the important factors as you begin and then iteratively develop your architecture design. The major decisions, briefly described in the following sections, are:
 
-Determine the Application Type
-Determine the Deployment Strategy
-Determine the Appropriate Technologies
-Determine the Quality Attributes
-Determine the Crosscutting Concerns
-For a more detailed description of the design process, see Chapter 4 "A Technique for Architecture and Design."
+* Determine the Application Type
+* Determine the Deployment Strategy
+* Determine the Appropriate Technologies
+* Determine the Quality Attributes
+* Determine the Crosscutting Concerns
 
-Determine the Application Type
-Choosing the appropriate application type is the key part of the process of designing an application. Your choice is governed by your specific requirements and infrastructure limitations. Many applications must support multiple types of client, and may make use of more than one of the basic archetypes. This guide covers the following basic application types:
 
-Applications designed for mobile devices.
-Rich client applications designed to run primarily on a client PC.
-Rich Internet applications designed to be deployed from the Internet, which support rich UI and media scenarios.
-Service applications designed to support communication between loosely coupled components.
-Web applications designed to run primarily on the server in fully connected scenarios.
+### Determine the Application Type
+Choosing the appropriate application type is the key part of the process of designing an application. Your choice is governed by your specific requirements and infrastructure limitations. Many applications must support multiple types of client, and may make use of more than one of the basic archetypes. This guide covers the following basic application types:  
+
+* Applications designed for mobile devices.
+* Rich client applications designed to run primarily on a client PC.
+* Rich Internet applications designed to be deployed from the Internet, which support rich UI and media scenarios.
+* Service applications designed to support communication between loosely coupled components.
+* Web applications designed to run primarily on the server in fully connected scenarios.   
+
 In addition, it provides information and guidelines for some more specialist application types. These include the following:
 
-Hosted and cloud-based applications and services.
-Office Business Applications (OBAs) that integrate Microsoft Office and Microsoft server technologies.
-SharePoint Line of Business (LOB) applications that provide portal style access to business information and functions.
-For more information about application archetypes, see Chapter 20 "Choosing an Application Type."
+* Hosted and cloud-based applications and services.
+* Office Business Applications (OBAs) that integrate Microsoft Office and Microsoft server technologies.
+* SharePoint Line of Business (LOB) applications that provide portal style access to business information and functions.   
 
-Determine the Deployment Strategy
-Your application may be deployed in a variety of environments, each with its own specific set of constraints such as physical separation of components across different servers, a limitation on networking protocols, firewall and router configurations, and more. Several common deployment patterns exist, which describe the benefits and considerations for a range of distributed and non-distributed scenarios. You must balance the requirements of the application with the appropriate patterns that the hardware can support, and the constraints that the environment exerts on your deployment options. These factors will influence your architecture design.
+### Determine the Deployment Strategy
+Your application may be deployed in a variety of environments, each with its own specific set of constraints such as physical separation of components across different servers, a limitation on networking protocols, firewall and router configurations, and more. Several common deployment patterns exist, which describe the benefits and considerations for a range of distributed and non-distributed scenarios. You must balance the requirements of the application with the appropriate patterns that the hardware can support, and the constraints that the environment exerts on your deployment options. These factors will influence your architecture design.    
 
-For more information about deployment issues, see Chapter 19 "Physical Tiers and Deployment."
+### Determine the Appropriate Technologies
+When choosing technologies for your application, the key factors to consider are the type of application you are developing and your preferred options for application deployment topology and architectural styles. Your choice of technologies will also be governed by organization policies, infrastructure limitations, resource skills, and so on. You must compare the capabilities of the technologies you choose against your application requirements, taking into account all of these factors before making decisions.     
 
-Determine the Appropriate Technologies
-When choosing technologies for your application, the key factors to consider are the type of application you are developing and your preferred options for application deployment topology and architectural styles. Your choice of technologies will also be governed by organization policies, infrastructure limitations, resource skills, and so on. You must compare the capabilities of the technologies you choose against your application requirements, taking into account all of these factors before making decisions.
-
-For more information about technologies available on the Microsoft platform, see Appendix A "The Microsoft Application Platform."
-
-Determine the Quality Attributes
+### Determine the Quality Attributes
 Quality attributes—such as security, performance, and usability—can be used to focus your thinking on the critical problems that your design should solve. Depending on your requirements, you might need to consider every quality attribute covered in this guide, or you might only need to consider a subset. For example, every application design must consider security and performance, but not every design needs to consider interoperability or scalability. Understand your requirements and deployment scenarios first so that you know which quality attributes are important for your design. Keep in mind that quality attributes may conflict; for example, security often requires a tradeoff against performance or usability.
 
 When designing to accommodate quality attributes, consider the following guidelines:
 
-Quality attributes are system properties that are separate from the functionality of the system.
-From a technical perspective, implementing quality attributes can differentiate a good system from a bad one.
-There are two types of quality attributes: those that are measured at run time, and those that can only be estimated through inspection.
-Analyze the tradeoffs between quality attributes.
-Questions you should ask when considering quality attributes include:
+* Quality attributes are system properties that are separate from the functionality of the system.
+* From a technical perspective, implementing quality attributes can differentiate a good system from a bad one.
+* There are two types of quality attributes: those that are measured at run time, and those that can only be estimated through inspection.
+* Analyze the tradeoffs between quality attributes.   
 
-What are the key quality attributes required for your application? Identify them as part of the design process.
-What are the key requirements for addressing these attributes? Are they actually quantifiable?
-What are the acceptance criteria that will indicate that you have met the requirements?
-For more information about quality attributes, see Chapter 16 "Quality Attributes."
+Questions you should ask when considering quality attributes include:   
 
-Determine the Crosscutting Concerns
+* What are the key quality attributes required for your application? Identify them as part of the design process.
+* What are the key requirements for addressing these attributes? Are they actually quantifiable?
+* What are the acceptance criteria that will indicate that you have met the requirements?    
+
+### Determine the Crosscutting Concerns
 Crosscutting concerns represent key areas of your design that are not related to a specific layer in your application. For example, you should consider implementing centralized or common solutions for the following:
 
-A logging mechanism that allows each layer to log to a common store, or log to separate stores in such a way that the results can be correlated afterwards.
-A mechanism for authentication and authorization that passes identities across multiple layers to permit granting access to resources.
-An exception management framework that will work within each layer, and across the layers as exceptions are propagated to the system boundaries.
-A communication approach that you can use to communicate between the layers.
-A common caching infrastructure that allows you to cache data in the presentation layer, the business layer, and the data access layer.
+* A logging mechanism that allows each layer to log to a common store, or log to separate stores in such a way that the results can be correlated afterwards.
+* A mechanism for authentication and authorization that passes identities across multiple layers to permit granting access to resources.
+* An exception management framework that will work within each layer, and across the layers as exceptions are propagated to the system boundaries.
+* A communication approach that you can use to communicate between the layers.
+* A common caching infrastructure that allows you to cache data in the presentation layer, the business layer, and the data access layer.  
+
 The following list describes some of the key crosscutting concerns that you must consider when architecting your applications:
 
-Instrumentation and logging. Instrument all of the business-critical and system-critical events, and log sufficient details to recreate events in your system without including sensitive information.
-Authentication. Determine how to authenticate your users and pass authenticated identities across the layers.
-Authorization. Ensure proper authorization with appropriate granularity within each layer, and across trust boundaries.
-Exception management. Catch exceptions at functional, logical, and physical boundaries; and avoid revealing sensitive information to end users.
-Communication. Choose appropriate protocols, minimize calls across the network, and protect sensitive data passing over the network.
-Caching. Identify what should be cached, and where to cache, to improve your application’s performance and responsiveness. Ensure that you consider Web farm and application farm issues when designing caching.
+* Instrumentation and logging. Instrument all of the business-critical and system-critical events, and log sufficient details to recreate events in your system without including sensitive information.
+* Authentication. Determine how to authenticate your users and pass authenticated identities across the layers.
+* Authorization. Ensure proper authorization with appropriate granularity within each layer, and across trust boundaries.
+* Exception management. Catch exceptions at functional, logical, and physical boundaries; and avoid revealing sensitive information to end users.
+* Communication. Choose appropriate protocols, minimize calls across the network, and protect sensitive data passing over the network.
+* Caching. Identify what should be cached, and where to cache, to improve your application’s performance and responsiveness. Ensure that you consider Web farm and application farm issues when designing caching.
