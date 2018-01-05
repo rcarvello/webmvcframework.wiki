@@ -2,7 +2,7 @@
 2. [How WebMVC works](https://github.com/rcarvello/webmvcframework/wiki/How-WebMVC-works)
 3. [Setup and Configuration](https://github.com/rcarvello/webmvcframework/wiki/Quick-start)
    1. [Optional configurations](#)
-3. [Controller](https://github.com/rcarvello/webmvcframework/wiki/First-example)
+3. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
    1. [Controller in depth](#)
 4. [View](https://github.com/rcarvello/webmvcframework/wiki/View)
    1. [Dynamic content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content)
