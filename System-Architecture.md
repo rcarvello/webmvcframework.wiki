@@ -4,7 +4,7 @@ In this section, you will learn about the key design principles and guidelines f
 
 ![System Architecture](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/sistem_architecture.png)
    
-In addition to the grouping of components, other areas of concern focus on the interaction between the components and how different components work together. The guidelines in this chapter examine different areas of concern that you should consider when designing the architecture of your application.
+In addition to the grouping of components, other areas of concern focus on the interaction between the components and how different components work together. The guidelines in this page examine different areas of concern that you should consider when designing the architecture of your application.
 
 ## Key Design Principles
 When getting started with your design, keep in mind the key principles that will help you to create an architecture that adheres to proven principles, minimizes costs and maintenance requirements, and promotes usability and extendibility. The key principles are:  
