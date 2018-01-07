@@ -92,13 +92,13 @@ Your application may be deployed in a variety of environments, each with its own
 When choosing technologies for your application, the key factors to consider are the type of application you are developing and your preferred options for application deployment topology and architectural styles. Your choice of technologies will also be governed by organization policies, infrastructure limitations, resource skills, and so on. You must compare the capabilities of the technologies you choose against your application requirements, taking into account all of these factors before making decisions.     
 
 ### Determine the Quality Attributes
-Quality attributes—such as security, performance, and usability—can be used to focus your thinking on the critical problems that your design should solve. Depending on your requirements, you might need to consider every quality attribute covered in this guide, or you might only need to consider a subset. For example, every application design must consider security and performance, but not every design needs to consider interoperability or scalability. Understand your requirements and deployment scenarios first so that you know which quality attributes are important for your design. Keep in mind that quality attributes may conflict; for example, security often requires a tradeoff against performance or usability.
+Quality attributes, such as security, performance, and usability, can be used to focus your thinking on the critical problems that your design should solve. Depending on your requirements, you might need to consider every quality attribute covered in this section, or you might only need to consider a subset. For example, every application design must consider security and performance, but not every design needs to consider interoperability or scalability. Understand your requirements and deployment scenarios first so that you know which quality attributes are important for your design. Keep in mind that quality attributes may conflict; for example, security often requires a tradeoff against performance or usability.
 
 When designing to accommodate quality attributes, consider the following guidelines:
 
 * Quality attributes are system properties that are separate from the functionality of the system.
 * From a technical perspective, implementing quality attributes can differentiate a good system from a bad one.
-* There are two types of quality attributes: those that are measured at run time, and those that can only be estimated through inspection.
+* There are two types of quality attributes: those that are measured at runtime, and those that can only be estimated through inspection.
 * Analyze the tradeoffs between quality attributes.   
 
 Questions you should ask when considering quality attributes include:   
