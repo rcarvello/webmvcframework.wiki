@@ -83,8 +83,7 @@ Choosing the appropriate application type is the key part of the process of desi
 In addition, it provides information and guidelines for some more specialist application types. These include the following:
 
 * Hosted and cloud-based applications and services.
-* Office Business Applications (OBAs) that integrate Microsoft Office and Microsoft server technologies.
-* SharePoint Line of Business (LOB) applications that provide portal style access to business information and functions.   
+* Office Business Applications that integrate desktop or client/server technologies. 
 
 ### Determine the Deployment Strategy
 Your application may be deployed in a variety of environments, each with its own specific set of constraints such as physical separation of components across different servers, a limitation on networking protocols, firewall and router configurations, and more. Several common deployment patterns exist, which describe the benefits and considerations for a range of distributed and non-distributed scenarios. You must balance the requirements of the application with the appropriate patterns that the hardware can support, and the constraints that the environment exerts on your deployment options. These factors will influence your architecture design.    
