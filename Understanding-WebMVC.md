@@ -5,7 +5,7 @@ After reading this introduction, you should understand how the different parts o
 ## Basic organization of a WebMVC application
 Building a WebMVC application requires you to put your custom code into four **special folders** of server application root folder: **models**, **views**, **templates**, and **controllers**. As you might guess from the folder names, these folders contain the classes for implementing models, views, and controllers. About the templates folder, the only thing you must be known is that it will contain the HTML code that will be used by WebMVC PHP classes to generate the dynamic page of your application. The figure below shows the tree structure for folders:  
 
-FIGURE HERE FOR SHOWING AND HIGHLIGHTING THE DIRECTORY TREE
+![WebMVC Folders Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCFolders.png)
 
 ## Load and Dispatch by convention
 When you build a traditional PHP application, there is a one-to-one correspondence between a URL and a PHP page. If you make an HTTP request like `http://server/home.php` from the server, then there had better be a page on disk named `home.php`. If the `home.php` file does not exist, you get an ugly 404 - Page Not Found error.
