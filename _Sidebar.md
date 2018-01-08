@@ -1,5 +1,5 @@
 1. [Home](https://github.com/rcarvello/webmvcframework/wiki/Home)
-2. [How WebMVC works](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
+2. [Understanding WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
 3. [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup)
    1. [Optional configurations](#)
 3. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
@@ -45,3 +45,9 @@
 14. [Tools](#)
     1. [MVC Instance skeleton builder](#)
     2. [MySQL to ORM Builder](#)
+15. [Development Best Pratics](#)
+    1. [System Architecture](https://github.com/rcarvello/webmvcframework/wiki/System-Architecture)
+    2. [Web Development](#)
+    3. [API Development](#)
+    4. [Mobile Development](#)
+   
