@@ -42,8 +42,6 @@ define('DBPORT', '3306');
  */
 define("SITEURL","http://PUT_YOUR_HOST/PUT_YOUR_WEB_FOLDER");
 ```
-## Summary
-You learn how quickly setup and configure the framewor
 
 ## Whats next
 In the next section, we shall see how to set optional parameters.
