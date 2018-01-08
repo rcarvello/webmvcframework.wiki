@@ -1,5 +1,5 @@
 1. [Home](https://github.com/rcarvello/webmvcframework/wiki/Home)
-2. [How WebMVC works](https://github.com/rcarvello/webmvcframework/wiki/How-WebMVC-works)
+2. [How WebMVC works](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
 3. [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup)
    1. [Optional configurations](#)
 3. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
