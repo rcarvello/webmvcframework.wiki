@@ -1,11 +1,14 @@
-# Software requirements
+## Introduction
+This section provides you with information for download, setup and configures WebMVC framework.
+
+## Software requirements
 In order to develop using WebMVC framework you need:
 * Operating System: Linux, Mac or Windows
 * Server: Apache web server with mod_rewrite enabled
 * Database: MySql (from 5.0 to the latest version)
 * Programming language: PHP (from 5.3 to the latest version) with DOM and mysqli extensions
 
-# Setup and configuration
+## Setup and configuration
 To install the framework:
 1. Download it from Github
 2. Create a project folder in the root folder of your web server
@@ -39,5 +42,8 @@ define('DBPORT', '3306');
  */
 define("SITEURL","http://PUT_YOUR_HOST/PUT_YOUR_WEB_FOLDER");
 ```
+## Summary
+You learn how quickly setup and configure the framewor
 
+## Whats next
 In the next section, we shall see how to set optional parameters.
