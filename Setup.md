@@ -8,9 +8,9 @@ In order to develop using WebMVC framework you need:
 # Setup and configuration
 To install the framework:
 1. Download it from Github
-2. Create a project in the root folder of your web server
+2. Create a project folder in the root folder of your web server
 3. Copy all the directories downloaded from Github into the project folder
-4. Modify the following lines of config/application.config.php" according to your db and web server
+4. Go into the project folder and modify the following lines of config/application.config.php" according to your db and web server
 ```php
 /**
  *  MySQL User
