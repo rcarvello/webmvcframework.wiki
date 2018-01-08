@@ -10,4 +10,6 @@ The main goals of the framework are:
 * Provides generalized software components for the implementation of some recurring problems in web development.
 
 Follow this wiki to learn and to start using the functionalities that the framework offers to you!
+<p>P</p>
+<input type="button" value="test">
 
