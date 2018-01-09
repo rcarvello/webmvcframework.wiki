@@ -29,12 +29,12 @@ In WebMVC model is provided by the `framework\Model` concrete class that has the
 The framework also provides you with a tool for automatically generating all the Model classes needed to manage all tables of a specific MySQL schema.
 
 ## Naming convention for Controller, View, Template, and Model
-With WebMVC you can use a single name for all the parts that work together to perform an action.  For example, if you are designing the home page of your site, you can use the name "Home", for all the parts that will characterize its realization, such as: the Controller, the View, the Template and the Model (and also other possible parts which we will show you later).     
+With WebMVC you can use a single name for all the parts that work together to perform an action.  For example, if you are designing the home page of your site, you can use the name "Home", for all the parts that will characterize its realization, such as: the Controller, the View, the Template and the Model (and also other possible parts which we will show you later). See the following figure:        
 
 FIGURE  
 
-From a conceptual point of view, this means that you can specify a name that identifies a "**WebMVC Entity**" representing the relationship of many computational elements that cooperate together. Each element in this relationship can use the same name.
-The unique identification of a class name is possible using the concept of namespace; this convention allows avoiding the proliferation of names or naming conflicts in complex projects.    
+From a conceptual point of view, this means that you can specify a name that identifies a "**WebMVC Entity**" (Home in the example) representing the relationship of many computational elements that cooperate together. Each element in this relationship can use the same name.   
+Although we can use the same name in different classes, the unique identification of a class name is possible using the concept of namespace; this convention allows avoiding the proliferation of names or naming conflicts in complex projects.    
 See the positioning of the Home classes for the controller, view, model as well as the template home.html.tpm, in the directory hierarchy of WebMVC. How we will discuss later, with WebMVC a directory, often, identifies a namespace
 
 ## Summary
