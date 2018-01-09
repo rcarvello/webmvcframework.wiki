@@ -34,7 +34,8 @@ With WebMVC you can use a single name for all the parts that work together to pe
 FIGURE  
 
 From a conceptual point of view, this means that you can specify a name that identifies a "**WebMVC Entity**" representing the relationship of many computational elements that cooperate together. Each element in this relationship can use the same name.
-The unique identification of a class name is possible using the concept of namespace; this convention allows avoiding the proliferation of names or naming conflicts in complex projects. See the positioning of the Home classes for the controller view, model as well as the template home.html.tpm, in the directory hierarchy of WebMVC.
+The unique identification of a class name is possible using the concept of namespace; this convention allows avoiding the proliferation of names or naming conflicts in complex projects.    
+See the positioning of the Home classes for the controller, view, model as well as the template home.html.tpm, in the directory hierarchy of WebMVC. How we will discuss later, with WebMVC a directory, often, identifies a namespace
 
 ## Summary
 In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application.
