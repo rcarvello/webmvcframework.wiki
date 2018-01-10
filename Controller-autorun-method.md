@@ -153,55 +153,22 @@ class HomeThird extends HelloSecond
     }
 }
 ```
-Now by calling
+Now by requesting **http://localhost/hello_second** output will be:    
 
+**Hello World**   
+**HelloSecond main responsibility**     
+**Message representing a specific behavior of HelloSecond controller**   
 
+while, by requesting **http://localhost/hello_third** output will be:   
 
+**Hello World**   
+**HelloThird main responsibility**     
+**Message representing a specific behavior of HelloThird controller**   
 
-//TODO - ONLY NOTES 
-  "Bootstrap" mobile version of the previous page. So we do the job simply by extending the **controllers\Home.php** and by creating **controllers\HomeBootstrap.php** in which we override autorun to instructing the controller to load a different design.   
-See the code below:
-```php
-namespace controllers;
+So we simply added specific responsibilities to an extended controller without the need of override the __construct(),
 
-use controllers\Home;
+## Summary
+//TODO
 
-class HomeSecondod extends Home
-{
-    /**
-     * @override autorun($parameters = null)
-     */
-    protected function autorun($parameters = null)
-    {
-        /**
-         * Replaces the GUI template of the parent with a Bootstrap 
-         * mobile template coded into templates/home.bootstrap.html.tpl
-         * We used loadCustomTemplate method provided by framework\View
-         */
-        $this->view->loadCustomTemplate("templates/home.bootstrap");
-    }
-}
-```
-Now we use Bootstrap for the mobile template of GUI. Note that it is ineffective on the server-side code developed so far thanks to the features of WebMVC that isolate client-side technologies in external template files
-```html
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Site Home Page</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Bootstrap core CSS -->
-    <link href="http://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet" media="screen">
-</head>
-<body>
-<h1>Welcome to the site HomePage</h1>
-<!-- Bootstrap and jQuery core JS -->
-<script src="http://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
-<script src="http://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
-</body>
-</html>
-```
-Now run by typing:
-
-`http://localhost/home_bootstrap`
-
-You should see the bootstrap mobile version of the homepage 
+## Whats next
+// TODO
