@@ -14,7 +14,7 @@ When building a WebMVC application, in contrast, there is no correspondence betw
 
 In a traditional PHP application, browser requests are mapped to pages. In a WebMVC application, in contrast, browser requests are mapped to controller actions. A PHP application is content-centric. A _**WebMVC application**_, in contrast, _**is application logic centric**_.
 
-In WebMVC any browser request gets mapped to a controller action through a feature called **_Loading_** and **_Dispatching_**. This feature uses an approach named "_convention over configuration_" to automatically handle incoming HTTP requests and routes them to the corresponding controller actions. We will give you later more details about this feature in [First Example](#)
+In WebMVC any browser request gets mapped to a controller action through a feature called **_Loading_** and **_Dispatching_**. This feature uses an approach named "_convention over configuration_" to automatically handle incoming HTTP requests and routes them to the corresponding controller actions. We will give you later more details about this feature in [Controller Page](https://github.com/rcarvello/webmvcframework/wiki/Controller)
 
 ## Understanding Controller
 A Controller is responsible for controlling the way that a user interacts with a WebMVC application. A controller contains the flow control logic for an application. A controller determines what response to send back to a user when a user makes a browser request.    
