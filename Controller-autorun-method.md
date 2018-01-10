@@ -84,7 +84,9 @@ class HelloThird extends HelloSecond
     }
 }
 ```
-and by requesting **http://localhost/hello_third** output will be:   
+
+and by requesting `http://localhost/hello_third` output will be:    
+ 
 **Hello World**   
 **HelloSecond main responsibility**     
 **Message representing a specific behavior of HelloSecond controller**   
