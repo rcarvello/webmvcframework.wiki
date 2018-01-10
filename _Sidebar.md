@@ -3,7 +3,8 @@
    1. [Optional configurations](#)c
 3. [Understandig WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
 3. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
-   1. [Controller in depth](#)
+   1. [Controller and OOP](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP)
+   2. [Controller autorun method](https://github.com/rcarvello/webmvcframework/wiki/Controller-autorun-method)
 4. [View](https://github.com/rcarvello/webmvcframework/wiki/View)
    1. [Dynamic content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content)
    2. [Data repetition](#)
