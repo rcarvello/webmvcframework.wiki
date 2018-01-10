@@ -166,8 +166,6 @@ while by requesting `http://localhost/hello_third` output will be:
 **HelloThird main responsibility**     
 **Message representing a specific behavior of HelloThird controller**   
 
-So we simply added specific responsibilities to an extended controller without the need of override the __construct(),
-
 ## Summary
 In this section, you learned how, by defining an autorun method, you can move a specific behavior, that needs to be automatically executed, outside the __contruct by maintaining having the capability to override in any child's elements.  
 
