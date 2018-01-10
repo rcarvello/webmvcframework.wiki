@@ -28,16 +28,17 @@ The development of a View in the web environment, unlike what happened to the de
 In WebMVC model is provided by the `framework\Model` concrete class that has the responsibility for data management of **MySql**. You can use an instance of this class or extend it with a custom class to save into **models** folder.  
 The framework also provides you with a tool for automatically generating all the Model classes needed to manage all tables of a specific MySQL schema.
 
-## Naming convention for Controller, View, Template, and Model
+## Naming convention 
 With WebMVC you can use a single name for all the parts that work together to perform an action.  For example, if you are designing the home page of your site, you can use the name "Home" (by using PascalCase at the occurrence case of composite word, eg. HomePage), for all the parts that will characterize its realization, such as: the Controller, the View, the Template and the Model (and also other possible parts which we will show you later). See the following figure:        
 
 ![Naming convention](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/naming_convention.png)  
 
 From a conceptual point of view, this means that you can specify a name that identifies a "**WebMVC Entity**" ('_Home_' in the example) representing the relationship of many computational elements that cooperate together. Each element in this relationship can use the same name.   
 Although we can use the same name in different classes, the unique identification of a class name is possible using the concept of namespace; this convention allows avoiding the proliferation of names or naming conflicts in complex projects.      
-In the figure above, in which we used a WebMVC entity name "Home", see the positioning of the `Home.php` classes for the Controller, View, Model in the directory hierarchy of WebMVC. As well as we have been using the name '_Home_' for the template `home.html.tpl` by putting it in the '_templates_' folder. Furthermore, by convention, we specify the name in the lowercase for naming those files, like template ones, doesn't contain classes. In this case at the occurrence of composite words in the entity name, we use an underscore for separating words (eg. hello_world for an entity name HelloWorld)
+In the figure above, in which we used a WebMVC entity name '_Home_', see the positioning of the `Home.php` classes for the Controller, View, Model in the directory hierarchy of WebMVC. As well as we have been using the name '_Home_' for the template `home.html.tpl` by putting it in the '_templates_' folder. Furthermore, by convention, we specify the name in the lowercase for naming those files, like template ones, doesn't contain classes. In this case at the occurrence of composite words in the entity name, we use an underscore for separating words (eg. hello_world for an entity name HelloWorld)   
+
 ## Summary
-In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application.
+In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application
 
 ## Whats next
-How to [setup](https://github.com/rcarvello/webmvcframework/wiki/Quick-start) and [configure](https://github.com/rcarvello/webmvcframework/wiki/Quick-start) WebMVC? 
+//TODO
