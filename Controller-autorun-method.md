@@ -1,10 +1,11 @@
 ## Introduction 
-WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor for an automatic execution.    
-With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the basic responsibility of a parent one without the need to override the parent constructor.  
+When we are building a controller class, having the goal of managing a complex web page, we could involve different both generics and/or specifics computational tasks that must be automatically executed. 
+WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor,  for an automatic execution together with some more specific tasks that must not be inherited into its potential subclasses.    
+With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the parent constructor.  
 The examples below will show you the facilities using the autorun method.   
 
 ##  Examples by using the autorun method
-First, to make a better representation of a controller main responsibility, we need to refactor, in the code below, the previous `controllers\HelloWord`. We now override __construct to enable the automatic execution of its main responsibility, which is simply to show the message "Hello World main responsibility".
+First, to make a better representation of a controller main responsibility, we need to refactor, in the code below, the previous `controllers\HelloWorld`. We now override __construct to enable the automatic execution of its main responsibility, which is simply to show the message "Hello World main responsibility".
 
 ```php
 
@@ -22,7 +23,7 @@ class HelloWorld extends EchoController
     }
 }
 ```
-Now, suppose we want to have a "**_extended_**" version of `controllers\HelloWorld` coded by `controllers\HelloSecond` class. HelloSecond must inherit HelloWorld main responsibility, that is showing the message "_Hello World main responsibility_". We also desire that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as additional behavior, HelloSecond must show in a new line an additional message, "_Hello Message from HelloSecond controller_".    
+Now, suppose we want to have a "**_extended_**" version of `controllers\HelloWorld` coded by `controllers\HelloSecond` class. HelloSecond must inherit HelloWorld main responsibility, that is showing the message "_Hello World main responsibility_". We also desire that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as specific behavior, HelloSecond must show in a new line an additional message, "_Message representing a specific behavior of HelloSecond controller_".    
 To achieve this goal, thanks to the OOP, we can simply override the Home __construct like this:
 ```php
 namespace controllers;
@@ -153,13 +154,13 @@ class HomeThird extends HelloSecond
     }
 }
 ```
-Now by requesting **http://localhost/hello_second** output will be:    
+Now by requesting `http://localhost/hello_second` output will be:    
 
 **Hello World**   
 **HelloSecond main responsibility**     
 **Message representing a specific behavior of HelloSecond controller**   
 
-while, by requesting **http://localhost/hello_third** output will be:   
+while by requesting `http://localhost/hello_third` output will be:   
 
 **Hello World**   
 **HelloThird main responsibility**     
@@ -168,7 +169,7 @@ while, by requesting **http://localhost/hello_third** output will be:
 So we simply added specific responsibilities to an extended controller without the need of override the __construct(),
 
 ## Summary
-//TODO
+In this section, you learned how, by defining an autorun method, you can move a specific behavior, that needs to be automatically executed, outside the __contruct by maintaining having the capability to override in any child's elements.  
 
 ## Whats next
 // TODO
