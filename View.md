@@ -8,7 +8,7 @@ In MVC Design pattern the View layer has the prior responsibility to manage and 
 * creating a custom Controller to handle the View object
   
 So, when you having the need to show an HTML page rather than a simple message (like we made with the EchoController) you must create a template file containing the HTML. Later you also need to manage the template by creating an object of the concrete class  "frameworks\View.php".
-You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity that you are able to instantiate it and run it by an HTTP request.  
+You also need to build a controller in a way to enabling the execution of the view object previously introduced to produce the output. This because the controller is the only MVC entity that you are able to instantiate and run (by typing an HTTP request).  
 
 Pratically:
 
