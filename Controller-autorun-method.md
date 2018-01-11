@@ -27,7 +27,7 @@ class WebPageProductsList extends EchoController
 }
 ```
 We are simulating that this page, together with its specialized responsibility to show products list, it must show may others generics sections, like the site navigation bar, the status bar and credits information. We simply this action just by echoing a respective message.    
-Now suppose we need a new web page, we call it  `controllers\WebPageProductDetail` that must show the same generics section regarding navigation, credits information and status bar but it must show a product detail rather than the products list.  
+Now suppose we need a new web page, we call it  `controllers\WebPageProductDetail`, that must show the same generics section regarding navigation, credits information and status bar but it must show a product detail rather than the products list.  
 We can code `controllers\WebPageProductDetail` in this way:
 ```php
 
@@ -51,7 +51,7 @@ class WebPageProductDetail extends EchoController
     }
 }
 ```
-Although this implementation is correct, it is certainly not the most efficient way because the two classes contain code repetitions necessary to perform the generic actions for showing the navigation bar, the credits information and the status bar.   
+Although this implementation is correct, it is certainly not the most efficient way because the two classes contain code repetitions necessary to perform the (shared) generic actions for showing the navigation bar, the credits information and the status bar.   
 By using autorun, in conjunction with OOP extension, you can code a better version for implementing the previous controllers. See the code below:
 
 ```php
@@ -99,10 +99,11 @@ class WebPageProductDetail extends WebPageProductsList
     }
 }
 ```
-
+In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the two classes specialized behavior.
 
 ## Summary
-With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying its constructor.   In others words, you can think about `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
+With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying its constructor.   
+In others terms, you can think about `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
 
 ## Whats next
 // TODO
