@@ -26,7 +26,7 @@ class WebPageProductsList extends EchoController
     }
 }
 ```
-We are simulating that this page, together with its specialized responsibility to show products list, it must show may others generics sections, like the site navigation bar, the status bar and credits informations.   
+We are simulating that this page, together with its specialized responsibility to show products list, it must show may others generics sections, like the site navigation bar, the status bar and credits information.   
 Now suppose we need a new web page, we call it  `controllers\WebPageProductDetail` that must show the same generics section regarding navigation, credits information and status bar but it must show a product detail rather than the products list.    
 We can code `controllers\WebPageProductDetail` in this way:
 ```php
