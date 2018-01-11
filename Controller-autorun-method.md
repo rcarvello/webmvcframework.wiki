@@ -14,7 +14,7 @@ use controllers\EchoController;
 class WebPageProductsList extends EchoController
 {
     /*
-     * @override controllers\EchoController __construct
+     * @override controllers\EchoController __construct()
      */
     public function __construct()
     {
@@ -39,7 +39,7 @@ use controllers\EchoController;
 class WebPageProductDetail extends EchoController
 {
     /*
-     * @override controllers\EchoController __construct
+     * @override controllers\EchoController __construct()
      */
     public function __construct()
     {
