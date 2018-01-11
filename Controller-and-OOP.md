@@ -44,9 +44,9 @@ use framework\Controller;
 class EchoController extends Controller
 {
     /**
-     *  @override __construct()
+     *  @override framework\Controller __construct()
      */
-    public function framework\Controller __construct()
+    public function __construct()
     {
         parent::__construct();
         $this->hookViewInitialization();
