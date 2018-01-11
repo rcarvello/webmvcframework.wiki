@@ -54,7 +54,7 @@ class WebPageProductsList extends EchoController
 }
 ```
 Although this implementation is correct, it is certainly not the most efficient way because the two classes contain code repetitions necessary to perform the generic actions for showing the navigation bar, the credits information and the status bar.   
-By using autorun, in conjunction with OOP extension, you can code a better release for the previous controllers. See the code below:
+By using autorun, in conjunction with OOP extension, you can code a better version for implementing the previous controllers. See the code below:
 
 ```php
 
