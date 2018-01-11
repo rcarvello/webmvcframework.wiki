@@ -55,7 +55,6 @@ Although this implementation is correct, it is certainly not the most efficient 
 By using autorun, in conjunction with OOP extension, you can code a better version for implementing the previous controllers. See the code below:
 
 ```php
-
 <?php
 namespace controllers;
 
@@ -64,22 +63,22 @@ use controllers\EchoController;
 class WebPageProductsList extends EchoController
 {
     /*
-     * @override controllers\EchoController __construct
+     * @override controllers\EchoController __construct()
      */
     public function __construct()
     {
-        parent::__construct();
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
+        parent::__construct();
     }
-   
-    /*
-     * @override framework\Controller autorun
+
+    /**
+     * @override framework\Controller autorun()
      */
-    protected function autorun()
+    protected function autorun($parameters = null)
     {
-       echo "Building products list <br>";
+        echo "Building products list <br>";
     }
 }
 ```
@@ -89,14 +88,14 @@ namespace controllers;
 
 use controllers\WebPageProductsList;
 
-class WebPageProductDetail extends WebPageProductsList 
+class WebPageProductDetail extends WebPageProductsList
 {
-    /*
-     * @override framework\Controller autorun
+    /**
+     * @override controllers\WebPageProductsList autorun()
      */
-    protected function autorun()
+    protected function autorun($parameters = null)
     {
-       echo "Building product detail <br>";
+        echo "Building product detail <br>";
     }
 }
 ```
