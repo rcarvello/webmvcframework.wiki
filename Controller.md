@@ -38,9 +38,9 @@ Congratulations, you have just developed and executed your first application usi
 ## Explanation: How coding and executing Controller
 WebMVC requires you code a custom Controller for implementing application logic. In general, a controller has the responsibility to handle the logic and the control flow of a software application. To do this you must create a PHP Class that extends the `framework\Controller` and you must save it under the `controllers` directory. That is what we have done with `HelloWorld` controller. Then we ran it by requesting it from browser URL that's mean we typed its name and its `sayHello`method by using a **WebMVC convention**. This notation is very intuitive because it mirrors the PascalCase or CamelCase notation used when coding classes or methods. It simply consists of typing the HTTP request by specifying both the Controller and its method name to execute in lower case and by separating them with a slash. It also requires an underscore for separating an eventual occurrence of composite names for the controller or for methods names. In fact, we typed:  
 
-**hello_world** -> for specifying **HelloWorld** Controller that must mandatory by using PascalCase notation    
+**hello_world** -> for specifying **HelloWorld** Controller that must mandatory named by using the PascalCase notation    
 
-**say_hello** -> for specifying its **sayHello** method that must be mandatory name di by using the camelCase notation
+**say_hello** -> for specifying its **sayHello** method that must be mandatory named by using the camelCase notation
 
 then we assembled controller ad method into an HTTP request (by assuming localhost as the application's server root):
 
