@@ -51,11 +51,11 @@ class WebPageProductDetail extends EchoController
     }
 }
 ```
-Now try to type:
+Now try to type the following HTTP requests to show the results:   
 
-http://localhost/web_page_products_list
-and/or     
-http://localhost/web_page_product_detail
+`http://localhost/web_page_products_list` 
+ and    
+`http://localhost/web_page_product_detail`
 
 Although this implementation is correct, it is certainly not the most efficient way because the two classes contain code repetitions necessary to perform the (shared) generic actions for showing the navigation bar, the credits information and the status bar.   
 By using autorun, in conjunction with OOP extension, you can code a better version for implementing the previous controllers. See the code below:
