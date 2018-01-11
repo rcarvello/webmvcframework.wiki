@@ -1,3 +1,5 @@
+// THIS PAGE IS UNDER CONSTRUCTION
+
 Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. In this paragraph, we expose a solution for a better usage of the View
 
 Suppose we have the same hello_world.html.tpl file of the [previous page](#), but instead of showing a static string or static content, we want to show 'Hello {PersonName}' were {PersonName} can assume different values. With {PersonName} we define a _placeholder_, located somewhere in the template, that we want to substitute with a string representing a name. 
