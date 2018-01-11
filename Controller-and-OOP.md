@@ -4,7 +4,7 @@ In this section, you will learn how to use the OOP inheritance and method overri
 
 ## OOP inheritance and methods overriding
 In the previous example, we used the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class.   
-Now we will give you another example regarding another OOP feature: **method overriding**, but before you must know that the main responsibility of a WebMVC Controller is to represent a callable interface of some application logic from HTTP request and also to establish automatic cooperation with two external classes: View and Model. We will discuss them in depth later but, right now you must take into consideration that any time you invoke a controller from HTTP, its default, and automatic behavior is to connects a View and a Model. Then, automatically, WevMVC will show you the GUI design provided by the connected View.   
+Now we will give you another example regarding another OOP feature: **method overriding**, but before you must know that the main responsibility of a WebMVC Controller is to represent a callable interface of some application logic from HTTP request and also to establish automatic cooperation with two external classes: View and Model. We will discuss those classes in depth later but, right now you must take into consideration that any time you invoke a controller from HTTP, its default, and automatic behavior is to connects a View and a Model entities. Then, automatically, WevMVC will show you the GUI design provided by the connected View.   
 If you want to see in action this behavior, first reconsidering the previous `controller\HelloWord`:
 
 ```php
@@ -25,11 +25,12 @@ But now, instead of typing  `http://localhost/hello_world/say_hello`, like we ma
 
 `http://localhost/hello_world`
 
-By now we are requesting the execution of the HelloWorld standard behavior, supplied by its _construct(), and we will obtain an exception:   
+By now we are requesting the execution of the HelloWorld standard behavior, supplied by its `__construct()`, and we will obtain an exception:   
 
 `framework\exceptions\NotInitializedViewException`
 
-Are you surprised? That happens because, by typing  `http://localhost/hello_world`, we invoke the controller\HelloWord standard behavior built and inherited from its parent: the `__construct()` method whitch is defined into the abstract `framework\Controller` class. The parent  `__construct()`, implements the following behavior: it uses a generic and null View when it does not have any reference to a custom instance of it. It does the same for the Model. But, when WebMVC tries to show the View it throws an exception because the design of a generic null View, by default, is not initialized. In the example, we have an uninitialized design because we are just echoing a message rather than using a GUI design.   
+Are you surprised? That happens because, by typing  `http://localhost/hello_world`, we invoke the controller\HelloWord standard behavior built and inherited from its parent: the `__construct()` method which is defined into the abstract `framework\Controller` class.   
+The parent  `__construct()`, implements the following behavior: it uses a generic and null View when it does not have any reference to a custom instance of it. It does the same for the Model. But, when WebMVC tries to show the View it throws an exception because the design of a generic null View, by default, is not initialized. In the example, we have an uninitialized design because we are just echoing a message rather than using a GUI design.   
 
 Fortunately, by using the OOP method overriding we can build an extended version, we call it `controllers\EchoController`,  of `framework\Controller` that will implement an "overridden" behavior with the purpose of avoiding the exception when we don't want use any GUI design.   
 Take a look at the following class:
@@ -105,7 +106,7 @@ class HelloWorld extends EchoController
 ```
 
 ## Summary
-//TODO
+In this section, you learned how to apply OOP for extending and overriding a controller behavior. You also learned how you can use the __construct to automatically execute some code when instantiating a controller 
 
 ## What's next
-// TODO  
+In the next section, we will speak about interesting feature regarding automatic code execution of a controller: the autorun method.
