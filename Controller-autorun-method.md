@@ -17,6 +17,7 @@ use controllers\EchoController;
 
 class WebPageProductsList extends EchoController
 {
+    @override controllers\EchoController __construct
     public function __construct()
     {
         parent::__construct();
@@ -38,6 +39,7 @@ use controllers\EchoController;
 
 class WebPageProductsList extends EchoController
 {
+    @override controllers\EchoController __construct
     public function __construct()
     {
         parent::__construct();
@@ -60,6 +62,7 @@ use controllers\EchoController;
 
 class WebPageProductsList extends EchoController
 {
+    @override controllers\EchoController __construct
     public function __construct()
     {
         parent::__construct();
@@ -68,6 +71,7 @@ class WebPageProductsList extends EchoController
         echo "Building page credits information <br>";
     }
    
+    @override framework\Controller autorun
     protected function autorun()
     {
        echo "Building producs list<br>";
@@ -82,6 +86,7 @@ use controllers\WebPageProductsList;
 
 class WebPageProductDetail extends WebPageProductsList 
 {
+    @override framework\Controller autorun
     protected function autorun()
     {
        echo "Building product detail t<br>";
