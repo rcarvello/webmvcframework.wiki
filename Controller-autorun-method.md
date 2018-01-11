@@ -51,6 +51,12 @@ class WebPageProductDetail extends EchoController
     }
 }
 ```
+Now try to type:
+
+http://localhost/web_page_products_list
+and/or     
+http://localhost/web_page_product_detail
+
 Although this implementation is correct, it is certainly not the most efficient way because the two classes contain code repetitions necessary to perform the (shared) generic actions for showing the navigation bar, the credits information and the status bar.   
 By using autorun, in conjunction with OOP extension, you can code a better version for implementing the previous controllers. See the code below:
 
@@ -102,7 +108,7 @@ class WebPageProductDetail extends WebPageProductsList
 In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the two classes specialized behavior.
 
 ## Summary
-With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying its constructor.   
+By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying its constructor.   
 In others terms, you can think about `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
 
 ## Whats next
