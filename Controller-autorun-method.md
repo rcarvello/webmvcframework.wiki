@@ -112,4 +112,5 @@ By using the controller `autorun` you have the ability to automatically execute 
 In others terms, you can think about `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
 
 ## Whats next
-// TODO
+Until now we have focused on the main processing entity of WebMVC: the Controller. To clearly showing its basic features, we have introduced an extended version called EchoController, which modifies its basic behavior: that is, interaction with the View.
+From now on we will introduce the use of the View, an essential entity for the creation of web pages.
