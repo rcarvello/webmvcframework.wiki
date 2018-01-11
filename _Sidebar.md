@@ -1,6 +1,6 @@
 1. [Home](https://github.com/rcarvello/webmvcframework/wiki/Home)
 2. [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup)
-   1. [Optional configurations](#)c
+   1. [Optional configurations](#)
 3. [Understandig WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
 3. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
    1. [Controller and OOP](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP)
