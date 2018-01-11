@@ -26,7 +26,7 @@ class WebPageProductsList extends EchoController
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
-        echo "Building products list<br>";
+        echo "Building products list <br>";
     }
 }
 ```
@@ -50,7 +50,7 @@ class WebPageProductsList extends EchoController
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
-        echo "Building product detal information<br>";
+        echo "Building product detal information <br>";
     }
 }
 ```
@@ -82,7 +82,7 @@ class WebPageProductsList extends EchoController
      */
     protected function autorun()
     {
-       echo "Building products list<br>";
+       echo "Building products list <br>";
     }
 }
 ```
@@ -99,7 +99,7 @@ class WebPageProductDetail extends WebPageProductsList
      */
     protected function autorun()
     {
-       echo "Building product detail t<br>";
+       echo "Building product detail <br>";
     }
 }
 ```
