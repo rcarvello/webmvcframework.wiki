@@ -109,4 +109,4 @@ class HelloWorld extends EchoController
 In this section, you learned how to apply OOP for extending and overriding a controller behavior. You also learned how you can use the __construct to automatically execute some code when instantiating a controller 
 
 ## What's next
-In the next section, we will speak about interesting feature regarding automatic code execution of a controller: the autorun method.
+In the next section, we will speak about interesting feature regarding automatic code execution of a controller: the [autorun method](https://github.com/rcarvello/webmvcframework/wiki/Controller-autorun-method).
