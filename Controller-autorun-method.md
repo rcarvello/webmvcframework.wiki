@@ -18,11 +18,11 @@ class WebPageProductsList extends EchoController
      */
     public function __construct()
     {
-        parent::__construct();
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
         echo "Building products list <br>";
+        parent::__construct();
     }
 }
 ```
@@ -36,18 +36,18 @@ namespace controllers;
 
 use controllers\EchoController;
 
-class WebPageProductsList extends EchoController
+class WebPageProductDetail extends EchoController
 {
     /*
      * @override controllers\EchoController __construct
      */
     public function __construct()
     {
-        parent::__construct();
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
         echo "Building product detal information <br>";
+        parent::__construct();
     }
 }
 ```
