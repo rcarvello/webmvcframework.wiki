@@ -26,7 +26,7 @@ class WebPageProductsList extends EchoController
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
-        echo "Building producs list<br>";
+        echo "Building products list<br>";
     }
 }
 ```
@@ -82,7 +82,7 @@ class WebPageProductsList extends EchoController
      */
     protected function autorun()
     {
-       echo "Building producs list<br>";
+       echo "Building products list<br>";
     }
 }
 ```
