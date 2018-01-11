@@ -6,7 +6,7 @@ In others words, you can think about `autorun` like an event that is generated a
 
 
 ## Basic usage of autorun 
-First, to make a better representation of a controller main responsibility, we need to refactor, in the code below, the previous `controllers\HelloWorld`. We now override __construct to enable the automatic execution of its main responsibility, which is simply to show the message "Hello World main responsibility".
+First, consider this simple extension of the previous `EchoController`, called `controllers\WebPageProductsList`,  we use for simply simulating a complex computation that must be executed automatically inside a web page having the responsibility of showing a list of products for a hypothetical e-commerce application.
 
 ```php
 
@@ -15,15 +15,84 @@ namespace controllers;
 
 use controllers\EchoController;
 
-class HelloWorld extends EchoController
+class WebPageProductsList extends EchoController
 {
     public function __construct()
     {
         parent::__construct();
-        echo "HelloWorld main responsibility";
+        echo "Building page navigation bar <br>";
+        echo "Building page status bar <br>";
+        echo "Building page credits information <br>";
+        echo "Building producs list<br>";
     }
 }
 ```
+We are simulating that this page, together with its specialized responsibility to show products list, it must show may others generics sections, like the site navigation bar, the status bar and credits informations.
+Now suppose we need a new web page, we call it  `controllers\WebPageProductDetail` that must show the same generics section regarding navigation, credits information and status bar but it must show a product detail rather than the product list. We can code `controllers\WebPageProductDetail` in this way:
+```php
+
+<?php
+namespace controllers;
+
+use controllers\EchoController;
+
+class WebPageProductsList extends EchoController
+{
+    public function __construct()
+    {
+        parent::__construct();
+        echo "Building page navigation bar <br>";
+        echo "Building page status bar <br>";
+        echo "Building page credits information <br>";
+        echo "Building product detal information<br>";
+    }
+}
+```
+Although this implementation is correct, it is certainly not the most efficient because the two classes contain code repetitions necessary to perform the generic actions for showing the navigation bar, the credits information and the status bar.
+By using autorun, in conjunction with OOP extension, you can code a better release for the previous controller. See the code below:
+
+```php
+
+<?php
+namespace controllers;
+
+use controllers\EchoController;
+
+class WebPageProductsList extends EchoController
+{
+    public function __construct()
+    {
+        parent::__construct();
+        echo "Building page navigation bar <br>";
+        echo "Building page status bar <br>";
+        echo "Building page credits information <br>";
+    }
+   
+    protected function autorun()
+    {
+       echo "Building producs list<br>";
+    }
+}
+```
+```php
+<?php
+namespace controllers;
+
+use controllers\WebPageProductsList;
+
+class WebPageProductDetail extends WebPageProductsList 
+{
+    protected function autorun()
+    {
+       echo "Building product detail t<br>";
+    }
+}
+```
+
+
+
+// OLD VERSIONS
+
 Now, suppose we want to have a "**_extended_**" version of `controllers\HelloWorld` coded by `controllers\HelloSecond` class. HelloSecond must inherit HelloWorld main responsibility, that is showing the message "_Hello World main responsibility_". We also desire that HelloSecond main responsibility is simply represented by showing an additional new line with the message "_HelloSecond main responsibility_". Finally, as specific behavior, HelloSecond must show in a new line an additional message, "_Message representing a specific behavior of HelloSecond controller_".    
 To achieve this goal, thanks to the OOP, we can simply override the Home __construct like this:
 ```php
