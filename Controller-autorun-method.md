@@ -1,10 +1,9 @@
 ## Introduction 
-When we are building a controller class, having the goal of managing a complex web page, we could involve to mix insidie its constructor generics actions together with more specialized computational tasks that must be automatically executed. 
-WebMVC offers you its built-in **controller autorun behavior**. for making even easier the task of extending "_abstract responsibility_", commonly designed into the controller object constructor,  for an automatic execution together with some more specific tasks that must not be inherited into its potential subclasses.    
-With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside the controller constructor, after controller object creation. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the parent constructor.  
+We learned how, by using the Controller __construct,  we can implement some actions to be automatically executed. However, having the goal of managing a complex web page, we could involve mixing, inside its constructor, of some generics actions together with more specialized ones. The autorun method gives you the ability to separate those actions by enforcing a controller reuse without the need of overriding its constructor for specializing the works of its childs.  
+With '_controller autorun_'  you have the ability to automatically execute some custom code, even located outside its constructor. You can also potentially write and override the autorun code for extending and override the controller behavior that must be executed automatically. In others words, you can think `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the parent constructor.  
 The examples below will show you the facilities using the autorun method.   
 
-##  Examples by using the autorun method
+## Basic usage of autorun 
 First, to make a better representation of a controller main responsibility, we need to refactor, in the code below, the previous `controllers\HelloWorld`. We now override __construct to enable the automatic execution of its main responsibility, which is simply to show the message "Hello World main responsibility".
 
 ```php
