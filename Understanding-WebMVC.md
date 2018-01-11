@@ -42,4 +42,4 @@ The convention we discussed so far is not mandatory. If you prefer you can also 
 In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application
 
 ## Whats next
-//TODO
+After the explanation of the main purpose of WebMVC, and by understanding its basic organization we are now ready to start coding its first entity: the Controller.
