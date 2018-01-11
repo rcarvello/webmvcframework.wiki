@@ -45,7 +45,7 @@ class EchoController extends Controller
     /**
      *  @override __construct()
      */
-    public function __construct()
+    public function framework\Controller __construct()
     {
         parent::__construct();
         $this->hookViewInitialization();
@@ -77,7 +77,32 @@ class HelloWorld extends EchoController
     }
 }
 ```  
-Now by callng `http://localhost/hello_world` no exception will be thrown.
+Now by making the request `http://localhost/hello_world` no exception will be thrown.   
+Finally, if you want to automatically show the echo message by using the previous request, override the __construct in this way:
+
+```php
+<?php
+namespace controllers;
+
+use controllers\EchoController;
+
+class HelloWorld extends EchoController
+{
+    /**
+     *  @override controllers\EchoController __construct()
+     */
+    public function __construct()
+    {
+        parent::__construct();
+        $this->sayHello();
+    }
+
+    public function sayHello()
+    {
+        echo "Hello World";
+    }
+}
+```
 
 ## Summary
 //TODO
