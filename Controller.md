@@ -21,7 +21,7 @@ class HelloWorld extends Controller
     }
 }
 ```
-The figure below show you the path for **HelloWorld.php**   
+The figure below show you the path for **HelloWorld.php**. Note that **You must use the PascalCase notation for naming a controller**.
 
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/controller.png)
 
