@@ -108,9 +108,9 @@ class WebPageProductDetail extends WebPageProductsList
 In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each class.
 
 ## Summary
-By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying its constructor.   
+By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying the constructor.   
 In others terms, you can think about `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
 
 ## Whats next
-Until now we have focused on the main processing entity of WebMVC: the Controller. To clearly showing its basic features, we have introduced an extended version called EchoController, which modifies its basic behavior: that is, interaction with the View.
-Starting from now we will introduce the use of the View, an essential entity for the creation of web pages.
+Until now we have focused on the main processing class of WebMVC: the Controller. To clearly showing its basic features, we have introduced an extended version called EchoController, which modifies its basic behavior, that is, the interaction with the View and Model.
+Starting from now we will introduce the use of the View, an essential entity we need for generating web pages rather than simple text messages.
