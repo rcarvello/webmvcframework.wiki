@@ -3,7 +3,8 @@ This section provides you with a high-level overview of models, views, and contr
 After reading this introduction, you should understand how the different parts of a WebMVC application work together. You should also understand how the architecture of a WebMVC application differs from a standard PHP application.
 
 ## Basic organization of a WebMVC application
-Building a WebMVC application requires you to put your custom code into four **special folders** of server application root folder: **models**, **views**, **templates**, and **controllers**. As you might guess from the folder names, these folders contain the classes for implementing models, views, and controllers. About the templates folder, the only thing you must known is that it will contain the HTML code that will be used by WebMVC PHP classes to generate the dynamic page of your application. The figure below shows the tree structure for folders:  
+Building a WebMVC application requires you to put your custom code into four **special sub-folders** of the server application root folder: **models**, **views**, **templates**, and **controllers**. As you might guess from the folder names, these folders physically organize the classes for implementing models, views, and controllers. In addition to structuring the physical organization of files, these folders also represent the logical organization of namespaces in which each class will be encapsulated.    
+About the templates folder, the only thing you must know is that it will contain the HTML code that will be used by WebMVC PHP classes to generate the dynamic page of your application. The figure below shows the tree structure for folders: 
 
 ![WebMVC Folders Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCFolders.png)
 
@@ -18,7 +19,7 @@ In WebMVC any browser request gets mapped to a controller action through a featu
 
 ## Understanding Controller
 A Controller is responsible for controlling the way that a user interacts with a WebMVC application. A controller contains the flow control logic for an application. A controller determines what response to send back to a user when a user makes a browser request.    
-Technically speaking a controller is just a concrete class of the abstract `framework\Controller` class that must reside in the `controllers` folder of your web application to allows its instantiation.
+Technically speaking a controller is just a concrete class of the abstract `framework\Controller` class. When you write a controller class it must be saved under the `controllers` folder of your web application to allows its instantiation.
 
 ## Understanding View and Template
 The View has the responsibility to organize and show data in graphical structures.   
