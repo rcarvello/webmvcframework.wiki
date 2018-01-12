@@ -13,4 +13,3 @@ The main characteristics of the framework are:
 
 Follow this wiki to learn and to start using the framework!
 
-
