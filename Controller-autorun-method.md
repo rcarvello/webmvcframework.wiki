@@ -107,6 +107,30 @@ class WebPageProductDetail extends WebPageProductsList
 ```
 In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller.
 
+## Insight autorun
+Finally, you understand Controler and advantages of OOP and of the method autorun and now we want to show you how you can build HelloWorld in a more efficient way.
+First of all, we customizing the generic behavior of the abstract framework\Controller by writing a reusable abstract Controller we can use any time having the need of printing out a simple text message. We call it controllers\EchoWebPage;
+```php
+<?php
+namespace controllers;
+
+use framework\Controller;
+
+abstract class EchoWebPage extends Controller
+{
+    /**
+     * @override framework\Controller __construct().
+     */
+    public function __construct()
+    {
+        parent::__construct();
+        $this->view->replaceTpl(" ");
+    }
+}
+```
+Now by having an abstract "Echo Behavior" and a Hook (provided by autorun) to a logic that can be automatically executed, we can write the final and engineered release of HelloWorld:
+```php
+```
 ## Summary
 By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying the constructor.   
 > In others terms, you can think about `autorun` like an event that is generated after a controller object creation. So you can handle this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
