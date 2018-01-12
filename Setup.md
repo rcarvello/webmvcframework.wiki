@@ -11,7 +11,7 @@ In order to develop using WebMVC framework you need:
 ## Skills requirements 
 The technical skills you need for developing with WebMVC are:    
 * Good knowledge of PHP programming language and OOP
-* Basic knowledge of HTML/JavaScript/CSS
+* Basic knowledge of HTML, JavaScript, and CSS
 * Basic knowledge of MySQL database
 
 ## Setup and configuration
