@@ -105,7 +105,11 @@ class WebPageProductDetail extends WebPageProductsList
     }
 }
 ```
-In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller.
+In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller. So what will happen when you will those controllers will be:
+
+* running  `controllers\WebPageProductsList` 
+  * its __construt() will be executed by showing you the three messages about navigation, status, and credit information
+  * then its autorun() method will be automatically invoked by showing you the message about products list
 
 ## Insight autorun
 Finally, you understand the Controller and some advantages of using OOP and of the method autorun. With this premise, now we want to show you how you can build HelloWorld in a more efficient way.
