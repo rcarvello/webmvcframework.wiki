@@ -8,7 +8,7 @@ Its main characteristics are:
 * Uses only standard web technologies without introducing new ad hoc syntax both in client-side and server-side programming languages.
 * Provides ORM code automatic generation by reversing engineering a given MySQL database schema.
 * Bundles a set of ready to run and useful software components for implementing some recurring problems in web development.
-* Provides facilities and pre-built and customizable solutions for the rapid development of frequently occurring software functionalities in a WEB application like internationalization, SEO URL, authentication, users management and role-based access control.
+* Provides facilities with pre-built and customizable solutions for the rapid development of frequently occurring software functionalities in a WEB application like internationalization, SEO URL, authentication, users management and role-based access control.
 
 ## When using WebMVC
 You can use the framework for the development of little and medium-sized web projects
