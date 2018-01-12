@@ -1,7 +1,7 @@
 ## Introduction
 Welcome!   
-You are going to learn how simple is to start coding with WebMVC framework.   
-For designing and implementing your first application you only need a basic knowledge of OOP programming for writing special classes: the Controllers. In fact, by writing a controller also equipped with some public methods, WebMVC will enable you to instantiate and execute it's logic, simply by typing special HTTP requests from your browser. 
+You are going to learn how simple is to start coding with the WebMVC framework.   
+For designing and implementing your first application you only need a basic knowledge of OOP programming for writing special classes: the Controllers. In fact, by writing a controller, also equipped with some public methods, WebMVC will enable you to instantiate and execute it's logic, simply by typing special HTTP requests from your browser. 
 
 ## Let's start coding
 Coding and running your first controller is extremely simple!   
