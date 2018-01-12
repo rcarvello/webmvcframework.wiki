@@ -105,7 +105,7 @@ class WebPageProductDetail extends WebPageProductsList
     }
 }
 ```
-In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the diffrent and specialized behavior of the two classes.
+In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each class.
 
 ## Summary
 By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying its constructor.   
