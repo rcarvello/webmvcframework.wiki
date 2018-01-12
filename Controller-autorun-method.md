@@ -145,7 +145,7 @@ class HelloWorld extends EchoWebPage
     }
 }
 ```
-Just note that in the above `controllers\HelloWorld` we are extending EchoWebPage also by omitting the initial instruction 'use controllers\EchoWebPage'. That's because both `controllers\HelloWorld` and `contollers\EchoWebPage` are encapsulated in the same `controllers` namespace (we will discuss its details later).
+Note that in the above `controllers\HelloWorld` we are extending and concretizing the abstract `controllers\EchoWebPage` also by omitting the initial instruction 'use controllers\EchoWebPage'. That's because both `controllers\HelloWorld` and `contollers\EchoWebPage` are encapsulated in the same `controllers` namespace (we will discuss its details later).
 
 By typing   
 
