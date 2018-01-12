@@ -46,7 +46,7 @@ class WebPageProductDetail extends EchoController
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
-        echo "Building product detail information <br>";
+        echo "Building product detail<br>";
         parent::__construct();
     }
 }
@@ -56,6 +56,20 @@ Now try to type the following HTTP requests to show the results:
 `http://localhost/web_page_products_list`   
  and    
 `http://localhost/web_page_product_detail`   
+
+You will get the following results:   
+
+**Building page navigation bar**   
+**Building page status bar**   
+**Building page credits information**   
+**Building products list**  
+
+and   
+
+**Building page navigation bar**   
+**Building page status bar**   
+**Building page credits information**   
+**Building product detail**   
 
 Although these implementations are both correct, it is certainly not the most efficient way to write their code. In fact, all the two classes contain parts of repeated code but necessary to carry out the (shared) generic actions for computing the navigation bar, the credits information, and the status bar.   
 By using autorun, in conjunction with OOP extension, you can code better versions of previous controllers. See the code below:
@@ -105,11 +119,16 @@ class WebPageProductDetail extends WebPageProductsList
     }
 }
 ```
-In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller. So what will happen when you will those controllers will be:
+In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller.   
+So by running these two controllers, you will get the same result as above because what will happen will be:   
 
-* running  `controllers\WebPageProductsList` 
-  * its __construt() will be executed by showing you the three messages about navigation, status, and credit information
-  * then its autorun() method will be automatically invoked by showing you the message about products list
+* by running  `controllers\WebPageProductsList` 
+  * its __construct() will be executed and the three messages about navigation, status, and credit information will be shown
+  * then, its autorun() method will be automatically invoked by showing you the message about products list
+* by running  `controllers\WebPageProductDetail` 
+  * the parent __construct() will be executed and the three messages about navigation, status, and credit information will be shown
+  * then, its autorun() method will be automatically invoked by showing you the message about product detail
+
 
 ## Insight autorun
 Finally, you understand the Controller and some advantages of using OOP and of the method autorun. With this premise, now we want to show you how you can build HelloWorld in a more efficient way.
