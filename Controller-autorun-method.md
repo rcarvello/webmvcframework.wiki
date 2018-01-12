@@ -113,4 +113,4 @@ By using the controller `autorun` you have the ability to automatically execute 
 
 ## Whats next
 Until now we have focused on the WebMVC Controller. To clearly showing its basic features, we have introduced an extended version called EchoController, which modifies its basic behavior, that is, the interaction with the View and Model.
-Starting from now we will introduce the use of the View, an essential entity we need for generating web pages rather than simple text messages.
+Starting from now we will introduce the use of the [View](https://github.com/rcarvello/webmvcframework/wiki/View), an essential entity we need for generating web pages rather than simple text messages.
