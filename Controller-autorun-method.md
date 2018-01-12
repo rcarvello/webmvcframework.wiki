@@ -128,7 +128,8 @@ abstract class EchoWebPage extends Controller
     }
 }
 ```
-Now by having an abstract Controller that implements an "echo behavior" and, also, a Hook (provided by autorun) to a logic that can be automatically executed, we can write the final and engineered release of HelloWorld:
+Now, by having an abstract Controller that implements an "echo behavior" without throwing any exceptions and, also, a Hook (provided by autorun) to a logic that can be automatically executed, we can write the final and well engineered release of HelloWorld:
+
 ```php
 <?php
 namespace controllers;
@@ -147,8 +148,11 @@ class HelloWorld extends EchoWebPage
 }
 ```
 By typing   
+
  `http://localhost/hello_world`    
+
 You (still) will obtain  
+
 **Hello World**
 
 ## Summary
