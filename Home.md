@@ -9,7 +9,7 @@ The main goals of the framework are:
 * Uses standard web technologies without introducing new ad hoc syntax both in client-side and server-side programming languages.
 * Provides an automatically ORM code generation to interact with MySQL database.
 * Provides generalized software components for the implementation of some recurring problems in web development.
-* Provides facilities for the management of recurrent software requirements during the development of a WEB application like internationalization, authentication, role-based access control and more.
+* Provides facilities for the development of common software requirements for a WEB application like internationalization, authentication, role-based access control and more.
 
 Follow this wiki to learn and to start using the functionalities that the framework offers to you!
 
