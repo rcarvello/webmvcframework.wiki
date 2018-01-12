@@ -37,7 +37,7 @@ class Home extends Controller
 {
     /**
      * Home constructor.
-     * @override parent constractor
+     * @override framework\Controller __construct()
      */
     public function __construct()
     {
