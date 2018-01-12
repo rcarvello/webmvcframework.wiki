@@ -11,5 +11,9 @@ The main characteristics of the framework are:
 * Bundles a set of ready to run and useful software components for implementing some recurring problems in web development.
 * Provides pre-built and customizable solutions for the development of frequently occurring software functionalities in a WEB application like internationalization, SEO URL, authentication, users management and role-based access control.
 
+## When using WebMVC
+You can use the framework for the development of little and medium-sized web projects
+
+
 Follow this wiki to learn and to start using the framework!
 
