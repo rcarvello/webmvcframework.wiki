@@ -19,7 +19,7 @@ In WebMVC any browser request gets mapped to a controller action through a featu
 
 ## Understanding Controller
 A Controller is responsible for controlling the way that a user interacts with a WebMVC application. A controller contains the flow control logic for an application. A controller determines what response to send back to a user when a user makes a browser request.    
-Technically speaking a controller is just a concrete class of the abstract `framework\Controller` class. When you write a controller class it must be saved under the `controllers` folder of your web application to allows its instantiation.
+Technically speaking a controller is just a concrete class of the abstract `framework\Controller` class. When you write a controller class it must be saved under the `controllers` folder of your web application to allow its instantiation.
 
 ## Understanding View and Template
 The View has the responsibility to organize and show data in graphical structures.   
