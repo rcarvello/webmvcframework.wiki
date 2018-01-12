@@ -84,17 +84,22 @@ class HelloWorld extends Controller
 Then type the following address:   
 
 `http://localhost/hello_world/say_hello_message/Mark` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/Mark)   
+
+The output will be   
+ 
+**Hello Mark**
+
+Also type:     
  
 `http://localhost/hello_world/say_hello_message/John` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/John)   
   
-The output will be:   
-
-**Hello Mark**   
+The output now will be:   
+  
 **Hello John**   
 
 As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` (or `John`) for its single parameter `$message` we simply typed its value into the URL. We also used a slash for separating the requested method name `say_hello_message` and the value for its parameter.  This is the **WebMVC convention** for passing one, or also multiple, values to a method parameters through URL. In other words, simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown. You further note that the requested method is defined as public. We will discuss this aspect later
  
-Instead, if you try to type
+Instead, if you try to type:
 
 `http://localhost/hello_world/say_hello_message/Mark/John`   
 or also    
