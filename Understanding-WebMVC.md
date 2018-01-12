@@ -1,6 +1,6 @@
 ## Introduction
 This section provides you with a high-level overview of models, views, and controllers of WebMVC and how it works to generate web pages.
-After reading this introduction, you should understand how the different parts of a WebMVC application work together. You should also understand how the architecture of a WebMVC application differs from a standard PHP application.
+After reading this introduction, you should understand how the different parts of a WebMVC application are physically and logically organized and how they work together. You should also understand how the architecture of a WebMVC application differs from a standard PHP application.
 
 ## Basic organization of a WebMVC application
 Building a WebMVC application requires you to put your custom code into four **special sub-folders** of the server application root folder: **models**, **views**, **templates**, and **controllers**. As you might guess from the folder names, these folders physically organize the classes for implementing models, views, and controllers. In addition to structuring the physical organization of files, these folders also represent the logical organization of namespaces in which each class will be encapsulated.    
