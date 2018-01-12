@@ -9,7 +9,7 @@ The main characteristics of the framework are:
 * Uses only standard web technologies without introducing new ad hoc syntax both in client-side and server-side programming languages.
 * Provides ORM code automatic generation by reversing engineering a given MySQL database schema.
 * Bundles a set of ready to run and useful software components for implementing some recurring problems in web development.
-* Provides pre-built and customizable solutions for the development of frequently occurring software functionalities in a WEB application like internationalization, authentication, users management and role-based access control.
+* Provides pre-built and customizable solutions for the development of frequently occurring software functionalities in a WEB application like internationalization, SEO URL, authentication, users management and role-based access control.
 
 Follow this wiki to learn and to start using the framework!
 
