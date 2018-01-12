@@ -77,8 +77,8 @@ You should see the page:
 We create an HTML static content into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like _HTML_, _JavaScript_ or _CSS_ programming languages. This is a constraint specially designed in WebMVC to avoid mixing between server-side, like PHP,  and client-side technologies within a single source code file.
 Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. Finally, as shown in the code, you can automatically use the view object inside `controllers\Home.php` by overriding the __construct of the abstract `framework\Controller`. This practice gives you the ability to automatically produce the output simply by instantiating form HTTP the controller without the need of invoking any of its methods. 
 
-## Insight: OOP and autorun  
-The code below shows an example, by supposing we want to have a "Bootstrap" mobile version of the previous page. So we do the job simply by extending the **controllers\Home.php** and by creating **controllers\HomeBootstrap.php** in which we override autorun to instructing the controller to load a different design.   
+## Insight: Switching design
+The purpose of this section is to give you another example regarding the advantages deriving from using OOP and autorun.   Supposing we want to have a "Bootstrap" mobile version of the previous page. We can do this job simply by extending the **controllers\Home.php** by creating **controllers\HomeBootstrap.php** in which we hook the `autorun` by loading  a different GUI template appositely designed for mobile devices.     
 See the code below:
 ```php
 namespace controllers;
