@@ -38,7 +38,7 @@ WebMVC requires that **you must mandatorily use PascalCase and camelCase notatio
 
 By looking at the figure above, in which we used a WebMVC entity name '_Home_', see the positioning of the `Home.php` classes for the Controller, View, Model in the directory hierarchy of WebMVC. Also, see how we have been using the name '_home_' for the template `home.html.tpl` by putting it under the '_templates_' folder. By convention, we specify the name in the lowercase for naming those files, like template ones, that doesn't contain any classes. At the occurrence of composite words in the WebMVC entity name, we use an underscore for separating words, eg. 'hello_world.html.tpl' for naming a Template related to a WebMVC Entity having the name HelloWorld. The file extension ".html.tpl" is mandatory when naming a Template 
 
-Note that the convention we discussed so far is not mandatory. If you prefer you can also decide to name WebMVC entities by using the traditional suffixes, eg. `HomeController.php`, `HomeModel.php`, `HomeView.php` and `home_template.html.tpl`    
+Note that the convention we discussed so far, of using a single name, is not mandatory. If you prefer you can also decide to name WebMVC entities by using the traditional suffixes, eg. `HomeController.php`, `HomeModel.php`, `HomeView.php` and `home_template.html.tpl`    
 
 ## Summary
 In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application
