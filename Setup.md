@@ -50,4 +50,4 @@ define("SITEURL","http://PUT_YOUR_HOST/PUT_YOUR_WEB_FOLDER");
 ```
 
 ## Whats next
-In the next section, we shall see how to set optional parameters.
+In the next section, we show you how to configure some optional parameters.
