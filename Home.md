@@ -1,6 +1,6 @@
 ## Welcome to wiki of webmvcframework
 Package **webmvcframework**, with the acronym of **WebMVC**, is a powerful object-oriented PHP framework, suitable as a web design and development tool.   
-You can use WebMVC to effectively create both data-intensive web applications, sites, mobile web apps and web APIs.
+You can use WebMVC to effectively create for the development of little and medium-sized web projects regarding: data-intensive web applications, sites, mobile web apps and web APIs.
 The main characteristics of the framework are:   
 * Provides facilities that are useful for the rapid prototyping of a WEB application;
 * Organizes an application in subsystems using the Model View Controller (MVC) architecture to cope with the complexity of big projects;
