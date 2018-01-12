@@ -134,8 +134,6 @@ Now, by having an abstract Controller that implements an "echo behavior" without
 <?php
 namespace controllers;
 
-use controllers\EchoWebPage ;
-
 class HelloWorld extends EchoWebPage 
 {
     /**
@@ -147,6 +145,8 @@ class HelloWorld extends EchoWebPage
     }
 }
 ```
+Just note that in the above `controllers\HelloWorld` we are extending EchoWebPage also by omitting the initial instruction 'use controllers\EchoWebPage'. That's because both `controllers\HelloWorld` and `contollers\EchoWebPage` are encapsulated in the same `controllers` namespace (we will discuss its details later).
+
 By typing   
 
  `http://localhost/hello_world`    
