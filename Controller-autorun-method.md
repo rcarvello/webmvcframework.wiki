@@ -46,7 +46,7 @@ class WebPageProductDetail extends EchoController
         echo "Building page navigation bar <br>";
         echo "Building page status bar <br>";
         echo "Building page credits information <br>";
-        echo "Building product detal information <br>";
+        echo "Building product detail information <br>";
         parent::__construct();
     }
 }
@@ -57,8 +57,8 @@ Now try to type the following HTTP requests to show the results:
  and    
 `http://localhost/web_page_product_detail`   
 
-Although this implementation is correct, it is certainly not the most efficient way because the two classes contain code repetitions necessary to perform the (shared) generic actions for showing the navigation bar, the credits information, and the status bar.   
-By using autorun, in conjunction with OOP extension, you can code a better version for implementing the previous controllers. See the code below:
+Although these implementations are both correct, it is certainly not the most efficient way to write their code. In fact, all the two classes contain parts of repeated code but necessary to carry out the (shared) generic actions for computing the navigation bar, the credits information, and the status bar.   
+By using autorun, in conjunction with OOP extension, you can code better versions of previous controllers. See the code below:
 
 ```php
 <?php
@@ -105,7 +105,7 @@ class WebPageProductDetail extends WebPageProductsList
     }
 }
 ```
-In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each class.
+In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller.
 
 ## Summary
 By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying the constructor.   
