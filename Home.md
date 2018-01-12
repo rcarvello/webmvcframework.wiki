@@ -4,7 +4,7 @@ You can use WebMVC to effectively create both data-intensive web applications, s
 The main characteristics of the framework are:   
 * Provides facilities that are useful for the rapid prototyping of a WEB application;
 * Organizes an application in subsystems using the Model View Controller (MVC) architecture to cope with the complexity of big projects;
-* Extends the basic MVC architecture by providing hierarchical capabilities (HMVC) to realize composition among different controllers. 
+* Extends the basic MVC architecture by providing hierarchical and composition capabilities (HMVC) among different controllers. HMVC, by adopting the "divide and impera" paradigm, accelerates the development of complex web pages that can be realized through the composition of many smaller and simple MVC sections;
 * It avoids the mixing of client-side programming languages, like HTML, CSS, and JavaScript, necessary for building the GUI o web application, together with server-side programming languages, needed for implementing the application logic. By unmixing those technologies it improves the collaboration process among people having different skills (e.g. GUI, PHP and Database designers and developers) needed for building complex projects
 * Uses only standard web technologies without introducing new ad hoc syntax both in client-side and server-side programming languages.
 * Provides ORM code automatic generation by reversing engineering a given MySQL database schema.
