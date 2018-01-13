@@ -130,7 +130,7 @@ So by running these two controllers, you will get the same result as above becau
   * then, its autorun() method will be automatically invoked by showing you the message about product detail
 
 
-## Insight autorun
+## Insights about using autorun
 Finally, you understand the Controller and some advantages of using OOP and of the method autorun. With this premise, now we want to show you how you can build HelloWorld in a more efficient way.
 First of all, we customizing the generic behavior of the abstract `framework\Controller` by writing a reusable abstract Controller we can use any time having the need of printing out a simple text message. We call it `controllers\EchoWebPage`;
 ```php
