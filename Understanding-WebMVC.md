@@ -40,7 +40,7 @@ By looking at the figure above, in which we used a WebMVC entity name '_Home_', 
 Note that the convention we discussed so far, of using a single name, is not mandatory. If you prefer you can also decide to name WebMVC classes and templates by using the traditional suffixes, eg. `HomeController.php`, `HomeModel.php`, `HomeView.php` and `home_template.html.tpl`    
 
 ## Summary
-In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application
+We exposed the basic concepts you need to understand before using WebMVC framework for developing an application.
 
 ## Whats next
 After the explanation of the main purpose of WebMVC, and by understanding its basic organization we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
