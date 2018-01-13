@@ -21,3 +21,6 @@ The advantages deriving from the division of work are possible when we decide to
 Table  _Separation of skills and technologies for the development of Web MVC applications_.
 
 ![SOC Matrix](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/mvc_soc_sot_sor_matrix.png)
+
+## Whats next
+In the next sections we speak about an important feature of WebMVC that emphasizes the separation of concerns: [Component Based Development]()
