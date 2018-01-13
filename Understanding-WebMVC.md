@@ -44,4 +44,4 @@ Note that the convention we discussed so far, of using a single name, is not man
 In this page, we expose the basic concepts you need to understand before using WebMVC framework for developing an application
 
 ## Whats next
-After the explanation of the main purpose of WebMVC, and by understanding its basic organization we are now ready to start coding its first entity: the Controller.
+After the explanation of the main purpose of WebMVC, and by understanding its basic organization we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
