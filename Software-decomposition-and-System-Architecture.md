@@ -1,7 +1,7 @@
 ## Introduction
 In this section, you will learn about the key design principles and guidelines for software architecture.  
 Many of these principles have addressed the development of the framework determining those characteristics of decomposition that will be illustrated in the following pages. Moreover, the topics covered are useful to have a general understanding of the architecture that software application should have.    
-If you are already familar to this concepts you can [skip](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture#whats-next)
+If you are already familar with this concepts you can [skip] (https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture#whats-next) page
 
 ## Key Principles of Software Architecture
 
