@@ -17,7 +17,7 @@
    2. [Business Objects](#)
    3. [Content Based decomposition](#)
    4. [Decomposition by localization](#)
-   5. [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skilla-and-technologies-decomposition)
+   5. [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
    6. [Component Based Decomposition](#)
 7. [Content observing](#)
 8. [Security](#)
