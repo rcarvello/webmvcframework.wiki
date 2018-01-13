@@ -16,10 +16,10 @@ The technical skills you need for developing with WebMVC are:
 
 ## Setup and configuration
 To install the framework:
-1. Download it from Github
+1. [Download](https://github.com/rcarvello/webmvcframework/archive/master.zip) it from Github
 2. Create a project folder in the root folder of your web server
 3. Copy all the directories downloaded from Github into the project folder
-4. Go into the project folder and modify the following lines of config/application.config.php" according to your db and web server
+4. Go into the project folder and modify the following lines of `config/application.config.php` according to your MySQL database and Apache Web Server configuration
 ```php
 /**
  *  MySQL User
