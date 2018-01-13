@@ -20,4 +20,4 @@ The advantages deriving from the division of work are possible when we decide to
 
 Table  _Separation of skills and technologies for the development of Web MVC applications_.
 
-![](https://github.com/notafrancescodavid/webmvcframework/blob/master/docs/Divisione%20del%20lavoro%20in%20MVC.PNG)
+![SOC Matrix](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/mvc_soc_sot_sor_matrix.png)
