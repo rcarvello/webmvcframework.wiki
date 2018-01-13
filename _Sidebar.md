@@ -12,7 +12,7 @@
 5. [Model](#)
    1. [MySQL interaction](#)
    2. [MySQL ORM](#)
-6. [Software decomposition](#)
+6. [Software decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
    1. [System decomposition](#)
    2. [Business Objects](#)
    3. [Content Based decomposition](#)
