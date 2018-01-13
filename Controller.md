@@ -109,7 +109,7 @@ or also
 By running this requests, in both cases, you will obtain an exception. The first exception is about the wrong numbers of values, `Mark` and `John`, both we passed to the single parameter `$message` designed into the method `sayHelloMessage`and the second one regards the access denied when try to call from the URL a protected method like `cantSayHello`.
 
 ## Summary
-This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests.
+This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests. This technically means that every valid HTTP request from the user will match the execution of an action managed by a controller.
 
 ## Whats next
 In the next page, we expose some advantages deriving from the conjunction of [OOP and WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP) 
