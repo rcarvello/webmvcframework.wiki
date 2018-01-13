@@ -3,7 +3,7 @@ The Hypertext Transfer Protocol (HTTP) is designed to enable communications betw
 > Example: A client (browser) submits an HTTP request to the server; then the server returns a response to the client. The response contains status information about the request and may also contain the requested content.
 
 ## Two HTTP Request Methods: GET and POST
-Two commonly used methods for a request-response between a client and server are **GET **and **POST**.
+Two commonly used methods for a request-response between a client and server are **GET** and **POST**.   
 
 * GET - Requests data from a specified resource
 * POST - Submits data to be processed to a specified resource
@@ -27,4 +27,6 @@ PHP provides:
 * $_GET associative array to access all the sent information using the GET method.
 * $_POST associative array to access all the sent information using the POST method.    
 
-Inside a Controller, you can use both of these arrays for handling HTTP GET and/or POST requests.
+Inside a Controller, you can use both of these arrays for handling HTTP GET and/or POST requests.  
+In the following example, we added a method to HelloWorld for showing you how using $_GET:
+
