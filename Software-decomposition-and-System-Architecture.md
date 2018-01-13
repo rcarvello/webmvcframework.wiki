@@ -128,3 +128,8 @@ The following list describes some of the key crosscutting concerns that you must
 * Exception management. Catch exceptions at functional, logical, and physical boundaries; and avoid revealing sensitive information to end users.
 * Communication. Choose appropriate protocols, minimize calls across the network, and protect sensitive data passing over the network.
 * Caching. Identify what should be cached, and where to cache, to improve your application’s performance and responsiveness. Ensure that you consider Web farm and application farm issues when designing caching.
+
+## Whats Next
+After understanding the SAs, we can now describe the features of the framework that allow you to implement different levels of decomposition to a software application. These are:
+* item 1 /TODO
+* item 2 /TODO
