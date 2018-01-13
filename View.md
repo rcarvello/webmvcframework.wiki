@@ -78,7 +78,7 @@ You should see the page:
 
 ## Explanation: Controller, View and Template cooperation 
 We create an HTML static content into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like _HTML_, _JavaScript_ or _CSS_ programming languages. This is a constraint specially designed in WebMVC to avoid mixing between server-side, like PHP,  and client-side technologies within a single source code file.    
-Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type.   
+Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. By convention, we specified the template name in lowercase (see [naming convention](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#naming-convention) specifications we previosly discussed).
 Finally, as shown in the code, you can automatically use the view object inside `controllers\Home.php` by overriding the __construct of the abstract `framework\Controller`. This practice gives you the ability to automatically produce the output simply by instantiating form HTTP the controller without the need of invoking any of its methods. 
 
 ## Insight: Using OOP and autorun for switching the GUI design 
