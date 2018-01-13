@@ -81,7 +81,7 @@ We create an HTML static content into a file and save it in the directory _templ
 Then, in order to manage and render out the static HTML design of  `templates\home.html.tpl`, WebMVC let you use the concrete framework\View class by creating an object of this type. By convention, we specified the template name in lowercase (see [naming convention](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#naming-convention) specifications we previosly discussed).
 Finally, as shown in the code, you can automatically use the view object inside `controllers\Home.php` by overriding the __construct of the abstract `framework\Controller`. This practice gives you the ability to automatically produce the output simply by instantiating form HTTP the controller without the need of invoking any of its methods. 
 
-## Insight: Using OOP and autorun for switching the GUI design 
+## Insights: Best practices of using OOP and autorun about extending the GUI design
 The purpose of this section is to give you another example regarding the advantages deriving from using OOP and autorun.   Supposing we want to have a "Bootstrap" mobile version of the previous page. We can do this job simply by extending the **controllers\Home.php** by creating **controllers\HomeBootstrap.php** in which we quickly hook the `autorun` by loading a different GUI template appositely designed for mobile devices.     
 See the code below:
 ```php
