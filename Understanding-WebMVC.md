@@ -17,10 +17,9 @@ When building a WebMVC application, in contrast, there is no correspondence betw
 
 In WebMVC any browser request gets mapped to a controller action through a feature called **_Loading_** and **_Dispatching_**. This feature uses an approach named "_convention over configuration_" to automatically handle incoming HTTP requests and routes them to the corresponding controller actions. We will give you later more details about this feature in [Controller Page](https://github.com/rcarvello/webmvcframework/wiki/Controller)
 
-## Understanding Controller
+## <a href="Understanding-Controller"></a>Understanding Controller
 A Controller is responsible for controlling the way that a user interacts with a WebMVC application. A controller contains the flow control logic for an application. A controller determines what response to send back to a user when a user makes a browser request.    
 Technically speaking a controller is just a concrete class of the abstract `framework\Controller` class. When you write a controller class it must be saved under the `controllers` folder of your web application to allow its instantiation.
-
 ## Understanding View and Template
 The View has the responsibility to organize and show data in graphical structures.   
 The development of a View in the web environment, unlike what happened to the desktop applications, involves the use of different programming languages: some server-side, like PHP, and other client-side, like HTML, CSS, and JavaScript. In WebMVC these differences are used respectively by involving two distinct entities rather than just one as was expected by the MVC pattern, originally designed for desktop applications. These entities are the `framework\View` concrete class of the framework, and a common static HTML file, the _Template_ that will contain the GUI design. Custom views and templates must respectively reside into **views** and **templates** folders. Separating HTML design contained into a template from the class View offers considerable advantages on several sides. We will discuss this in detail later.
