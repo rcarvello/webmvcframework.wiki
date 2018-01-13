@@ -1,0 +1,30 @@
+## Introduction
+The Hypertext Transfer Protocol (HTTP) is designed to enable communications between clients and servers. HTTP works as a request-response protocol between a client and server. A web browser may be the client, and an application on a computer that hosts a website may be the server.   
+> Example: A client (browser) submits an HTTP request to the server; then the server returns a response to the client. The response contains status information about the request and may also contain the requested content.
+
+## Two HTTP Request Methods: GET and POST
+Two commonly used methods for a request-response between a client and server are **GET **and **POST**.
+
+* GET - Requests data from a specified resource
+* POST - Submits data to be processed to a specified resource
+
+### The GET Method
+Note that the query string (name/value pairs) is sent in the URL of a GET request:   
+```php
+http:/localhost/hello_world.php?name=Mark&skill=Developer
+```
+### The POST Method
+Note that the query string (name/value pairs) is sent in the HTTP message body of a POST request:  
+```php
+POST /test/hello_world.php HTTP/1.1
+Host: localhost
+name=Mark&skill=Developer
+```
+## Handling of GET and POST with WebMVC
+
+PHP provides:  
+
+* $_GET associative array to access all the sent information using the GET method.
+* $_POST associative array to access all the sent information using the POST method.    
+
+Inside a Controller, you can use both of these arrays for handling HTTP GET and/or POST requests.
