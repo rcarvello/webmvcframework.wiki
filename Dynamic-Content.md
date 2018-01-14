@@ -89,9 +89,9 @@ A block can also contain nested block. See the example below:
             <td>{UserName}</td>
             <td>
                   <select>
-                  <!-- BEGIN Skills -->
-                  <option>{SkillName}</option>
-                  <!-- BEGIN Skills -->
+                     <!-- BEGIN UserSkills -->
+                     <option>{UserSkillName}</option>
+                     <!-- END UserSkills -->
                   </select>
             </td>
        </tr>
