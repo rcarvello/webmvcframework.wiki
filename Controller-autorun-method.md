@@ -119,7 +119,7 @@ class WebPageProductDetail extends WebPageProductsList
     }
 }
 ```
-In this version, we coded a parent plus a child controller. Then we shared the generic actions inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller.   
+In this version, we coded a parent plus a child controller. Then we shared the generic actions built inside the parent constructor leaving to the autorun method the responsibility for implementing, respectively, the different and specialized behavior of each controller.   
 So by running these two controllers, you will get the same result as above because what will happen will be:   
 
 * by running  `controllers\WebPageProductsList` 
