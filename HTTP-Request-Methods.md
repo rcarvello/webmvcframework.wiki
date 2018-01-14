@@ -28,7 +28,7 @@ PHP provides:
 * $_POST associative array to access all the sent information using the POST method.    
 
 Inside a Controller, you can use both of these arrays for handling HTTP GET and/or POST requests.  
-In the following example, we  added the method `showNameAndSkill` to `HelloWorld` for showing you how using $_GET from a Controller:
+In the following example, we  added the method `sayWhatYouGet` to `HelloWorld` for showing you how using $_GET from a Controller:
 
 ```php
 <?php
@@ -49,9 +49,15 @@ class HelloWorld extends Controller
         echo "Hello $message";
     }
 
-    public function sayNameAndSkill()
+    /**
+     * A simple method for showing of $_GET processing
+     */
+    public function sayWhatYouGet()
     {     
-          echo "Hello $_GET["name"]. Your skill is: $_GET["skill"];
+          echo "You get the following requests <br>":
+          foreach($_GET as $get_variable => $value) {
+            echo "$get_variable  = $value <br>";
+          }
     }
 
     protected function cantSayHello()
