@@ -56,7 +56,7 @@ class HelloWorld extends Controller
     {     
         echo "You get the following requests:<br>";
            foreach($_GET as $get_variable => $value) {
-               echo "$get_variable  = $value <br>";
+               echo "$get_variable = $value <br>";
            }
     }
 
@@ -66,3 +66,14 @@ class HelloWorld extends Controller
     }
 }
 ```
+Now type:   
+
+`http://localhost/hello_world/say_what_you_get/?name=Mark&skill=Developer`    
+
+You will get the following results:   
+
+**You get the following requests:**
+**name = Mark  **
+**skill = Developer**
+
+## Whats Next
