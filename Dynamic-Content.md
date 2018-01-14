@@ -100,9 +100,7 @@ A block can also contain nested block. See the example below:
   </body>
 </html>
 ```
-
-
-We will give you some practical examples on the [next page](#) about the dynamic handling of blocks by using the Template, View, and Controller.
+It can be incredible but by using block, placeholder, and View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. We will give you some practical examples on the [next page](#) about the dynamic handling of blocks by using the Template, View, and Controller.
 
 
 
