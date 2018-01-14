@@ -16,7 +16,7 @@ Note that the query string (name/value pairs) is sent in the URL of a GET reques
 http:/localhost/hello_world.php?name=Mark&skill=Developer
 ```
 
-Usually HTTP GET requests are sent through the browser url bar or by HTML links.
+Usually, HTTP GET requests are sent through the browser URL bar or by HTML links.
 
 ### The POST Method
 Note that the query string (name/value pairs) is sent in the HTTP message body of a POST request:  
@@ -26,7 +26,7 @@ Host: localhost
 name=Mark&skill=Developer
 ```
 
-Usually HTTP POST requests are submitted by using HTML form.
+Usually, HTTP POST requests are submitted by using HTML forms.
 
 ## Handling of GET and POST with WebMVC
 
@@ -84,13 +84,13 @@ You will get the following results:
 **name = Mark**    
 **skill = Developer** 
    
-Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating an HTML form POST request) and type:
+Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating a POST request  of HTML form) and type:
 
 ```php
 curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_you_get
 ```
 
->Note: instead of using S_GET or $_POST you can also use the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST, and $_COOKIE.
+>Note: instead of using S_GET or $_POST in the code above you can also use the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST (and also $_COOKIE).
 
 ## Whats Next
 In the next page, we expose some advantages deriving from the conjunction of [OOP and WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP) 
