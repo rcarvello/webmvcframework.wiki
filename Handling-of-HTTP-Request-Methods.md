@@ -1,5 +1,5 @@
 ## Introduction
-On the previous page, we saw how to pass values using methods and parameters of a controller. However, the Hypertext Transfer Protocol (HTTP) is designed to enable communications between clients and servers. HTTP works as a request-response protocol between a client and server. A web browser may be the client, and an application on a computer that hosts a website may be the server.   
+In the previous page, we saw how to pass values using methods and parameters of a controller. However, the Hypertext Transfer Protocol (HTTP) is designed to enable communications between clients and servers. HTTP works as a request-response protocol between a client and server. A web browser may be the client, and an application on a computer that hosts a website may be the server.   
 > Example: A client (browser) submits an HTTP request to the server; then the server returns a response to the client. The response contains status information about the request and may also contain the requested content.
 
 ## Two HTTP Request Methods: GET and POST
@@ -16,7 +16,7 @@ http:/localhost/hello_world.php?name=Mark&skill=Developer
 ### The POST Method
 Note that the query string (name/value pairs) is sent in the HTTP message body of a POST request:  
 ```php
-POST /test/hello_world.php HTTP/1.1
+POST /hello_world.php HTTP/1.1
 Host: localhost
 name=Mark&skill=Developer
 ```
@@ -28,7 +28,7 @@ PHP provides:
 * $_POST associative array to access all the sent information using the POST method.    
 
 Inside a Controller, you can use both of these arrays for handling HTTP GET and/or POST requests.  
-In the following example, we  added the method `sayWhatYouGet` to `HelloWorld` for showing you how using $_GET from a Controller:
+In the following example, we  added the method `sayWhatYouGet` to `HelloWorld` for showing you how using $_GET for handling HTTP GET requests:
 
 ```php
 <?php
