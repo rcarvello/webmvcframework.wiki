@@ -72,8 +72,8 @@ Now type:
 
 You will get the following results:   
 
-**You get the following requests:**
-**name = Mark  **
-**skill = Developer**
+**You get the following requests:**      
+**name = Mark**    
+**skill = Developer**    
 
 ## Whats Next
