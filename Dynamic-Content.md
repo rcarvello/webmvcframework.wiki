@@ -29,7 +29,9 @@ For example to define a placeholder named "UserName" located somewhere in the pr
 </html>
 ```
 The role of a placeholder is to statically representing a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time,  is bound to a value.  
-Note the placeholder doesn't invalidate HTML syntax. It doesn't introduce any new tags.    
+
+> Note that the placeholder doesn't invalidate HTML syntax. It doesn't introduce any new tags.    
+
 We will give you some practical examples on the [next page](#) about the dynamic handling of placeholders by using the Template, View, and Controller.
 
 ## Understanding Blocks
@@ -63,7 +65,10 @@ A block has different roles. Statically it just represents a place inside the HT
 * It can dynamically repeat N times this static text by dynamically assigning at each repetition some values to placeholders witch it contains
 * It can dynamically replace this text with another one 
 * It can hide this text   
-Note the even block doesn't invalidate HTML syntax. It doesn't introduce any new tags.    
+ 
+> Note that block doesn't invalidate HTML syntax. It doesn't introduce any new tags.
+
+   
 A block can also contain nested block. See the example below:
 ```html
 <!DOCTYPE html>
