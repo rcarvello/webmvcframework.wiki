@@ -92,5 +92,22 @@ curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_yo
 
 >Note: instead of using S_GET or $_POST in the code above you can also use the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST (and also $_COOKIE).
 
+## Suggestions when using $_GET and $_POST
+Be careful when using the values contained in $ _GET and $ _POST because they come from external users and may contain malicious data. You always must sanitize data from $_GET and $_POST before using it.   
+Sanitize your data depending on what it's being used for and, by using different functionalities provided by PHP: 
+
+* If you are inserting data into the database then use `mysql_real_escape_string()` for quoting strings and typecasting for numbers would be the way to go (or ideally use "prepared statements"). Regarding database, WebMVC provides the autogeneration of special ORM classes equipped with sanitizing functionalities.
+
+* If you plan on outputting the data onto the webpage then we would recommend something like the PHP `htmlspecialchars()`. WebMVC provides a special function, `setVar`, that automatically includes this capability.
+
+* About sending emails or HTML forms, the following should suffice:    
+  `filter_var($_POST['variable'], FILTER_SANITIZE_CONSTANT) `    
+In this case, WebMVC provides the **Record Component** that automatically includes this functionality.   
+
+All this does is basically  "strip tags" and "encode" the special characters.   
+We just said that WebMVC provides some functionalities for automatically sanitize data in the proper way. We will discuss later these arguments when we will show you the View, ORM and the Record component.   
+
+> Furthermore, there is no correct way to do blanket sanitation. What sanitation method you need depends on what is done to the data. **Sanitize the data directly before it is used**.
+
 ## Whats Next
 In the next page, we expose some advantages deriving from the conjunction of [OOP and WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP) 
