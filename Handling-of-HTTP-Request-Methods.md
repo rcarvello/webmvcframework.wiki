@@ -78,13 +78,13 @@ You will get the following results:
 **name = Mark**    
 **skill = Developer** 
    
-The management of $_POST array is similar: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you need to use a tool like Linux CURL and type:
+Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating an HTTP POST request) and type:
 
 ```php
 curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_you_get
 ```
 
->Note: instead of using S_GET or $_POST you can also handle the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST, and $_COOKIE.
+>Note: instead of using S_GET or $_POST you can also use the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST, and $_COOKIE.
 
 ## Whats Next
 In the next page, we expose some advantages deriving from the conjunction of [OOP and WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP) 
