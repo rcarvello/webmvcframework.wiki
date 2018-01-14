@@ -1,11 +1,62 @@
-// THIS PAGE IS UNDER CONSTRUCTION
 ## Introduction
-The code described in the previous example shows in the browser the static data contained in the file home.html.tpl. Now, consider the typical situation where you have to manage data dynamically in the view. WebMVC let you design a custom View class, that extends framework\View, and that will be responsible for managing the corresponding template.
-Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. In this paragraph, we expose a solution for a better usage of the View
+The code described in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View) shows in the browser the static data contained in the file home.html.tpl. Now, consider the typical situation where you have to manage data dynamically in the view. WebMVC let you design a custom View class, that extends framework\View, and that will be responsible for managing the corresponding template.   
+In this paragraph, we expose a solution for a better usage of the View and how you can produce dynamic content also by using a static design provided by the Template.
 
 ## Dynamic Content
+Pages with dynamic content, have the information contained in the pages that change automatically, generally, the changes are based on the contents of a database.   
+WebMVC handles the dynamic content of web pages firstly by giving it a static representation in the Template. For this purpose WebMVC use two elementary elements:
+* Placeholder
+* Block  
 
-## Placeholder
+Then it uses some features provided by the View for transforming the static representation of placeholders and 
+blocks into dynamic content.
+
+## Understanding Placeholders
+A placeholder is rather than a simple string enclosed with braces witch is located somewhere in the template.   
+For example to define a placeholder named "UserName" located somewhere in the previous home.html.tpl see the code below:   
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Site home page</title>
+  </head>
+  <body>
+    <p>Welcome to the site Home Page</p>
+    <br />
+    <p>Welcome {UserName}</p>
+  </body>
+</html>
+```
+## Understanding Blocks
+A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contains placeholders.   
+For example to define a block named "Users" located somewhere in the previous home.html.tpl see the code below:   
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Site home page</title>
+  </head>
+  <body>
+    <p>Welcome to the site Home Page</p>
+    <br />
+    <ul>
+       <!-- BEGIN Users -->
+       <li>Welcome {UserName}</li>
+       <!-- END Users -->
+    </ul>
+
+  </body>
+</html>
+```
+
+// ALL SECTIONS BELOW ARE UNDER CONSTRUCTION
+
+
+
+## Placeolder
+Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. In this paragraph, we expose a solution for a better usage of the View
 Suppose we have the same hello_world.html.tpl file of the [previous page](#), but instead of showing a static string or static content, we want to show 'Hello {PersonName}' were {PersonName} can assume different values. With {PersonName} we define a _placeholder_, located somewhere in the template, that we want to substitute with a string representing a name. 
 
 Procede by :
