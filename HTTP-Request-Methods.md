@@ -54,10 +54,10 @@ class HelloWorld extends Controller
      */
     public function sayWhatYouGet()
     {     
-          echo "You get the following requests <br>":
-          foreach($_GET as $get_variable => $value) {
-            echo "$get_variable  = $value <br>";
-          }
+        echo "You get the following requests:<br>";
+           foreach($_GET as $get_variable => $value) {
+               echo "$get_variable  = $value <br>";
+           }
     }
 
     protected function cantSayHello()
