@@ -28,8 +28,11 @@ For example to define a placeholder named "UserName" located somewhere in the pr
   </body>
 </html>
 ```
+The role of a placeholder is to statically representing a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time,  is bound to a value.   
+We will give you some practical example on the [next page](#) about the dynamically handling placeholders by using Template, View, and Controller.
+
 ## Understanding Blocks
-A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contains placeholders.   
+A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
 For example to define a block named "Users" located somewhere in the previous home.html.tpl see the code below:   
 
 ```html
@@ -41,15 +44,58 @@ For example to define a block named "Users" located somewhere in the previous ho
   <body>
     <p>Welcome to the site Home Page</p>
     <br />
-    <ul>
+    <table>
        <!-- BEGIN Users -->
-       <li>Welcome {UserName}</li>
+       <tr>
+            <td>{UserName}</td>
+       </tr>
        <!-- END Users -->
-    </ul>
+    </table>
 
   </body>
 </html>
 ```
+A block has different roles. Statically it just represents a place inside the HTML page where live some text. This text may be characterized by any type of HTML/CSS/JavaScript code, also containing placeholders. At run-time, the View can perform many actions against this static text (doing a different purpose to the text):  
+
+* It can dynamically assign values to its placeholders
+* It can dynamically repeat N times this static text
+* It can dynamically repeat N times this static text by dynamically assigning at each repetition some values to placeholders witch it contains
+* It can dynamically replace this text with another one 
+* It can hide this text 
+
+A block can also contain nested block. See the example below:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Site home page</title>
+  </head>
+  <body>
+    <p>Welcome to the site Home Page</p>
+    <br />
+    <table>
+       <!-- BEGIN Users -->
+       <tr>
+            <td>{UserName}</td>
+            <td>
+                  <select>
+                  <!-- BEGIN Skills -->
+                  <option>{SkillName}</option>
+                  <!-- BEGIN Skills -->
+                  </select>
+            </td>
+       </tr>
+       <!-- END Users -->
+    </table>
+  </body>
+</html>
+```
+
+
+We will give you some practical example on the [next page](#) about the dynamically handling blocks by using Template, View, and Controller.
+
+
+
 
 // ALL SECTIONS BELOW ARE UNDER CONSTRUCTION
 
