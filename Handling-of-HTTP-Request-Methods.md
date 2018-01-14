@@ -80,7 +80,7 @@ The management of $_POST array is similar: you need to replace it instead of $_G
 
 ```php
 curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_you_get
-``hp
+```
 
 >Note: instead of using S_GET or $_POST you can also handle the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST, and $_COOKIE.
 
