@@ -78,7 +78,7 @@ You will get the following results:
 **name = Mark**    
 **skill = Developer** 
    
-Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating an HTTP POST request) and type:
+Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating the HTTP POST) and type:
 
 ```php
 curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_you_get
