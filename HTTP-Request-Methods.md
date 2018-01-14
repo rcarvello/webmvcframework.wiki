@@ -76,6 +76,7 @@ You will get the following results:
 **name = Mark**    
 **skill = Developer** 
    
-The management of $_POST array is similar: you need to replace it instead of $_GET in the code above
+The management of $_POST array is similar: you need to replace it instead of $_GET in the code above.
+>Note: instead of using S_GET or $_POST you can also handle the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST, and $_COOKIE.
 
 ## Whats Next
