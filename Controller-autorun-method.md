@@ -179,7 +179,7 @@ You (still) will obtain
 **Hello World**
 
 ## Summary
-By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need of modifying the constructor.   
+By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need to override the constructor.   
 > In others terms, you can think about `autorun` like an event that is generated after a controller object creation. So you can **hook** this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
 
 ## Whats next
