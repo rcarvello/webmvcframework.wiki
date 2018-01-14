@@ -15,6 +15,9 @@ Note that the query string (name/value pairs) is sent in the URL of a GET reques
 ```php
 http:/localhost/hello_world.php?name=Mark&skill=Developer
 ```
+
+Usually HTTP GET requests are submitted by throught browser url bar.   
+
 ### The POST Method
 Note that the query string (name/value pairs) is sent in the HTTP message body of a POST request:  
 ```php
@@ -22,6 +25,9 @@ POST /hello_world.php HTTP/1.1
 Host: localhost
 name=Mark&skill=Developer
 ```
+
+Usually HTTP POST requests are submitted by using HTML form.
+
 ## Handling of GET and POST with WebMVC
 
 PHP provides:  
@@ -78,7 +84,7 @@ You will get the following results:
 **name = Mark**    
 **skill = Developer** 
    
-Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating the HTTP POST) and type:
+Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating an HTML form POST request) and type:
 
 ```php
 curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_you_get
