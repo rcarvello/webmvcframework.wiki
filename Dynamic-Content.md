@@ -30,7 +30,9 @@ For example to define a placeholder named "UserName" located somewhere in the pr
 ```
 The role of a placeholder is to statically representing a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time,  is bound to a value.  
 
-> Note that the placeholder doesn't invalidate HTML syntax. It doesn't introduce any new tags.    
+> Note that placeholder doesn't invalidate HTML syntax. It doesn't introduce any new tags or pseudo code. It'is a simple string enclosed in braces.    
+
+**Important**: For naming a placeholder you don't must use space or starting the name with a number.   
 
 We will give you some practical examples on the [next page](#) about the dynamic handling of placeholders by using the Template, View, and Controller.
 
@@ -66,7 +68,9 @@ A block has different roles. Statically it just represents a place inside the HT
 * It can dynamically replace this text with another one 
 * It can hide this text   
  
-> Note that block doesn't invalidate HTML syntax. It doesn't introduce any new tags.
+> Note that block doesn't invalidate HTML syntax. It doesn't introduce any new tags. It is text/HTML code enclosed in HTML comments.  
+
+**Important**: For naming a block you don't must use space or starting the name with a number.  
 
    
 A block can also contain nested block. See the example below:
