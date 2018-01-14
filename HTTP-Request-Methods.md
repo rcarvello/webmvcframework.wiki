@@ -1,5 +1,5 @@
 ## Introduction
-The Hypertext Transfer Protocol (HTTP) is designed to enable communications between clients and servers. HTTP works as a request-response protocol between a client and server. A web browser may be the client, and an application on a computer that hosts a website may be the server.   
+On the previous page, we saw how to pass values using methods and parameters of a controller. However, the Hypertext Transfer Protocol (HTTP) is designed to enable communications between clients and servers. HTTP works as a request-response protocol between a client and server. A web browser may be the client, and an application on a computer that hosts a website may be the server.   
 > Example: A client (browser) submits an HTTP request to the server; then the server returns a response to the client. The response contains status information about the request and may also contain the requested content.
 
 ## Two HTTP Request Methods: GET and POST
@@ -74,6 +74,8 @@ You will get the following results:
 
 **You get the following requests:**      
 **name = Mark**    
-**skill = Developer**    
+**skill = Developer** 
+   
+The management of $_POST array is similar: you need to replace it instead of $_GET in the code above
 
 ## Whats Next
