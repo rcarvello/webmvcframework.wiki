@@ -16,7 +16,7 @@ Note that the query string (name/value pairs) is sent in the URL of a GET reques
 http:/localhost/hello_world.php?name=Mark&skill=Developer
 ```
 
-Usually HTTP GET requests are submitted by throught browser url bar.   
+Usually HTTP GET requests are submitted through the browser url bar or by HTML links.
 
 ### The POST Method
 Note that the query string (name/value pairs) is sent in the HTTP message body of a POST request:  
