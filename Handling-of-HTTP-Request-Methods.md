@@ -66,8 +66,8 @@ class HelloWorld extends Controller
     }
 }
 ```
-Now type:   
-
+Now, to execute the `sayWhatYouGet `method in conjunction with an HTTP GET request containing some data, type:      
+ 
 `http://localhost/hello_world/say_what_you_get/?name=Mark&skill=Developer`    
 
 You will get the following results:   
@@ -76,7 +76,12 @@ You will get the following results:
 **name = Mark**    
 **skill = Developer** 
    
-The management of $_POST array is similar: you need to replace it instead of $_GET in the code above.
+The management of $_POST array is similar: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you need to use a tool like Linux CURL and type:
+
+```php
+curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_you_get
+``hp
+
 >Note: instead of using S_GET or $_POST you can also handle the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST, and $_COOKIE.
 
 ## Whats Next
