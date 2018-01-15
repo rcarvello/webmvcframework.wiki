@@ -44,7 +44,7 @@ class HelloWorld extends View
 ```
 
 Note that, unlike the abstract `framework\View` instantiated to show the static content that was discussed in the previous example, this view is represented by a concrete class, `views\HelloWorld.php`, that extends `framework\View`.  
-Now we needed to create the concrete View `views\HelloWorld.php` in order to implement a (specializing) behavior to dynamically manage the value of the placeholder, besides having all the predefined services, such as `setVar()` method, of 'framework\View'.
+Now we needed to create the concrete View `views\HelloWorld.php` in order to implement a (specializing) behavior to dynamically manage the value of the placeholder, besides having all the predefined services, such as `setVar()` method, provided by its parent 'framework\View'.
 
 
 
