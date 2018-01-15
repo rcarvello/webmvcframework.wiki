@@ -1,5 +1,5 @@
 ## Introduction
-The code described in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View) shows in the browser the static data contained in the file home.html.tpl. Now, consider the typical situation where you have to manage data dynamically in the view. WebMVC let you design a custom View class, that extends framework\View, and that will be responsible for managing the corresponding template.  
+The code described in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View) shows in the browser the static web page designed in the file home.html.tpl. Now, consider the typical situation where you have to manage dynamic web pages.   
 In this paragraph, we expose a structure for defining dynamic content by using some static entities designed into the Template. The static structure we are going to present will be later managed by the View for generating dynamic pages.
 
 ## Dynamic Content
@@ -103,4 +103,4 @@ A block can also contain nested block. See the example below:
 By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. We will give you some practical examples on the [next pages](#) about the dynamic handling of blocks and placeholders.
 
 ## Whats next
-In the next section, we speak about how View can dynamically assign soma values to the static content of placeholder 
+In the [next section](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders), we speak about how View can dynamically assign soma values to the static content of placeholder 
