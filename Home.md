@@ -17,7 +17,7 @@ The guidelines for the development of the framework have been to obtain an envir
 
 * **OOP** - Having a simple mechanism for treating web pages like classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition.
 
-* **AVOID TECHNOLOGY MIXING** - Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them into a single class code file
+* **AVOID MIXING OF PROGRAMMING LANGUAGES** - Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them into a single class code file
 
 * **DECOMPOSITION** - Having the capability to simultaneously decompose an application and web pages under different engineering principles: first of all MVC but also sub-systems, internationalization, page contents, access roles.
 
@@ -28,7 +28,7 @@ The guidelines for the development of the framework have been to obtain an envir
 By putting all these guidelines principles of WebMVC in the order:
 
 * **C**OMPONENT BASED DEVELOPMENT
-* **A**VOID TECHNOLOGY MIXING
+* **A**VOID MIXING OF PROGRAMMING LANGUAGES
 * **N**AMING NOTATION UNIFORMITY
 * **D**ECOMPOSITION
 * **O**OP
