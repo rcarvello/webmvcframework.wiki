@@ -19,13 +19,13 @@ WebMVC did not want to reinvent the wheel. The motivations that have led to the 
 
 * At the same time, decouple server-side technologies from client-side ones, avoiding mixing them into a single class code file
 
-* Having the possibility to simultaneously break down the web pages of an application under different engineering principles: MVC, subsystems, internationalization, content, access role.
+* Having the possibility to simultaneously decompose a web application under different engineering principles: MVC, subsystems, internationalization, page contents, access role.
 
 * Having reusable and customizable components for implementing recurring patterns in data-intensive web applications
 
-* Having a simple notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy and proliferation of names.
+* Using a simple notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy and proliferation of names.
 
-* Having a class instantiation mechanism that does not require manual configurations
+* Having a smart class instantiation mechanism that does not require manual configurations
 
 
 Follow this wiki to learn and to start using the framework!.
