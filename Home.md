@@ -33,7 +33,7 @@ By putting all these guidelines principles of WebMVC in the order:
 * **D**ECOMPOSITION
 * **O**OP
 
-we could imagine using the pseudonym "**CAN DO**" for indicating the criteria by which a WebMVC application could be designed and developed.
+we could imagine using the acronym of "**CAN DO**" for indicating the criteria by which a WebMVC application could be designed and developed.
 
 Follow this wiki to learn and to start using the framework!.
 
