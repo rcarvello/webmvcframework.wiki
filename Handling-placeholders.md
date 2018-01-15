@@ -1,2 +1,51 @@
 ## Introduction
 Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. For this purpose, in this paragraph, we expose a solution for a better usage of the View.
+
+Suppose we have the following hello_world.html.tpl file just shown on the [previous page](#), in which we have placed the static placeholder {UserName}.  Now we want to assign to it a value, eg. 'Mark', provided at run-time. 
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Site home page</title>
+  </head>
+  <body>
+    <p>Welcome to the site Home Page</p>
+    <br />
+    <p>Welcome {UserName}</p>
+  </body>
+</html>
+```
+To do this job we procede by creating the foolowing  View class we call `views\HelloWorld.php`. 
+
+```php
+<?php
+namespace views;
+use framework\View;
+
+class HelloWorld extends View
+{
+    // Override parent __construct to for using hello_world template
+    public function __construct($tplName = null)
+    {
+        $tplName = "hello_world";
+        parent::__construct($tplName);
+    }
+    
+    // Custom method designed to manage the dynamic content 
+    // of the placeholder {PersonName}
+    public function setPersonName($name)
+    {
+        // setVar is a method inherited from the framework\View class
+        $this->setVar("PersonName",$name);
+    }
+    
+}
+
+```
+
+Note that, unlike the abstract `framework\View` instantiated to show the static content that was discussed in the previous example, this view is represented by a concrete class, `views\HelloWorld.php`, that extends `framework\View`.  
+Now we needed to create the concrete View `views\HelloWorld.php` in order to implement a (specializing) behavior to dynamically manage the value of the placeholder, besides having all the predefined services, such as `setVar()` method, of 'framework\View'.
+
+
+
+///TO DO
