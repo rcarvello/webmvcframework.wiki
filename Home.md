@@ -17,9 +17,9 @@ The motivations that have led to the development of the framework have been to o
 
 * Having a simple mechanism for treating web pages as classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition.
 
-* Having the capability to simultaneously decompose a web application and web pages under different engineering principles: MVC, sub-systems, internationalization, page contents, access roles.
+* Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them into a single class code file
 
-* At the same time, having the capability for decoupling server-side technologies from client-side ones, avoiding mixing them into a single class code file
+* Having the capability to simultaneously decompose an application and web pages under different engineering principles: first of all MVC but also sub-systems, internationalization, page contents, access roles.
 
 * Getting a set of reusable, customizable, and useful server-side components, also built as MVC parts,  for implementing recurring patterns in data-intensive web applications
 
