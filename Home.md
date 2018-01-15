@@ -25,8 +25,7 @@ The motivations that have led to the development of the framework have been to o
 
 * Using a shared naming notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy and proliferation of names.
 
-* Having a smart instantiation mechanism of classes that does not require manual configurations
-
+* Having a smart instantiation mechanism of classes to be acted like common HTTP requests and that does not require any manual configurations
 
 Follow this wiki to learn and to start using the framework!.
 
