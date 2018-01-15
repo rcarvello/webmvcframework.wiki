@@ -38,7 +38,7 @@ class Home extends View
     /* Custom method designed to manage the dynamic content 
      * of the placeholder {UserName}.
      *
-     * @param string The name value to assign to {UserName}
+     * @param string $name The name value to assign to {UserName}
      */
     public function setUserName($name)
     {
@@ -97,13 +97,13 @@ class Home extends Controller
     }
 
     /**
-     * Public method for showing content 
-     * dinamically
+     * Specifies the user for greeting
+     * It wraps a call to $view->setUserName($name) 
      *
-     * @param string The content to show
+     * @param string $user User name value to be greet
      */    
-    public function greetings($name) {
-        $this->view->setUserName($name);
+    public function userToGreet($user) {
+        $this->view->setUserName($user);
         $this->render();
     }
     
@@ -133,7 +133,7 @@ Now, you should see:
 
 **Welcome Guest**
 
-## Insight: the setVar()
+## Insight: the setVar() and render()
 //TODO
 
 ## Whats next
