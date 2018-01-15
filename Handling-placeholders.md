@@ -133,8 +133,8 @@ Now, you should see:
 
 **Welcome Guest**
 
-##Insight: the setVar()
-// TO DO
+## Insight: the setVar()
+//TODO
 
-##Whats next
-//TO DO
+## Whats next
+//TODO
