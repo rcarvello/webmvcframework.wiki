@@ -52,13 +52,12 @@ class Home extends View
 
 Note that, unlike the abstract `framework\View` instantiated to show the static content that was discussed in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now using the concrete class, `views\Home.php`, that extends `framework\View`.  We need to create the concrete View `views\Home.php` in order to implement a (specializing) behavior to dynamically manage the value of the placeholder, besides having all the predefined services, such as `setVar()` method, provided by its parent 'framework\View'.
 
-Then we modify the controller **controllers\Home.php** as follow (pay attention to the comments):
+Then we modify the controller **controllers\Home.php** as follow to enable it to communicate with `views\Home.php` (pay attention to the comments):
 
 ```php
 namespace controllers;
 
 use framework\Controller;
-use framework\View;
 use views\Home as HomeView;
 
 class Home extends Controller
@@ -78,7 +77,8 @@ class Home extends Controller
 
         /**
          * Set the view with a new object of type framework\View. 
-         * @note: We create the View object by using the template reference.
+         * @note: We create the HomeView object by using the 
+         *        template reference.
          */
         $this->view = new HomeView($tplName);
 
@@ -95,7 +95,13 @@ class Home extends Controller
         $this->view->setUserName("Guest user");
 
     }
-    
+
+    /**
+     * Public method for showing content 
+     * dinamically
+     *
+     * @param string The content to show
+     */    
     public function greetings($name) {
         $this->view->setUserName($name);
         $this->render();
@@ -127,7 +133,8 @@ Now, you should see:
 
 **Welcome Guest**
 
+##Insight: the setVar()
+// TO DO
 
-
-
-///TO DO
+##Whats next
+//TO DO
