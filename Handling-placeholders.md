@@ -90,9 +90,10 @@ class Home extends Controller
         parent::__construct($this->view);
         
         /**
-         *  Automatic greetings to guest
+         * By default, the controller behavior will be 
+         * that to greet a Guest user
          */
-        $this->view->setUserName("Guest user");
+        $this->view->setUserName("Guest");
 
     }
 
