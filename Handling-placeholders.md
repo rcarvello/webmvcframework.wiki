@@ -134,8 +134,15 @@ Now, you should see:
 
 **Welcome Guest**
 
-## Insight: the setVar() and render()
-//TODO
+## Insight: General considerations
+
+Although this example is very simple, there are still many feasible considerations:  
+
+#### Why the need for a concrete View class?
+#### What `setVar()` exactly does?
+#### What about `render()`?   
+
+// TODO
 
 ## Whats next
 //TODO
