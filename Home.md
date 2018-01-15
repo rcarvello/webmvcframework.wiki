@@ -13,7 +13,7 @@ Its main features are:
 
 ## Why WebMVC
 
-The motivations that have led to the development of the framework have been to obtain a development environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
+The motivations that have led to the development of the framework have been to obtain an environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
 
 * Having a simple mechanism that would treat the web pages as classes, with the possibility to apply all the fundamental properties of the OOP, such as extension, override, reuse and composition.
 
