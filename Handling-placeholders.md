@@ -105,17 +105,27 @@ class Home extends Controller
 ```
 The following figure shows the WebMVC directory tree with files location:   
 
-![WebMVC Files](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/view_tree._02.png)   
+![WebMVC Files](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/view_tree_02.png)   
 
 Finally, run the controller by typing the following address into your web browser:
 
 `http://localhost/home/greetings/Mark`   
 
 You should see the page:   
-**Welcome to the site Home Page**
+  
+**Welcome to the site Home Page**   
+
 **Welcome Mark**
 
+You can also run the controller without calling its `greetings()` method. Type:    
 
+`http://localhost/home/`     
+
+Now, you should see:      
+
+**Welcome to the site Home Page**   
+
+**Welcome Guest**
 
 
 
