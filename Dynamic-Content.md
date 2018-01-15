@@ -1,6 +1,6 @@
 ## Introduction
 The code described in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View) shows in the browser the static data contained in the file home.html.tpl. Now, consider the typical situation where you have to manage data dynamically in the view. WebMVC let you design a custom View class, that extends framework\View, and that will be responsible for managing the corresponding template.  
-In this paragraph, we expose a structure for defining dynamic content by using some static entities designed into the Template. The static structures we are going to present will be later managed by the View for generating dynamic pages.
+In this paragraph, we expose a structure for defining dynamic content by using some static entities designed into the Template. The static structure we are going to present will be later managed by the View for generating dynamic pages.
 
 ## Dynamic Content
 Pages with dynamic content, have the information contained in the pages that change automatically, generally, the changes are based on the contents of variables, arrays or database.   
