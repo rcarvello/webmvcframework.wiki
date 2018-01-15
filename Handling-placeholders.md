@@ -1,0 +1,2 @@
+## Introduction
+Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. For this purpose, in this paragraph, we expose a solution for a better usage of the View.
