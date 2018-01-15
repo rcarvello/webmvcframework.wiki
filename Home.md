@@ -15,15 +15,15 @@ Its main features are:
 
 The motivations that have led to the development of the framework have been to obtain an environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
 
-* Having a simple mechanism for treating web pages as classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition.
+* **OOP** - Having a simple mechanism for treating web pages as classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition.
 
-* Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them into a single class code file
+* **AVOID TECHNOLOGY MIXING** - Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them into a single class code file
 
-* Having the capability to simultaneously decompose an application and web pages under different engineering principles: first of all MVC but also sub-systems, internationalization, page contents, access roles.
+* **DECOMPOSITION** - Having the capability to simultaneously decompose an application and web pages under different engineering principles: first of all MVC but also sub-systems, internationalization, page contents, access roles.
 
-* Getting a set of reusable, customizable, and useful server-side components, also built as MVC parts,  for implementing recurring patterns in data-intensive web applications
+* **COMPONENT BASED DEVELOPMENT** - Getting a set of reusable, customizable, and useful server-side components, also built as MVC parts, for implementing recurring patterns in data-intensive web applications
 
-* Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems and their correspondent physical representation into files and sub-directories, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests.
+* **NAMING NOTATION UNIFORMITY** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems and their correspondent physical representation into files and sub-directories, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests.
 
 Follow this wiki to learn and to start using the framework!.
 
