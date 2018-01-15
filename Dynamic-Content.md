@@ -12,8 +12,8 @@ Then it uses some features provided by the View for transforming the static repr
 blocks into dynamic content.
 
 ## Understanding Placeholders
-A placeholder is rather than a simple string enclosed with braces witch is located somewhere in the template.   
-For example to define a placeholder named "UserName" located somewhere in the previous home.html.tpl see the code below:   
+A placeholder is rather than a simple string enclosed with braces which is located somewhere in the template.   
+For example to define a placeholder named "UserName" located somewhere in the previous `templates\home.html.tpl` see the code below:   
 
 ```html
 <!DOCTYPE html>
@@ -38,7 +38,7 @@ We will give you some practical examples on the [next page](#) about the dynamic
 
 ## Understanding Blocks
 A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
-For example to define a block named "Users" located somewhere in the previous home.html.tpl see the code below:   
+For example to define a block named "Users" located somewhere in the previous `templates\home.html.tpl` see the code below:   
 
 ```html
 <!DOCTYPE html>
