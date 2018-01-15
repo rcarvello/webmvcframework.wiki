@@ -8,8 +8,9 @@
    2. [Controller autorun method](https://github.com/rcarvello/webmvcframework/wiki/Controller-autorun-method)
 4. [View](https://github.com/rcarvello/webmvcframework/wiki/View)
    1. [Dynamic content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content)
-   2. [Dynamic repetition](#)
-   3. [Nesting content](#)
+   2. [Handling placeholders]
+   2. [Handling blocks](#)
+   3. [Nesting blocks](#)
    3. [Hiding and Replacing](#)
    4. [Runtime Content Definition](#)
 5. [Model](#)
