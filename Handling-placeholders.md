@@ -52,6 +52,72 @@ class Home extends View
 
 Note that, unlike the abstract `framework\View` instantiated to show the static content that was discussed in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now using the concrete class, `views\Home.php`, that extends `framework\View`.  We need to create the concrete View `views\Home.php` in order to implement a (specializing) behavior to dynamically manage the value of the placeholder, besides having all the predefined services, such as `setVar()` method, provided by its parent 'framework\View'.
 
+Then we modify the controller **controllers\Home.php** as follow (pay attention to the comments):
+
+```php
+namespace controllers;
+
+use framework\Controller;
+use framework\View;
+use views\Home as HomeView;
+
+class Home extends Controller
+{
+    /**
+     * Home constructor.
+     * @override framework\Controller __construct()
+     */
+    public function __construct()
+    {
+        /**
+         * A reference to the file: templates/home.html.tpl
+         * @note Do not to specify the file extension ".html.tpl".
+         */
+        $tplName = "home";
+
+
+        /**
+         * Set the view with a new object of type framework\View. 
+         * @note: We create the View object by using the template reference.
+         */
+        $this->view = new HomeView($tplName);
+
+        /**
+         *  To starting up the standard WebMVC behavior of acting
+         *  cooperation between Controller and the View just
+         *  invoke the parent constructor by passing the current view  
+         */
+        parent::__construct($this->view);
+        
+        /**
+         *  Automatic greetings to guest
+         */
+        $this->view->setUserName("Guest user");
+
+    }
+    
+    public function greetings($name) {
+        $this->view->setUserName($name);
+        $this->render();
+    }
+    
+}
+```
+The following figure shows the WebMVC directory tree with files location:   
+
+![WebMVC Files](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/view_tree._02.png)   
+
+Finally, run the controller by typing the following address into your web browser:
+
+`http://localhost/home/greetings/Mark`   
+
+You should see the page:   
+**Welcome to the site Home Page**
+**Welcome Mark**
+
+
+
+
 
 
 ///TO DO
