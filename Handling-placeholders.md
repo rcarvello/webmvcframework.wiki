@@ -136,11 +136,11 @@ Now, you should see:
 
 ## Insight: General considerations
 
-Although this example is very simple, there are still many feasible considerations:  
+Although this example is very simple, there are still many feasible considerations to do:  
 
-#### Why the need for a concrete View class?
+#### Why the need to create views\Home instead of using framework\View?
 #### What `setVar()` exactly does?
-#### What about `render()`?   
+#### What about the use of `render()`?   
 
 // TODO
 
