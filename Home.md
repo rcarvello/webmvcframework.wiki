@@ -23,9 +23,9 @@ The motivations that have led to the development of the framework have been to o
 
 * Having a set of reusable and customizable components for implementing recurring patterns in data-intensive web applications
 
-* Using a simple notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy and proliferation of names.
+* Using a shared naming notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy and proliferation of names.
 
-* Having a smart class instantiation mechanism that does not require manual configurations
+* Having a smart instantiation mechanism of classes that does not require manual configurations
 
 
 Follow this wiki to learn and to start using the framework!.
