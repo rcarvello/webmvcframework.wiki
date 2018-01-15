@@ -1,6 +1,7 @@
 ## Introduction
-Now, consider the common situation where you have to manage data dynamically in your application and the need to show it in the view. For this purpose, in this paragraph, we expose a solution for a better usage of the View.
+Consider the common situation where you have to manage and show data dynamically on the web pages. You just learned that showing output is the main role of the View. This is still valid also when data to show are dynamical. For this purpose, in this paragraph, we expose a solution for handling dynamic web page by a using static Template, View, and Controller
 
+## Handling placeholders by using Template, View, and Controller
 Suppose we have the following hello_world.html.tpl file just shown on the [previous page](#), in which we have placed the static placeholder {UserName}.  Now we want to assign to it a value, eg. 'Mark', provided at run-time. 
 ```html
 <!DOCTYPE html>
