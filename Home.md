@@ -27,7 +27,7 @@ The motivations that have led to the development of the framework have been to o
 
 By putting all these guidelines principles of WebMVC in the order:
 
-* **C**OMPONENT BASED DEVELOPENT
+* **C**OMPONENT BASED DEVELOPMENT
 * **A**VOID TECHNOLOGY MIXING
 * **N**AMING NOTATION UNIFORMITY
 * **D**ECOMPOSITION
