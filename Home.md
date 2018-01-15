@@ -15,7 +15,7 @@ Its main features are:
 
 The motivations that have led to the development of the framework have been to obtain an environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
 
-* Having a simple mechanism that would treat the web pages as classes, with the possibility to apply all the fundamental properties of the OOP, such as extension, override, reuse and composition.
+* Having a simple mechanism for treating web pages as classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition.
 
 * At the same time, decouple server-side technologies from client-side ones, avoiding mixing them into a single class code file
 
