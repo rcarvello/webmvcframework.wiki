@@ -21,7 +21,7 @@ The motivations that have led to the development of the framework have been to o
 
 * Having the possibility to simultaneously decompose a web application under different engineering principles: MVC, subsystems, internationalization, page contents, access role.
 
-* Having reusable and customizable components for implementing recurring patterns in data-intensive web applications
+* Having a set of reusable and customizable components for implementing recurring patterns in data-intensive web applications
 
 * Using a simple notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy and proliferation of names.
 
