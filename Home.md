@@ -15,7 +15,7 @@ Its main features are:
 
 WebMVC did not want to reinvent the wheel. The motivations that have led to the development of this framework have been to obtain a development environment in which the key principles of software engineering could be easily applied in the development of web applications. Particularly:
 
-* Having a simple mechanism that would treat the web pages as classes, with the possibility to apply all the fundamental properties of the OOP, such as: extension, overwrite, reuse and composition.
+* Having a simple mechanism that would treat the web pages as classes, with the possibility to apply all the fundamental properties of the OOP, such as extension, override, reuse and composition.
 
 * At the same time, decouple server-side technologies from client-side ones, avoiding mixing them into a single class code file
 
@@ -23,7 +23,7 @@ WebMVC did not want to reinvent the wheel. The motivations that have led to the 
 
 * Having reusable and customizable components for implementing recurring patterns in data-intensive web applications
 
-* Having a simple notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy or proliferation of names.
+* Having a simple notation, OOP-like, to be applied uniquely to all levels of decomposition, without redundancy and proliferation of names.
 
 * Having a class instantiation mechanism that does not require manual configurations
 
