@@ -100,7 +100,7 @@ A block can also contain nested block. See the example below:
   </body>
 </html>
 ```
-By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. We will give you some practical examples on the [block page](#) about the dynamic handling of blocks and placeholders.
+By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. We will give you some practical examples on the [block page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks) about the dynamic handling of blocks and placeholders.
 
 ## Whats next
 In the [next section](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders), we speak about how View can dynamically assign some values to the static content of placeholder 
