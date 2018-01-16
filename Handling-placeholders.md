@@ -50,7 +50,10 @@ class Home extends View
 
 ```
 
-Note that, unlike the abstract `framework\View` instantiated to show the static content that was discussed in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now using the concrete class, `views\Home.php`, that extends `framework\View`.  We need to create the concrete View `views\Home.php` in order to implement a (specializing) behavior to dynamically manage the value of the placeholder, besides having all the predefined services, such as `setVar()` method, provided by its parent 'framework\View'.
+Note that, unlike the abstract `framework\View` instantiated to show the static content that was discussed in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now creating the class, `views\Home.php`, that extends `framework\View`.  We create it for two reasons: 
+
+* for implementing the (specializing) `setUserName($name)` method, which dynamically manages the value of  the placeholder contained in its own template `templates\home.html.tpl` 
+* to avoid calling the setVar method directly from within the `controllers\Home` because the setVar method is a `framework\View` responsibility
 
 Then we modify the controller **controllers\Home.php** as follow to enable it to communicate with `views\Home.php` (pay attention to the comments):
 
@@ -114,6 +117,8 @@ The following figure shows the WebMVC directory tree with files location:
 
 ![WebMVC Files](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/view_tree_02.png)   
 
+Note we used 'Home' name for naming Controller, View, and 'home' for Template. We speak about this naming convention 
+
 Finally, run the controller by typing the following address into your web browser:
 
 `http://localhost/home/greetings/Mark`   
@@ -138,8 +143,13 @@ Now, you should see:
 
 Although this example is very simple, there are still many feasible considerations to do:  
 
-#### Why the need to create views\Home instead of using framework\View?
-#### What `setVar()` exactly does?
+#### What `setVar()` exactly does ?
+The method `setVar($placeholder, $value)` provided by framework\View find a given placeholder in the active template and replace it with a given value.
+Bear in mind that:
+* If many occurrences of placeholders (like {UsenName}) are designed in a template, then they will be all replaced in one single **setVar()** call.
+* You must call a `setVar()` method after the view has been initialized in the controller.
+* You must not call twice the setVar() method by giving it, each time, the same placeholder.This because after the first time the placeholder will be replaced with a value, then, at the second call of setVar(), no placeholder will be found and an exception will be thrown.
+
 #### What about the use of `render()`?   
 
 // TODO
