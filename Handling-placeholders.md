@@ -121,7 +121,7 @@ The following figure shows the WebMVC directory tree with files location:
 
 ![WebMVC Files](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/view_tree_02.png)   
 
-Note we used 'Home' name for naming Controller, View, and 'home' for Template. We speak about this naming convention 
+Note we used 'Home' name for naming Controller, View, and 'home' for Template. We talked about this on the [naming convention page](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#naming-convention) page.
 
 Finally, run the controller by typing the following address into your web browser:
 
