@@ -2,7 +2,7 @@
 Consider the common situation where you have to manage and show data dynamically on the web pages. You just learned that showing output is the main role of the View. This is still valid also when data to show are dynamical. For this purpose, in this paragraph, we expose a solution for handling dynamic web page by a using static Template, View, and Controller
 
 ## Handling placeholders by using Template, View, and Controller
-Suppose we have the following `templates\home.html.tpl` file just shown on the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-placeholders), in which we have placed the static placeholder {UserName}.  Now we want to assign to it a value, eg. 'Mark', dynamically provided at run-time. 
+Suppose we have the following `templates\home.html.tpl` , the file just is shown on the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-placeholders), in which we have placed the static placeholder {UserName}.  Now we want to assign to it a value, eg. 'Mark' but the assignment must be dynamically provided at run-time. 
 ```html
 <!DOCTYPE html>
 <html>
@@ -16,7 +16,7 @@ Suppose we have the following `templates\home.html.tpl` file just shown on the [
   </body>
 </html>
 ```
-To do this job we procede by creating the foolowing  View class we call `views\Home.php`. 
+To do this job we procede by creating the foolowing View class we call `views\Home.php`, whitch exetends `framework\View`: 
 
 ```php
 <?php
@@ -50,9 +50,12 @@ class Home extends View
 
 ```
 
-Note that, unlike the abstract `framework\View` instantiated to show the static content that was discussed in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now creating the class, `views\Home.php`, that extends `framework\View`.  We create it for two reasons: 
+Note that, unlike the instance of the abstract `framework\View` we used to show the static content in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now creating a class, `views\Home.php`, that extends `framework\View`. for this reasons: 
 
-* for implementing the (specializing) `setUserName($name)` method, which dynamically manages the value of  the placeholder contained in its own template `templates\home.html.tpl` 
+* Unlike a Template that cloth with a static behavior, we can manage it by using an instance of 'framework\View, one containing placeholders or even blocks, assumes a dynamic and specialized behavior. Consequently, it is better to manage it by creating a custom View and by using its isìnstance. In fact, a custom View can be appositely written for the treatment of the dynamism to be realized by consuming the Placeholders and Blocks of the Template.
+
+* for implementing the (specializing) `setUserName($name)` method, which dynamically manages the value of  the placeholder contained in its own template `templates\home.html.tpl`. To respect the SOC principle, the views\Home class should be the only entity enabled to manage a template equipped with some placeholders (or blocks) necessary to generate dynamic content.   
+
 * to avoid calling the setVar method directly from within the `controllers\Home` because the setVar method is a `framework\View` responsibility
 
 Then we modify the controller **controllers\Home.php** as follow to enable it to communicate with `views\Home.php` (pay attention to the comments):
