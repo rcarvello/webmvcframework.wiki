@@ -52,7 +52,7 @@ class Home extends View
 
 Note that, unlike the instance of the abstract `framework\View` we used to show the static content in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now creating a class, `views\Home.php`, that extends `framework\View`. for this reasons: 
 
-* Unlike a Template that cloth with a static behavior, we can manage it by using an instance of 'framework\View, one containing placeholders or even blocks, assumes a dynamic and specialized behavior. Consequently, it is better to manage it by creating a custom View and by using its isìnstance. In fact, a custom View can be appositely written for the treatment of the dynamism to be realized by consuming the Placeholders and Blocks of the Template.
+* Unlike a Template that cloth with a static behavior, we can manage it by using an instance of `framework\View`, one containing placeholders or even blocks, assumes a dynamic and specialized behavior. Consequently, it is better to manage it by creating a custom View and by using its isìnstance. In fact, a custom View can be appositely written for the treatment of the dynamism to be realized by consuming the Placeholders and Blocks of the Template.
 
 * for implementing the (specializing) `setUserName($name)` method, which dynamically manages the value of  the placeholder contained in its own template `templates\home.html.tpl`. To respect the SOC principle, the views\Home class should be the only entity enabled to manage a template equipped with some placeholders (or blocks) necessary to generate dynamic content.   
 
