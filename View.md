@@ -74,7 +74,8 @@ Finally, run the controller by typing the following address into your web browse
 `http://localhost/home`   
 
 You should see the page:   
-**Welcome to the site Home Page**
+
+![Home page](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/home_web_pge_01.png)
 
 ## Explanation: Controller, View and Template cooperation 
 We create an HTML static content into a file and save it in the directory _templates_. The file must have a .tpl extension in order to be accepted by WebMVC. Note that the template file must be written only by using client-side technologies like _HTML_, _JavaScript_ or _CSS_ programming languages. This is a constraint specially designed in WebMVC to avoid mixing between server-side, like PHP,  and client-side technologies within a single source code file.    
