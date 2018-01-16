@@ -135,7 +135,7 @@ You should see the bootstrap mobile version of the homepage
 ![Home page](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/home_web_pge_02.png)
 
 ## Summary
-This example shows you how WebMVC, by separating GUI Design, View and Controller and by managing their cooperation realizes an efficient implementation of the "Separation of Concern". We will discuss [here](#) in depth about this benefit. Right now consider only the advantage deriving from avoid to mix programming languages into a single source code when you need to show the **static content** of a web page rather than simple string messages.   
+This example shows you how WebMVC, by separating GUI Design, View and Controller and by managing their cooperation realizes an efficient implementation of the "Separation of Concern". We will discuss [here](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition) in depth about this benefit. Right now consider only the advantage deriving from avoid to mix programming languages into a single source code when you need to show the **static content** of a web page rather than simple string messages.   
 We also focused on how OOP and even more the controller autorun behavior give you effective ways to specialize your code. 
 
 ## Whats next
