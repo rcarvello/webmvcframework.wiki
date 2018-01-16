@@ -49,16 +49,17 @@ class Home extends View
 }
 
 ```
+We are using the method `setVar()` provided by framework\View to replace a value to placeholder `{UserName}`.  
 
-Note that, unlike the instance of the abstract `framework\View` we used to show the static content in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now creating a class, `views\Home.php`, that extends `framework\View`. for this reasons: 
+Note that, unlike the instance of the abstract `framework\View` we used to show the static content in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now creating a class, `views\Home.php`, that extends `framework\View`. The reasons we make so are: 
 
-* Unlike a Template that cloth with a static behavior, one containing placeholders or even blocks, assumes a dynamic and specialized behavior. Consequently, it is better to manage it by creating a custom View and by using its isìnstance. In fact, a custom View can be appositely written for the treatment of the dynamism to be realized by consuming the Placeholders and Blocks of the Template.
+* Unlike a template that cloth with a static behavior, one containing placeholders or even blocks, assumes a dynamic and specialized behavior. Consequently, it is better to manage it by creating a custom View and by using its isìnstance. In fact, a custom View can be appositely written for the treatment of the dynamism to be realized by consuming the Placeholders and Blocks of a user Template. The  framework\View contains only abstract behavior that can be specialized on custom actions
 
-* By implementing the (specializing) `setUserName($name)` using an external class, we are respecting the SOC principle. Infact, the views\Home class should be the only entity enabled to manage a template equipped with specialized  placeholders (or blocks) necessary to generate dynamic content.   
+* By implementing the (specializing) `setUserName($name)` using an external class, we are respecting the SOC principle. The views\Home class should be the only entity enabled to manage a custom Template equipped with specialized placeholders (or blocks) necessary for generating dynamic content.   
 
-* To avoid calling the setVar method directly from within the `controllers\Home` because the setVar method is a `framework\View` responsibility
+* To avoid calling the `framework\View->setVar()` method directly from within the `controllers\Home`. The setVar method is a View responsibility.
 
-Then we modify the controller **controllers\Home.php** as follow to enable it to communicate with `views\Home.php` (pay attention to the comments):
+Then, we modify the controller **controllers\Home.php** as follow to enable it to communicate with `views\Home.php` (pay attention to the comments):
 
 ```php
 namespace controllers;
@@ -124,7 +125,7 @@ Note we used 'Home' name for naming Controller, View, and 'home' for Template. W
 
 Finally, run the controller by typing the following address into your web browser:
 
-`http://localhost/home/greetings/Mark`   
+`http://localhost/home/user_to_greet/Mark`   
 
 You should see the page:   
   
