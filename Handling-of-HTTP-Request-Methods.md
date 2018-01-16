@@ -76,7 +76,7 @@ class HelloWorld extends Controller
 ```
 Now, to execute the `sayWhatYouGet `method in conjunction with an HTTP GET request containing some data, type:      
  
-`http://localhost/hello_world/say_what_you_get/?name=Mark&skill=Developer`    
+`http://localhost/hello_world/say_what_you_get?name=Mark&skill=Developer`    
 
 You will get the following results:   
 
