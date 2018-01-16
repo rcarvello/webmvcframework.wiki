@@ -129,19 +129,15 @@ Finally, run the controller by typing the following address into your web browse
 
 You should see the page:   
   
-**Welcome to the site Home Page**   
+![Home web page](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/home_web_pge_03.png)
 
-**Welcome Mark**
-
-You can also run the controller without calling its `greetings()` method. Type:    
+You can also run the controller without calling its `userToGreet()` method. Type:    
 
 `http://localhost/home/`     
 
 Now, you should see:      
 
-**Welcome to the site Home Page**   
-
-**Welcome Guest**
+![Home web page](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/home_web_pge_04.png)
 
 ## Insight: General considerations
 
