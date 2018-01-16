@@ -128,9 +128,9 @@ Now we use Bootstrap for the mobile template of GUI. Note that it is ineffective
 ```
 Now run by typing:
 
-`http://localhost/home_bootstrap`
+`http://localhost/home_bootstrap`   
 
-You should see the bootstrap mobile version of the homepage    
+You should see the bootstrap mobile version of the homepage   
 
 ![Home page](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/home_web_pge_02.png)
 
