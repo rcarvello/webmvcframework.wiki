@@ -148,8 +148,28 @@ The method `setVar($placeholder, $value)` provided by framework\View find a give
 Bear in mind that:
 * If many occurrences of placeholders (like {UsenName}) are designed in a template, then they will be all replaced in one single **setVar()** call.
 * You must call a `setVar()` method after the view has been initialized in the controller.
-* You must not call twice the setVar() method by giving it, each time, the same placeholder.This because after the first time the placeholder will be replaced with a value, then, at the second call of setVar(), no placeholder will be found and an exception will be thrown.
+* You must not call twice the setVar() method by giving it, each time, the same placeholder.This because after the first time the placeholder will be replaced with a value, then, at the second call of setVar(), no placeholder will be found and an exception will be thrown.   
 
+Follow the complete reference for setVar():  
+
+```php
+    /**
+     * Replaces all occurrences of the given placeholder with a given value.
+     * If the placeholder is contained into a (previously opened) block
+     * the replacement is made against the opened block.
+     *
+     * @param string $placeholder  The placeholder to find
+     * @param string $value        The value for replacing to founded placeholder
+     * @param bool|true $useBraces If true (default) the placeholder name contain braces {}
+     * @param bool $xssPurify      If true (default=false) purify the value against XSS
+     * @param string $charset      Charset string. Default is the CHARSET constant value 
+     *                             (default UTF8) defined into config\application.config.php
+     * 
+     * @throws VariableNotFoundException.  If variable/placeholder was not found
+     * @throws NotInitializedViewException If template was not loaded
+     */
+    public function setVar($placeholder, $value, $useBraces=true, $xssPurify=false, $charset = CHARSET)
+```    
 #### What about the use of `render()`?   
 
 // TODO
