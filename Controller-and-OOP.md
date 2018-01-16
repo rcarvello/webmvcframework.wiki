@@ -98,13 +98,14 @@ class HelloWorld extends EchoController
     public function __construct()
     {
         parent::__construct();
-        $this->sayHello();
-    }
-
-    public function sayHello()
-    {
         echo "Hello World";
     }
+
+    /**
+     * Note:
+     * We don't need of sayHello() now because
+     * we put echo message in the constructor
+     */
 }
 ```
 
