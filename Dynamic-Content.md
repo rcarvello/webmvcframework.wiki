@@ -34,7 +34,7 @@ The role of a placeholder is to statically representing a place inside the HTML 
 
 **Important**: For naming a placeholder you don't must use space or starting the name with a number.   
 
-We will give you some practical examples on the [next page](#) about the dynamic handling of placeholders by using the Template, View, and Controller.
+We will give you some practical examples on the [next page](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders) about the dynamic handling of placeholders by using the Template, View, and Controller.
 
 ## Understanding Blocks
 A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
