@@ -23,11 +23,16 @@ To do this job we procede by creating the following View class we call `views\Ho
 namespace views;
 use framework\View;
 
+/**
+ * Class views\Home
+ * Handles the treatment of the placeholder designed
+ * into templates\home.html.tpl and provides the dynamic page.
+ */
 class Home extends View
 {
     /* Contructor.
      * Override framework\View __construct() to 
-     * use templates\home.html.tpl
+     * use templates\home.html.tpl as design
      */
     public function __construct($tplName = null)
     {
