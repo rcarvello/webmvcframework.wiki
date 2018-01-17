@@ -26,7 +26,7 @@ Supposing we want to show a list of users rather than a single one like we previ
        <!-- BEGIN Users -->
        <tr>
             <td>{UserName}</td>
-            <td>{Email}</td>
+            <td>{UserEmail}</td>
        </tr>
        <!-- END Users -->
     </table>
