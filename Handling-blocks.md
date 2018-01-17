@@ -14,22 +14,26 @@ Supposing we want to show a list of users rather than a single one like we previ
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Site home page</title>
+    <title>Users list</title>
   </head>
   <body>
-    <p>Welcome to the site Home Page</p>
+    <p>Users list</p>
     <br />
     <table>
-       <tr>
-         <td>User</td>
-          <td>email</td>
-       <tr>
-       <!-- BEGIN Users -->
-       <tr>
-            <td>{UserName}</td>
-            <td>{UserEmail}</td>
-       </tr>
-       <!-- END Users -->
+       <thead>
+          <tr>
+             <th>User</th>
+             <th>email</th>
+          <tr>
+       </thead> 
+       <tbody>
+          <!-- BEGIN Users -->
+          <tr>
+              <td>{UserName}</td>
+              <td>{UserEmail}</td>
+          </tr>
+          <!-- END Users -->
+       </tbody>
     </table>
 
   </body>
