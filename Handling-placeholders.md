@@ -157,6 +157,9 @@ Bear in mind that:
      * If the placeholder is contained into a (previously opened) block
      * the replacement is made against the opened block.
      *
+     * You can also specify if the given placeholder is enclosed in braces,
+     * if you need to purify the given value against XSS and CHARSET for the given value
+     *
      * @param string $placeholder  The placeholder to find
      * @param string $value        The value for replacing to founded placeholder
      * @param bool|true $useBraces If true (default) the placeholder name contain braces {}
