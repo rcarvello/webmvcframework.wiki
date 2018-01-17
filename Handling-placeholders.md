@@ -149,8 +149,7 @@ Bear in mind that:
 * If many occurrences of placeholders (like {UsenName}) are designed in a template, then they will be all replaced in one single **setVar()** call.
 * You must call a `setVar()` method after the view has been initialized in the controller.
 * You must not call twice the setVar() method by giving it, each time, the same placeholder.This because after the first time the placeholder will be replaced with a value, then, at the second call of setVar(), no placeholder will be found and an exception will be thrown.   
-
-Follow the complete reference for setVar():  
+* It provides some useful actions. Follow the method reference extracted from `framework\View` source code:  
 
 ```php
     /**
@@ -170,9 +169,9 @@ Follow the complete reference for setVar():
      */
     public function setVar($placeholder, $value, $useBraces=true, $xssPurify=false, $charset = CHARSET)
 ```    
-#### What about the use of `render()`?   
-
-// TODO
-
+#### What about the use of `render()`? 
+Although you can invoke the `render()` method from the Controller, in action this is a service implemented by the View for showing the GUI to the screen.   
+When you are writing a public method of a Controller, you need to manually invoke method `render()` anytime you want to output the GUI to the screen. Differently, you will not need to invoke it when you are writing a Controller constructor. The reason is that WebMVC, by default, when you are invoking a Controller without calling any of its methods, automatically executes `render()` for you. See the previous `controller\Home` source and you will find that we invoke `render()` inside `userToGreet()` but never in `__construct()`; 
+ 
 ## Whats next
 //TODO
