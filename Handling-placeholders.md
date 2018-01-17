@@ -92,8 +92,8 @@ class Home extends Controller
 
 
         /**
-         * Set the view with a new object of type framework\View. 
-         * @note: We create the HomeView object by using the 
+         * Set the view with a new object of type views\Home. 
+         * @note: We create the views\Home object by using the 
          *        template reference.
          */
         $this->view = new HomeView($tplName);
