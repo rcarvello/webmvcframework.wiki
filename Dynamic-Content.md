@@ -30,11 +30,11 @@ For example to define a placeholder named "UserName" located somewhere in the pr
 ```
 The static output of a template like this is:
 
-    <p>Welcome to the site Home Page</p>
-    <br />
-    <p>Welcome {UserName}</p>
+Welcome to the site Home Page   
 
-As you guess from the output we built a static structure that predisposes the showing of a name dinamically.  
+Welcome {UserName}
+
+As you guess from the output we built a static structure that predisposes the showing of a name dynamically.  
 
 The role of a placeholder is to statically represent a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time,  is bound to a value.  
 
