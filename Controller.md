@@ -111,4 +111,4 @@ By running this requests, in both cases, you will obtain an exception. The first
 This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests. This technically means that every valid HTTP request from the user will match the execution of an action managed by a controller.
 
 ## Whats next
-In the next page, we expose how [handling of HTTP requests](https://github.com/rcarvello/webmvcframework/wiki/Handling-of-HTTP-Request-Methods) characterized by its GET and POST methods
+In the next page, we expose how [handling of HTTP requests](https://github.com/rcarvello/webmvcframework/wiki/Handling-of-HTTP-Request-Methods) characterized by the GET and POST methods of HTTP protocol.
