@@ -13,28 +13,28 @@ Supposing we want to show a list of users rather than a single one like we previ
 ```html
 <!DOCTYPE html>
 <html>
-	<head>
-		<title>Users list</title>
-	</head>
-	<body>
-		<h1>Users list</h1>
-		<table>
-			<thead>
-				<tr>
-					<th>User</th>
-					<th>Email</th>
-				<tr>
-		   </thead> 
-			<tbody>
-				<!-- BEGIN Users -->
-				<tr>
-					<td>{UserName}</td>
-					<td>{UserEmail}</td>
-				</tr>
-				<!-- END Users -->
-			</tbody>
-		</table>
-	</body>
+<head>
+   <title>Users list</title>
+</head>
+<body>
+   <h1>Users list</h1>
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <!-- BEGIN Users -->
+         <tr>
+            <td>{UserName}</td>
+            <td>{UserEmail}</td>
+         </tr>
+        <!-- END Users -->
+      </tbody>
+    </table>
+</body>
 </html>
 ```
 As you can guess from the HTML code, the expected dynamic behavior of the web page will be to show a table containing some users. For each user, it will show the username and email.   
