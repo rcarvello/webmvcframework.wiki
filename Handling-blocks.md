@@ -2,13 +2,13 @@
 We can extend the idea of dynamic substitution of a placeholder with a single value to the case where we have to handle a block of content with some actions. For the purpose, WebMVC uses the concept of _Block_.
 
 ## Handling blocks by using Template, View, and Controller
-A _Block_ is nothing more than a piece of code (typically HTML but can be also JS or CSS) delimited by two comments that mark its endpoints. A block is usually subject to an action in order to render dynamic content in the browser. The management of blocks is a useful feature, for: 
-* render a list of values, eg. a list of users.
+A _Block_ is nothing more than a piece of code (typically HTML but can be also Javascript or CSS) delimited by two comments that mark its endpoints. A content inside a block is usually subject to an action in order to render a dynamic page in the browser. The management of blocks is a useful feature, for compute dynamically on: 
+* content repetitions and/or valorizations
 * content replacements
 * content hiding
 
-#### Render a list of values
-Supposing we want to show a list of users rather than a single one. On the section about [Dynamic Content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-blocks), we coded the following templates\home.html.tpl, by using a block named Users. 
+#### Content repetitions and/or valorizations
+Supposing we want to show a list of users rather than a single one like we previously done in the [`controllers\Home`](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders#handling-placeholders-by-using-template-view-and-controller). On the section about [Dynamic Content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-blocks), we introduced and coded the following templates\home.html.tpl, by using a block named Users suitable for this purpose. 
 ```html
 <!DOCTYPE html>
 <html>
