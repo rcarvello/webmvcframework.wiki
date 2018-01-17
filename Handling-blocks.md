@@ -38,3 +38,5 @@ Supposing we want to show a list of users rather than a single one like we previ
 As you can guess from the HTML code, the expected dynamic behavior of the web page will be to show a table containing some users. For each user, it will show the username and email.   
 
 > This means that the HTML contained in the Users block can be considered as a **template pattern** that must be dynamical **repeated** N times, and **valued** each time with different values representing a user.
+
+... to be continued
