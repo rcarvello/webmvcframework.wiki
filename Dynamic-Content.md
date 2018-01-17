@@ -64,7 +64,7 @@ A block has different roles. Statically it just represents a place inside the HT
 
 * It can dynamically assign values to its placeholders
 * It can dynamically repeat N times this static text
-* It can dynamically repeat N times this static text by dynamically assigning at each repetition some values to placeholders witch it contains
+* It can dynamically repeat N times this static text by dynamically assigning at each repetition some values to placeholders which it contains
 * It can dynamically replace this text with another one 
 * It can hide this text   
  
