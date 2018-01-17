@@ -50,6 +50,9 @@ For example to define a block named "Users" located somewhere in the previous `t
     <p>Welcome to the site Home Page</p>
     <br />
     <table>
+       <tr>
+         <td>User name</td>
+       <tr>
        <!-- BEGIN Users -->
        <tr>
             <td>{UserName}</td>
