@@ -53,11 +53,10 @@ We are using the method `setVar()` provided by framework\View to replace a value
 
 Note that, unlike the instance of the abstract `framework\View` we used to show the static content in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View#using-the-view), we are now creating a class, `views\Home.php`, that extends `framework\View`. The reasons we make so are: 
 
-* Unlike a template that cloth with a static behavior, one containing placeholders or even blocks, assumes a dynamic and specialized behavior. Consequently, it is better to manage it by creating a custom View and by using its isìnstance. In fact, a custom View can be appositely written for the treatment of the dynamism to be realized by consuming the Placeholders and Blocks of a user Template. The  framework\View contains only abstract behavior that can be specialized on custom actions
+* Unlike a template that cloth with a static behavior, one containing placeholders or even blocks, assumes a dynamic and specialized behavior. Consequently, it is better to manage it by creating a custom View and by using an instance of it. A custom View should be appositely written anytime you need the treatment of the dynamism of Placeholders and Blocks of a coded into a Template A View of this type should implement all the specific methods, like we have done in the example with the method `setUserName($name)`, for handling all the necessary actions providing dynamism. On the other hand, 
+the `framework\View` contains only abstract behavior and you should use an instance of it only for showing a static design.
 
-* By implementing the (specializing) `setUserName($name)` using an external class, we are respecting the SOC principle. The views\Home class should be the only entity enabled to manage a custom Template equipped with specialized placeholders (or blocks) necessary for generating dynamic content.   
-
-* To avoid calling the `framework\View->setVar()` method directly from within the `controllers\Home`. The setVar method is a View responsibility.
+* By implementing a custom View, we are respecting the SOC principle. Note that the custom 'views\Home' view we used is the only entity enabled to manage the specialized behavior we expected to obtain from the placeholders or blocks of the custom `templates\home.html.tpl` template. On the other hand, if we had chosen to implement that behavior inside `controllers\Home` by using an instance of `framework\View`, probably we had coupled altogether different responsibilities and concerns into the Controller. 
 
 Then, we modify the controller **controllers\Home.php** as follow to enable it to communicate with `views\Home.php` (pay attention to the comments):
 
