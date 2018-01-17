@@ -12,7 +12,7 @@ Then it uses some features provided by the View for transforming the static repr
 blocks into dynamic content.
 
 ## Understanding Placeholders
-A placeholder is rather than a simple string enclosed with braces which is located somewhere in the template.   
+A placeholder is rather than a simple string enclosed with braces,  which is located somewhere in the template.   
 For example to define a placeholder named "UserName" located somewhere in the previous `templates\home.html.tpl` see the code below:   
 
 ```html
@@ -38,31 +38,33 @@ We will give you some practical examples on the [next page](https://github.com/r
 
 ## Understanding Blocks
 A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
-For example to define a block named "Users" located somewhere in the previous `templates\home.html.tpl` see the code below:   
+For example to define a block named "Users" located somewhere in a new teplate named `templates\user_manager.html.tpl` see the code below:   
 
 ```html
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>Site home page</title>
-  </head>
-  <body>
-    <p>Welcome to the site Home Page</p>
-    <br />
-    <table>
-       <tr>
-         <td>User</td>
-          <td>Email</td>
-       <tr>
-       <!-- BEGIN Users -->
-       <tr>
+<head>
+   <title>Users list</title>
+</head>
+<body>
+   <h1>Users list</h1>
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <!-- BEGIN Users -->
+         <tr>
             <td>{UserName}</td>
             <td>{UserEmail}</td>
-       </tr>
-       <!-- END Users -->
+         </tr>
+        <!-- END Users -->
+      </tbody>
     </table>
-
-  </body>
+</body>
 </html>
 ```
 
@@ -78,10 +80,55 @@ A block has different roles. Statically it just represents a place inside the HT
 
 **Important**: For naming a block you don't must use space or starting the name with a number.  
 
-   
-A block can also contain nested block. See the example below:
+A block can also contain nested block. See the `templates\user_skills_manager.html.tpl` template below:   
 
 ```html
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Users list</title>
+</head>
+<body>
+   <h1>Users list</h1>
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+            <th>Skills</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <!-- BEGIN Users -->
+         <tr>
+            <td>{UserName}</td>
+            <td>{UserEmail}</td>
+            <td>
+               <ul>
+                  <!-- BEGIN UserSkills -->
+                  <li>{UserSkillName}</li>
+                  <!-- END UserSkills -->
+               </ul>
+            </td>
+         </tr>
+        <!-- END Users -->
+      </tbody>
+    </table>
+</body>
+</html>
+```
+
+
+
+
+
+
+
+
+
+
+
+
 <!DOCTYPE html>
 <html>
   <head>
