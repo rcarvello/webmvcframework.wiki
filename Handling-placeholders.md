@@ -161,8 +161,8 @@ Bear in mind that:
      * @param string $value        The value for replacing to founded placeholder
      * @param bool|true $useBraces If true (default) the placeholder name contain braces {}
      * @param bool $xssPurify      If true (default=false) purify the value against XSS
-     * @param string $charset      Charset string. Default is the CHARSET constant value 
-     *                             (default UTF8) defined into config\application.config.php
+     * @param string $charset      Charset string for the give value. Default (UTF8) is the CHARSET 
+     *                             constant value defined into config\application.config.php
      * 
      * @throws VariableNotFoundException.  If variable/placeholder was not found
      * @throws NotInitializedViewException If template was not loaded
@@ -174,4 +174,4 @@ Although you can invoke the `render()` method from the Controller, in action thi
 When you are writing a public method of a Controller, you need to manually invoke method `render()` anytime you want to output the GUI to the screen. Differently, you will not need to invoke it when you are writing a Controller constructor. The reason is that WebMVC, by default, when you are invoking a Controller without calling any of its methods, automatically executes `render()` for you. See the previous `controller\Home` source and you will find that we invoke `render()` inside `userToGreet()` but never in `__construct()`; 
  
 ## Whats next
-//TODO
+In the next page, we will introduce the dynamic [Blocks handling](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks) for generating dynamic pages containing repeated sections
