@@ -20,11 +20,13 @@ Supposing we want to show a list of users rather than a single one. On the secti
     <br />
     <table>
        <tr>
-         <td>User name</td>
+         <td>User</td>
+          <td>email</td>
        <tr>
        <!-- BEGIN Users -->
        <tr>
             <td>{UserName}</td>
+            <td>{Email}</td>
        </tr>
        <!-- END Users -->
     </table>
