@@ -71,6 +71,11 @@ namespace controllers;
 use framework\Controller;
 use views\Home as HomeView;
 
+/**
+ * Class controllers\Home
+ * Handles home HTTP request.
+ * Provides home web page
+ */
 class Home extends Controller
 {
     /**
@@ -102,17 +107,18 @@ class Home extends Controller
         
         /**
          * By default, the controller behavior will be 
-         * that to greet a Guest user
+         * that to greet a Guest
          */
         $this->view->setUserName("Guest");
 
     }
 
     /**
-     * Specifies the user for greeting
-     * It wraps a call to $view->setUserName($name) 
+     * Handles home/set_user_name/(value) HTTP request.
+     * Provides greeting to the given value.
      *
-     * @param string $user User name value to be greet
+     * @param string $user The value to be greet
+     * @use views\Home->setUserName($name) 
      */    
     public function userToGreet($user) {
         $this->view->setUserName($user);
