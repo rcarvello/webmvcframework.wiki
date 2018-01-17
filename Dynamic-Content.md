@@ -57,7 +57,7 @@ For example to define a block named "Users" located somewhere in the previous `t
        <!-- BEGIN Users -->
        <tr>
             <td>{UserName}</td>
-            <td>{Email}</td>
+            <td>{UserEmail}</td>
        </tr>
        <!-- END Users -->
     </table>
@@ -99,7 +99,7 @@ A block can also contain nested block. See the example below:
        <!-- BEGIN Users -->
        <tr>
             <td>{UserName}</td>
-            <td>{Email}</td>
+            <td>{UserEmail}</td>
             <td>
                   <ul>
                      <!-- BEGIN UserSkills -->
