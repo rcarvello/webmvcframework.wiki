@@ -16,7 +16,7 @@ Suppose we have the following `templates\home.html.tpl` , the file just is shown
   </body>
 </html>
 ```
-To do this job we procede by creating the foolowing View class we call `views\Home.php`, whitch exetends `framework\View`: 
+To do this job we procede by creating the following View class we call `views\Home.php`, which extends `framework\View`: 
 
 ```php
 <?php
