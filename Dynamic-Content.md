@@ -51,11 +51,13 @@ For example to define a block named "Users" located somewhere in the previous `t
     <br />
     <table>
        <tr>
-         <td>User name</td>
+         <td>User</td>
+          <td>Email</td>
        <tr>
        <!-- BEGIN Users -->
        <tr>
             <td>{UserName}</td>
+            <td>{Email}</td>
        </tr>
        <!-- END Users -->
     </table>
@@ -63,6 +65,7 @@ For example to define a block named "Users" located somewhere in the previous `t
   </body>
 </html>
 ```
+
 A block has different roles. Statically it just represents a place inside the HTML page where live some text. This text may be characterized by any type of HTML/CSS/JavaScript code, also containing placeholders. At run-time, the View can perform many actions against this static text (doing a different purpose to the text):  
 
 * It can dynamically assign values to its placeholders
@@ -77,6 +80,7 @@ A block has different roles. Statically it just represents a place inside the HT
 
    
 A block can also contain nested block. See the example below:
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -87,9 +91,15 @@ A block can also contain nested block. See the example below:
     <p>Welcome to the site Home Page</p>
     <br />
     <table>
+       <tr>
+          <td>User</td>
+          <td>Email</td>
+          <td>Primary skill</td>
+       <tr>
        <!-- BEGIN Users -->
        <tr>
             <td>{UserName}</td>
+            <td>{Email}</td>
             <td>
                   <select>
                      <!-- BEGIN UserSkills -->
@@ -100,9 +110,11 @@ A block can also contain nested block. See the example below:
        </tr>
        <!-- END Users -->
     </table>
+
   </body>
 </html>
 ```
+
 By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. We will give you some practical examples on the [block page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks) about the dynamic handling of blocks and placeholders.
 
 ## Whats next
