@@ -28,7 +28,15 @@ For example to define a placeholder named "UserName" located somewhere in the pr
   </body>
 </html>
 ```
-The role of a placeholder is to statically representing a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time,  is bound to a value.  
+The static output of a template like this is:
+
+    <p>Welcome to the site Home Page</p>
+    <br />
+    <p>Welcome {UserName}</p>
+
+As you guess from the output we built a static structure that predisposes the showing of a name dinamically.  
+
+The role of a placeholder is to statically represent a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time,  is bound to a value.  
 
 > Note that placeholder doesn't invalidate HTML syntax. It doesn't introduce any new tags or pseudo code. It'is a simple string enclosed in braces.    
 
@@ -67,6 +75,27 @@ For example to define a block named "Users" located somewhere in a new teplate n
 </body>
 </html>
 ```
+The static output of this template is:    
+
+   <h1>Users list</h1>
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <!-- BEGIN Users -->
+         <tr>
+            <td>{UserName}</td>
+            <td>{UserEmail}</td>
+         </tr>
+        <!-- END Users -->
+      </tbody>
+    </table>
+
+As you guess from the output we built a static structure that predisposes the creation of a user list highlighting, for each user, name and email.   
 
 A block has different roles. Statically it just represents a place inside the HTML page where live some text. This text may be characterized by any type of HTML/CSS/JavaScript code, also containing placeholders. At run-time, the View can perform many actions against this static text (doing a different purpose to the text):  
 
@@ -117,52 +146,38 @@ A block can also contain nested block. See the `templates\user_skills_manager.ht
 </body>
 </html>
 ```
+The static output is:   
 
-
-
-
-
-
-
-
-
-
-
-
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Site home page</title>
-  </head>
-  <body>
-    <p>Welcome to the site Home Page</p>
-    <br />
-    <table>
-       <tr>
-          <td>User</td>
-          <td>Email</td>
-          <td>Skills</td>
-       <tr>
-       <!-- BEGIN Users -->
-       <tr>
+   <h1>Users list</h1>
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+            <th>Skills</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <!-- BEGIN Users -->
+         <tr>
             <td>{UserName}</td>
             <td>{UserEmail}</td>
             <td>
-                  <ul>
-                     <!-- BEGIN UserSkills -->
-                     <li>{UserSkillName}</li>
-                     <!-- END UserSkills -->
-                  </ul>
+               <ul>
+                  <!-- BEGIN UserSkills -->
+                  <li>{UserSkillName}</li>
+                  <!-- END UserSkills -->
+               </ul>
             </td>
-       </tr>
-       <!-- END Users -->
+         </tr>
+        <!-- END Users -->
+      </tbody>
     </table>
+As you guess from the output we built a static strucure  that predisposes the creation of a user list highlighting, for each user, name, email and more a bulleted list of skills.    
 
-  </body>
-</html>
-```
+> By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. 
 
-By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. We will give you some practical examples on the [block page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks) about the dynamic handling of blocks and placeholders.
+We will give you some practical examples on the [block page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks) about the dynamic handling of blocks and placeholders.
 
 ## Whats next
 In the [next section](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders), we speak about how View can dynamically assign some values to the static content of placeholder 
