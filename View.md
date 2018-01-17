@@ -139,4 +139,4 @@ This example shows you how WebMVC, by separating GUI Design, View and Controller
 We also focused on how OOP and even more the controller autorun behavior give you effective ways to specialize your code. 
 
 ## Whats next
-In the next example, we expose how to manage **dynamic content**. For dynamic content, we define a content inside a web page that is evaluated and generated at runtime, rather than static content we can design at development time inside a template. For this purpose, we can adopt a better practice to using and instantiating the View.
+In the next example, we expose how to manage [dynamic content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content). For dynamic content, we define a content inside a web page that is evaluated and generated at runtime, rather than static content we can design at development time inside a template. For this purpose, we can adopt a better practice to using and instantiating the View.
