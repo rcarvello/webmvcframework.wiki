@@ -51,8 +51,9 @@ That's it all.
 Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation and method invocation in order to avoid tedious operations of configuration for running the controllers. The _convention over configuration_ mechanism used by WebMBC is simple: as we just said before, you must mandatorily use the PascalCase and camelCase notation when naming, respectively, classes and methods. 
 
 ## Insights: Controller and object methods 
-As you can see in the example, for creating a Controller you must write a common PHP Class that uses and extends the abstract `framework\Controller` class. Then you must and save it into the directory controllers. By adding public methods to `controllers\Home class`, you are able to implement some application logic that can be executed by a HTTP request. The only knowledge you need right now is about the **OOP programming**. For this purpose, the next example will show you other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of Controller methods.    
-Look and run the code below in which to the previous example we added:  
+As you can see in the example, for creating a Controller you must write a common PHP Class that uses and extends the abstract `framework\Controller` class. Then you must and save it into the directory controllers. By adding public methods to `controllers\Home class`, you are able to implement some application logic that can be executed by an HTTP request. 
+The only skill you need right now is about the **OOP programming**. For this purpose, the next example will show you other concepts regarding the interaction between WebMVC and OOP programming. Specifically, they are about **parameters** and  **visibility** of Controller methods.    
+Look and run the code below in which to the previous example we add:  
 * a new public method that accepts parameter: `sayHelloMessage($message)` 
 * a new protected method: `cantSayHello()`:  
 
@@ -97,7 +98,7 @@ The output now will be:
   
 **Hello John**   
 
-As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` (or `John`) for its single parameter `$message` we simply typed its value into the URL. We also used a slash for separating the requested method name `say_hello_message` and the value for its parameter.  This is the **WebMVC convention** for passing one, or also multiple, values to a method parameters through URL. In other words, simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown. You further note that the requested method is defined as public. We will discuss this aspect later
+As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` (or `John`) for its single parameter `$message` we simply typed its value into the URL. We also used a slash for separating the requested method name `say_hello_message` and the value for its parameter.  This is the **WebMVC convention** for passing one, and also multiples, values to a method parameters through the browser URL. In other words, you must simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown. You further note that the requested method is defined as public. We will discuss this aspect later
  
 Instead, if you try to type:
 
