@@ -98,14 +98,14 @@ The output now will be:
   
 **Hello John**   
 
-As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` (or `John`) for its single parameter `$message` we simply typed its value into the URL. We also used a slash for separating the requested method name `say_hello_message` and the value for its parameter.  This is the **WebMVC convention** for passing one, and also multiples, values to a method parameters through the browser URL. In other words, you must simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown. You further note that the requested method was defined as public. The reason is that only public methods can be executed.   
+As you can note we requested the execution of the method `sayHelloMessage` and for specifying a value `Mark` (or `John`) for its single parameter `$message` we simply typed its value into the URL. We also used a slash for separating the requested method name `say_hello_message` and the value for its parameter.  This is the **WebMVC convention** for passing one, and also multiples, values to a method parameters through the browser URL. In other words, you must simply specify the values, corresponding to the parameters, into URL and separate them with slashes. But, take care of passing the exact numbers of values that a method requires as input parameters otherwise, an exception will be thrown. You further note that the requested method was defined as public. The reason is that **only public methods can be executed**.   
 In fact, if you try to type:
 
 `http://localhost/hello_world/say_hello_message/Mark/John`   
 or also    
 `http://localhost/hello_world/cant_say_hello`  
 
-in both cases, you will obtain an exception. The first exception is about the wrong numbers of values, `Mark` and `John`, both we passed to the single parameter `$message` designed into the method `sayHelloMessage`and the second one regards the access denied when try to call from the URL a protected method like `cantSayHello`.
+in both cases, you will obtain an exception. The first exception is because we passed wrong numbers of values, `Mark` and `John`, to the single parameter `$message` designed into the method `sayHelloMessage` while the second one regards the access denied that occur any time we try to call from the URL a **protected** method, like `cantSayHello`.
 
 ## Summary
 This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests. This technically means that every valid HTTP request from the user will match the execution of an action managed by a controller.
