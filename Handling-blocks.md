@@ -79,7 +79,7 @@ We have created a method in the view that uses the block `Users `and processes i
 * Invoke the `openBlock `method inherited from `framework\View` the View. This method, behind the scenes, do:
   * Creates a swap, initially empty, variable to store the dynamic content to be generated. We reference it as `dynamic_content`  
   * Generates an internal template that contains the HTML eclosed in the Users block.  We reference it as `template_pattern`
-  * Predisposes each future calling of the `setVar` method to be restricted only against the text template_pattern. 
+  * Predisposes each future calling of the `setVar` method to be restricted only against the `template_pattern`. 
 
 * Then, we loop inside `$users` and for each element: 
      1. We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced 
