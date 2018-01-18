@@ -96,6 +96,19 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
 
+## Summary
+In this section, we show how handling block.     
+We start by having:  
+
+* An array of user like:  
+```php  
+ $users = (
+            ( 'UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
+            ( 'UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
+            ( 'UserName'=>'Jonìhn', 'UserEmail'=>'john@email.com'),    
+);
+```
+* A static GUI design like this: 
    <table>
       <thead>
          <tr>
@@ -106,8 +119,35 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
       <tbody>
          <!-- BEGIN Users -->
          <tr>
-            <td  style="background-color:powderblue;">{UserName}</td>
-            <td  style="background-color:powderblue;">{UserEmail}</td>
+            <td>{UserName}</td>
+            <td>{UserEmail}</td>
+         </tr>
+        <!-- END Users -->
+      </tbody>
+    </table>
+
+To dynamically producing:   
+   
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <!-- BEGIN Users -->
+         <tr>
+            <td>Mark</td>
+            <td>mark@email.com</td>
+         </tr>
+         <tr>
+            <td>Elen</td>
+            <td>elen@email.com</td>
+         </tr>
+         <tr>
+            <td>John</td>
+            <td>john@email.com</td>
          </tr>
         <!-- END Users -->
       </tbody>
