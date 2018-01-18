@@ -8,7 +8,7 @@ A Block is nothing more than a piece of code (typically HTML but can be also Jav
 * content replacement
 * content hiding
 
-#### Repetition and/or dynamic valorizations of the content
+#### Repetitions and/or dynamic valorizations of the content
 Supposing we want to show a list of users rather than a single one like we previously done in the [`controllers\Home`](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders#handling-placeholders-by-using-template-view-and-controller). On the section about [Dynamic Content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-blocks), we introduced and coded the following templates\user_manager.html.tpl, by using a block named Users suitable for this purpose. 
 ```html
 <!DOCTYPE html>
