@@ -102,7 +102,7 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
 ## Summary
 In this section, we show how handling the content repetition and valorization of a block.   
     
-We start by having:  
+We started by having:  
 
 * A multidimensional array of users: 
  
