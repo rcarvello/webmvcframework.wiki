@@ -44,7 +44,7 @@ As you can guess from the HTML code, the expected dynamic behavior of the web pa
 
 In the HTML code, two comments have been added, and they together wrap the block of code that will be dynamically replaced many times in the HTML file. These comments mark the BEGIN and the END of a block of name `Users`. This means that WebMVC will be able to recognize the block.    
 
-Now, we can write the code of `views\UserManager` and `controllers\UserManager` in order to show a list of users.
+Now, we can write the code of `views\UserManager` and `controllers\UserManager` in order to show a table of users.
 
 ```php
 <?php
