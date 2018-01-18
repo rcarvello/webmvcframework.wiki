@@ -106,10 +106,10 @@ We start by having:
 
 * An array of user like:  
 ```php  
- $users = (
-            ( 'UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
-            ( 'UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
-            ( 'UserName'=>'Jonìhn', 'UserEmail'=>'john@email.com'),    
+ $users = array(
+            array('UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
+            array('UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
+            array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
           );
 ```
 * A static GUI design, containing block and placeholder like this:    
