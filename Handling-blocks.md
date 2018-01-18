@@ -88,8 +88,9 @@ We have created a method in the view that uses the block `Users `and processes i
         * Adds the just valorized 'template_pattern' to `dynamic_content` 
         * Regenerates the 'template_pattern'  
      3. Then:
-        * If there are more values in `$users`, PHP foreach loop to 1. This means that the placeholders contained in the 
-        (just regenerated) 'template_pattern` will be ready to be valorized once more with the next element of `$users`
-        * else PHP forech exit from the loop 
+        * If there are more values in `$users`, PHP foreach loop to (_i_). This means that the placeholders contained in 
+        the  (just regenerated) `template_pattern` will be ready to be valorized once more with the next element of 
+        `$users`
+        * else PHP foreach exit from the loop 
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
