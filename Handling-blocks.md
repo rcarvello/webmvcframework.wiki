@@ -95,3 +95,20 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
         * else PHP `foreach` exit from the loop 
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
+
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <!-- BEGIN Users -->
+         <tr style="background-color:powderblue;">
+            <td>{UserName}</td>
+            <td>{UserEmail}</td>
+         </tr>
+        <!-- END Users -->
+      </tbody>
+    </table>
