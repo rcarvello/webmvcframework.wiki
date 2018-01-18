@@ -179,5 +179,8 @@ As you guess from the output we built a static strucure  that predisposes the cr
 
 We will give you some practical examples on the [block page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks) about the dynamic handling of blocks and placeholders.
 
+## Summary
+You learned how before beginning to generate dynamic content, WebMVC requires you must give a static representation of it by using Placeholders and Blocks.
+
 ## Whats next
-In the [next section](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders), we speak about how View can dynamically assign some values to the static content of placeholder 
+In the [next section](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders), we start to speak how a View can dynamically assign some values to the static content of placeholder 
