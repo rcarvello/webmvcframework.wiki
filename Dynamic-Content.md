@@ -147,8 +147,7 @@ A block can also contain nested block. See the `templates\user_skills_manager.ht
 </html>
 ```
 The static output is:   
-
-    <h1>Users list</h1>
+   <h1>Users list</h1>
    <table>
       <thead>
          <tr>
