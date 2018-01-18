@@ -1,11 +1,11 @@
 ## Introduction
 Welcome to the **webmvcframework** wiki.   
-The package webmvcframework, with its acronym of **WebMVC**, is a powerful object-oriented PHP framework, suitable as a web design and development tool.   
-You can use WebMVC to effectively create little and medium-sized web projects regarding data-intensive web applications, sites, mobile web apps and web APIs.
+The package webmvcframework, with the acronym of **WebMVC**, is a powerful object-oriented PHP framework, suitable as a web design and development tool.   
+You can use WebMVC to effectively create small and medium-sized web projects regarding data-intensive web applications, sites, mobile web apps and web APIs.
 
 ## WebMVC features  
  
-Main features are:   
+Main features:   
 * Providing a set of functionalities to organize your application using the Model View Controller (MVC) architecture for acting the Separation of Concern (SOC) regarding Business, User Interface, and Processing responsibilities 
 * Let you organize an application in subsystems to cope with the complexity of big projects 
 * Extending the basic MVC architecture by providing hierarchical and composition capabilities (HMVC) among different Controllers. HMVC, by adopting the "divide and impera" paradigm, accelerates the development of complex web pages that can be realized through the composition of many smaller and simple MVC sections
@@ -19,21 +19,21 @@ Main features are:
 
 The guidelines for the development of the framework have been to obtain a development environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
 
-* **OOP** - Having a simple mechanism for treating web pages like classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition.
+* **OOP** - Having a simple mechanism for treating web pages like classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition
 
-* **AVOID MIXING OF PROGRAMMING LANGUAGES** - Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them when writing code of classes handling the GUI design.
+* **AVOID MIXING OF PROGRAMMING LANGUAGES** - Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them when writing code of classes handling the GUI design
 
-* **DECOMPOSITION** - Having the capability to simultaneously decompose an application and web pages under different engineering principles: first of all MVC but also sub-systems, internationalization, page contents, access roles.
+* **DECOMPOSITION** - Having the capability to simultaneously decompose an application and web pages under different engineering principles: first of all MVC but also sub-systems, internationalization, page contents, access roles
 
 * **COMPONENT BASED DEVELOPMENT** - Getting a set of reusable, customizable, and useful server-side components, also built as MVC parts, for implementing recurring patterns in data-intensive web applications
 
-* **NAMING NOTATION OVER CONFIGURATION** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems, their correspondent physical representation into files and sub-directories, their usage, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests without the need of manual configurations of routing.
+* **NAMING NOTATION OVER CONFIGURATION** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems, their correspondent physical representation into files and sub-directories, their usage, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests without the need of manual configurations of routing
 
 * **INTERNATIONALIZATION SUPPORT**
-To dispose of a simple and useful mechanism for applying language translations of a software application.
+To dispose of a simple and useful mechanism for applying language translations of a software application
 
 * **TOOLS AIDED FRAMEWORK**
-To provide a set of software tools to facilitate the prototyping and automatic code generation to be used for building web pages and interacting with MySQL.
+To provide a set of software tools to facilitate the prototyping and automatic code generation to be used for building web pages and interacting with MySQL
 
 
 ## Summary
