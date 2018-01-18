@@ -104,7 +104,7 @@ class HelloWorld extends EchoController
     /**
      * Note:
      * We don't need of sayHello() now because
-     * we put echo message in the constructor
+     * we put an echo message in the constructor
      */
 }
 ```
