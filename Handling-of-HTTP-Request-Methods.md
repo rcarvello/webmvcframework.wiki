@@ -109,5 +109,8 @@ We just said that WebMVC provides some functionalities for automatically sanitiz
 
 > Furthermore, there is no correct way to do blanket sanitation. What sanitation method you need depends on what is done to the data. **Sanitize the data directly before it is used**.
 
+## Summary
+You learned how using HTTP GET and POST to passing values to the Controller. Depending on your needs, you are able to use both HTTP GET/POST request and HTTP request of a method/parameters of a Controller for handling some values to be processed.
+  
 ## Whats Next
 In the next page, we expose some advantages deriving from the conjunction of [OOP and WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP) 
