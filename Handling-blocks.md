@@ -105,9 +105,9 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
       </thead> 
       <tbody>
          <!-- BEGIN Users -->
-         <tr style="background-color:powderblue;">
-            <td>{UserName}</td>
-            <td>{UserEmail}</td>
+         <tr>
+            <td  style="background-color:powderblue;">{UserName}</td>
+            <td  style="background-color:powderblue;">{UserEmail}</td>
          </tr>
         <!-- END Users -->
       </tbody>
