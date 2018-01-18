@@ -41,6 +41,6 @@ By putting all these guidelines principles of WebMVC in the order:
 we could imagine using the acronym of "**CAN DO**" for indicating the criteria by which a WebMVC application could be designed and developed.
 
 ## Whats next
-Follow this wiki to learn and to start using the framework!. Let's start by understanding hpw WebMVC works
+Follow this wiki to learn and to start using the framework!. Let's start with the [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup) of WebMVC
 
 
