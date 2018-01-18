@@ -148,7 +148,7 @@ A block can also contain nested block. See the `templates\user_skills_manager.ht
 ```
 The static output is:   
 
-   <h1>Users list</h1>
+    <h1>Users list</h1>
    <table>
       <thead>
          <tr>
@@ -172,7 +172,8 @@ The static output is:
          </tr>
         <!-- END Users -->
       </tbody>
-    </table>
+    </table>   
+
 As you guess from the output we built a static strucure  that predisposes the creation of a user list highlighting, for each user, name, email and more a bulleted list of skills.    
 
 > By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. 
