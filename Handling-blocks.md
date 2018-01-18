@@ -76,10 +76,19 @@ class UserManager extends View
 ```
 We have created a method in the view that uses the block `Users `and processes it with all the values contained into the `$users `received as a parameter; specifically, we:
 
-* Consider the block `Users `by invoking the `openBlock `method inherited from `framework\View`. This means that, from now, each future action of the setVar method will be restricted to the HTML contained inside the block Users. 
+* By invoking the `openBlock `method inherited from `framework\View` the View, behind the scenes:
+  * Creates a swap, initially empty, variable to store the dynamic content to be generated. We call it **dynamic_content**  
+  * Generates an internal template that contains the HTML eclosed in the Users block.  We call it **template_pattern**
+  * Predisposes each future action of the `setVar` method to be restricted only behind the scenesagainst the just generated text pattern. 
 
-* Then, loop inside $users and for each element we: 
-     1. Call the setVar method to replace the placeholders {UserName} and {UserEmail} with the value represented by the current element referenced by $users, that we assigned to a variable $user;
-     2. Call the `parseCurrentBlock()` to instruct the View to process the opened block (that contains {UserName} and {Email}). Then, if further user remain in $users, the method arranges the things for the next block. This means that the placeholders contained in the block will be valorized, by invoking once again setVar, as long as there is a couple of username and email in $users. 
+* Then, we loop inside `$users` and for each element: 
+     1. We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced by the array keys `UserName `and `UserEmail ` of current element of $users (referenced by the variable $user);
+     2. Call the `parseCurrentBlock()` which, behind the scenes:
+        * Add the just valorized 'text_pattern' to dynamic_content variable 
+     3. Then:
+        * If there are more user in $users:
+it loop. This means that the placeholders contained in the just regenerated 
+        'text pattern` will be valorized once more, by invoking once again setVar but with the next element of $users
+        * else exinting from loop 
 
-* By calling the `setBlock `method, we close the active opened block; as a result, its content will result dynamically valorized and ready to be shown.
+* Finnaly, by calling the `setBlock `method, we close the active opened block; as a result, its content will result dynamically valorized and ready to be shown.
