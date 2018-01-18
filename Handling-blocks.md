@@ -76,7 +76,7 @@ class UserManager extends View
 ```
 In the view we have created a method `setUserBlock` that uses the block `Users` and processes it with all the elements contained in the given `$users` array; specifically, we:
 
-* Invoking the `openBlock `method inherited from `framework\View` the View. This method, behind the scenes, do:
+* Invoking the `openBlock `method inherited from `framework\View`. This method, behind the scenes, do:
   * Recognizes the block Users
   * Creates a swap, initially empty, variable to store the dynamic content to be generated. We refer it as `dynamic_content`  
   * Generates an internal template that contains the HTML eclosed in the Users block.  We refer it as `template_pattern`
@@ -86,7 +86,7 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
      1. We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced 
         by the array keys `UserName` and `UserEmail ` of current element (`$user`) of `$users` 
      2. We call the `parseCurrentBlock()` which, behind the scenes do:
-        * Adds the just valorized `template_pattern` to `dynamic_content` 
+        * Concatenates the just valorized content of `template_pattern` to the content of `dynamic_content`. By doing so the content of dynamic_content, initially null,  will be greater at each loop. At the end of the loop it will contain all the users data rows.
         * Regenerates the `template_pattern ` 
      3. Then:
         * If there are more elements in `$users`, PHP `foreach` loop back to _i_. This means that the placeholders 
