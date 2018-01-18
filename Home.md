@@ -1,6 +1,10 @@
-## Welcome to the webmvcframework wiki
+## Introduction
+
 Package **webmvcframework**, with the acronym of **WebMVC**, is a powerful object-oriented PHP framework, suitable as a web design and development tool.   
-You can use WebMVC to effectively create little and medium-sized web projects regarding data-intensive web applications, sites, mobile web apps and web APIs.   
+You can use WebMVC to effectively create little and medium-sized web projects regarding data-intensive web applications, sites, mobile web apps and web APIs.
+
+## WebMVC features  
+ 
 Its main features are:   
 * Provides a set of functionalities to organize your application using the Model View Controller (MVC) architecture for acting the Separation of Concern (SOC) regarding Business, User Interface, and Processing responsibilities 
 * Let you organize an application in subsystems to cope with the complexity of big projects 
@@ -25,6 +29,7 @@ The guidelines for the development of the framework have been to obtain a develo
 
 * **NAMING NOTATION UNIFORMITY** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems, their correspondent physical representation into files and sub-directories, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests.
 
+## Summary
 By putting all these guidelines principles of WebMVC in the order:
 
 * **C**OMPONENT BASED DEVELOPMENT
@@ -35,6 +40,7 @@ By putting all these guidelines principles of WebMVC in the order:
 
 we could imagine using the acronym of "**CAN DO**" for indicating the criteria by which a WebMVC application could be designed and developed.
 
-Follow this wiki to learn and to start using the framework!
+## Whats next
+Follow this wiki to learn and to start using the framework!. Let's start by understanding hpw WebMVC works
 
 
