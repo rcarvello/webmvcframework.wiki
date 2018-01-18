@@ -30,10 +30,10 @@ The guidelines for the development of the framework have been to obtain a develo
 * **NAMING NOTATION OVER CONFIGURATION** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems, their correspondent physical representation into files and sub-directories, their usage, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests without the need of manual configurations of routing.
 
 * **INTERNATIONALIZATION SUPPORT**
-// TOOD
+To dispose of a simple and useful mechanism for applying language translations of a software application.
 
 * **TOOLS AIDED FRAMEWORK**
-To provide a set of software tools to facilitate prototyping and automatic code generation to be used for building web pages and interacting with MySQL
+To provide a set of software tools to facilitate prototyping and automatic code generation to be used for building web pages and interacting with MySQL.
 
 
 ## Summary
