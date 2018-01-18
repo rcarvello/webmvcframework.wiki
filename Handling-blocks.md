@@ -76,21 +76,20 @@ class UserManager extends View
 ```
 We have created a method in the view that uses the block `Users `and processes it with all the values contained into the `$users `received as a parameter; specifically, we:
 
-* By invoking the `openBlock `method inherited from `framework\View` the View, behind the scenes:
-  * Creates a swap, initially empty, variable to store the dynamic content to be generated. We call it **dynamic_content**  
-  * Generates an internal template that contains the HTML eclosed in the Users block.  We call it **template_pattern**
-  * Predisposes each future action of the `setVar` method to be restricted only behind the scenesagainst the just generated text pattern. 
+* Invoke the `openBlock `method inherited from `framework\View` the View. This method, behind the scenes, do:
+  * Creates a swap, initially empty, variable to store the dynamic content to be generated. We reference it as `dynamic_content`  
+  * Generates an internal template that contains the HTML eclosed in the Users block.  We reference it as `template_pattern`
+  * Predisposes each future calling of the `setVar` method to be restricted only against the text template_pattern. 
 
 * Then, we loop inside `$users` and for each element: 
      1. We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced 
-        by the array keys `UserName `and `UserEmail ` of current element of $users (referenced by the variable $user);
-     2. Call the `parseCurrentBlock()` which, behind the scenes:
-        * Add the just valorized 'text_pattern' to dynamic_content variable 
-        * Regenerate the 'text_pattern'  
+        by the array keys `UserName` and `UserEmail ` of current element of `$users` (referenced by the variable `$user`);
+     2. Call the `parseCurrentBlock()` which, behind the scenes do:
+        * Adds the just valorized 'template_pattern' to `dynamic_content` 
+        * Regenerates the 'template_pattern'  
      3. Then:
-        * If there are more user in $users, loop to 1. This means that the placeholders contained in the just regenerated 
-        'text pattern` will be ready to be valorized once more, by invoking once again setVar but with the next element of 
-         $users
-        * else exiting from the loop 
+        * If there are more values in `$users`, PHP foreach loop to 1. This means that the placeholders contained in the 
+        (just regenerated) 'template_pattern` will be ready to be valorized once more with the next element of `$users`
+        * else PHP forech exit from the loop 
 
-* Finally, by calling the `setBlock `method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block user con the text of its internal variable dynamic_content
+* Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
