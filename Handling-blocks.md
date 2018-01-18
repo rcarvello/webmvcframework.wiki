@@ -82,13 +82,15 @@ We have created a method in the view that uses the block `Users `and processes i
   * Predisposes each future action of the `setVar` method to be restricted only behind the scenesagainst the just generated text pattern. 
 
 * Then, we loop inside `$users` and for each element: 
-     1. We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced by the array keys `UserName `and `UserEmail ` of current element of $users (referenced by the variable $user);
+     1. We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced 
+        by the array keys `UserName `and `UserEmail ` of current element of $users (referenced by the variable $user);
      2. Call the `parseCurrentBlock()` which, behind the scenes:
         * Add the just valorized 'text_pattern' to dynamic_content variable 
+        * Regenerate the 'text_pattern'  
      3. Then:
-        * If there are more user in $users:
-it loop. This means that the placeholders contained in the just regenerated 
-        'text pattern` will be valorized once more, by invoking once again setVar but with the next element of $users
-        * else exinting from loop 
+        * If there are more user in $users, loop to 1. This means that the placeholders contained in the just regenerated 
+        'text pattern` will be ready to be valorized once more, by invoking once again setVar but with the next element of 
+         $users
+        * else exiting from the loop 
 
-* Finnaly, by calling the `setBlock `method, we close the active opened block; as a result, its content will result dynamically valorized and ready to be shown.
+* Finally, by calling the `setBlock `method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block user con the text of its internal variable dynamic_content
