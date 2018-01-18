@@ -33,7 +33,7 @@ The guidelines for the development of the framework have been to obtain a develo
 To dispose of a simple and useful mechanism for applying language translations of a software application.
 
 * **TOOLS AIDED FRAMEWORK**
-To provide a set of software tools to facilitate prototyping and automatic code generation to be used for building web pages and interacting with MySQL.
+To provide a set of software tools to facilitate the prototyping and automatic code generation to be used for building web pages and interacting with MySQL.
 
 
 ## Summary
