@@ -96,8 +96,12 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
 
+//TO BE CONTINUED
+
+
 ## Summary
-In this section, we show how handling block.     
+In this section, we show how handling block.   
+    
 We start by having:  
 
 * An array of user like:  
@@ -106,9 +110,10 @@ We start by having:
             ( 'UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
             ( 'UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
             ( 'UserName'=>'Jonìhn', 'UserEmail'=>'john@email.com'),    
-);
+          );
 ```
-* A static GUI design like this: 
+* A static GUI design, containing block and placeholder like this:    
+
    <table>
       <thead>
          <tr>
@@ -124,7 +129,7 @@ We start by having:
          </tr>
         <!-- END Users -->
       </tbody>
-    </table>
+    </table>    
 
 To dynamically producing:   
    
@@ -152,3 +157,7 @@ To dynamically producing:
         <!-- END Users -->
       </tbody>
     </table>
+
+
+## Whats Next
+// TODO
