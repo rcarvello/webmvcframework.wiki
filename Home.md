@@ -23,7 +23,7 @@ The guidelines for the development of the framework have been to obtain a develo
 
 * **COMPONENT BASED DEVELOPMENT** - Getting a set of reusable, customizable, and useful server-side components, also built as MVC parts, for implementing recurring patterns in data-intensive web applications
 
-* **NAMING NOTATION UNIFORMITY** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems and their correspondent physical representation into files and sub-directories, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests.
+* **NAMING NOTATION UNIFORMITY** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems, their correspondent physical representation into files and sub-directories, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests.
 
 By putting all these guidelines principles of WebMVC in the order:
 
