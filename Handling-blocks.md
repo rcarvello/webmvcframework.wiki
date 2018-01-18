@@ -104,7 +104,8 @@ In this section, we show how handling block.
     
 We start by having:  
 
-* An array of user like:  
+* A multidimensional array of users: 
+ 
 ```php  
  $users = array(
             array('UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
@@ -112,7 +113,7 @@ We start by having:
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
           );
 ```
-* A static GUI design, containing block and placeholder like this:    
+* A static GUI design, containing block and placeholder:    
 
    <table>
       <thead>
