@@ -74,23 +74,23 @@ class UserManager extends View
     }
 }
 ```
-In the view we have created a method `setUserBlock` that uses the block `Users `and processes it with all the elements contained into the given `$users` array; specifically, we:
+In the view we have created a method `setUserBlock` that uses the block `Users` and processes it with all the elements contained in the given `$users` array; specifically, we:
 
-* Invoke the `openBlock `method inherited from `framework\View` the View. This method, behind the scenes, do:
-  * Creates a swap, initially empty, variable to store the dynamic content to be generated. We reference it as `dynamic_content`  
-  * Generates an internal template that contains the HTML eclosed in the Users block.  We reference it as `template_pattern`
-  * Predisposes each future calling of the `setVar` method to be restricted against the `template_pattern`. 
+* Invoking the `openBlock `method inherited from `framework\View` the View. This method, behind the scenes, do:
+  * Creates a swap, initially empty, variable to store the dynamic content to be generated. We refer it as `dynamic_content`  
+  * Generates an internal template that contains the HTML eclosed in the Users block.  We refer it as `template_pattern`
+  * Predisposes each future calling of the `setVar` method to be restricted to the `template_pattern`. 
 
-* Then, we loop inside `$users` and for each element: 
+* Then, we loop inside `$users` and, for each element: 
      1. We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced 
-        by the array keys `UserName` and `UserEmail ` of current element of `$users` (referenced by the variable `$user`);
-     2. Call the `parseCurrentBlock()` which, behind the scenes do:
+        by the array keys `UserName` and `UserEmail ` of current element (`$user`) of `$users` 
+     2. We call the `parseCurrentBlock()` which, behind the scenes do:
         * Adds the just valorized `template_pattern` to `dynamic_content` 
         * Regenerates the `template_pattern ` 
      3. Then:
-        * If there are more elements in `$users`, PHP foreach loop to (_i_). This means that the placeholders contained in 
-        the  (just regenerated) `template_pattern` will be ready to be valorized once more with the next element of 
-        `$users`
-        * else PHP foreach exit from the loop 
+        * If there are more elements in `$users`, PHP `foreach` loop back to _i_. This means that the placeholders 
+          contained in the  (just regenerated) `template_pattern` will be ready to be valorized once more with the next 
+          element of `$users`
+        * else PHP `foreach` exit from the loop 
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
