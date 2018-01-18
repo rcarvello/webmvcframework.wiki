@@ -100,7 +100,7 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
 
 
 ## Summary
-In this section, we show how handling block.   
+In this section, we show how handling the content repetition and valorization of a block.   
     
 We start by having:  
 
@@ -113,7 +113,7 @@ We start by having:
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
           );
 ```
-* A static GUI design, containing block and placeholder:    
+* A static GUI design, containing a block and with two placeholders:    
 
    <table>
       <thead>
