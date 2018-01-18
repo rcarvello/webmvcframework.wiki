@@ -13,11 +13,11 @@ Its main features are:
 
 ## Why WebMVC
 
-The guidelines for the development of the framework have been to obtain an environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
+The guidelines for the development of the framework have been to obtain a development environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
 
 * **OOP** - Having a simple mechanism for treating web pages like classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition.
 
-* **AVOID MIXING OF PROGRAMMING LANGUAGES** - Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them into a single class code file
+* **AVOID MIXING OF PROGRAMMING LANGUAGES** - Having, at the same time, the capability for decoupling server-side technologies from client-side ones, avoiding mixing them when writing code of classes handling the GUI design.
 
 * **DECOMPOSITION** - Having the capability to simultaneously decompose an application and web pages under different engineering principles: first of all MVC but also sub-systems, internationalization, page contents, access roles.
 
