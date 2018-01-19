@@ -113,7 +113,7 @@ We started by having:
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
           );
 ```
-* A static GUI design, containing a block with two placeholders:    
+* A static GUI design, containing a block and two placeholders:    
 
    <table>
       <thead>
