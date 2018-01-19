@@ -135,7 +135,7 @@ class UsersManager extends Controller
     }
 
     /**
-     * Provides the users data
+     * Provides users data
      *
      * @return array  Array of users in the format array(array('Username'=>,'UserEmai'=>''))
      */
