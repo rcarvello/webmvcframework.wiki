@@ -136,6 +136,8 @@ class UsersManager extends Controller
 
     /**
      * Provides the users data
+     *
+     * @return array  Array of users in the format array(array('Username'=>,'UserEmai'=>''))
      */
     private function getUsersData() 
     {
@@ -144,6 +146,7 @@ class UsersManager extends Controller
             array('UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
         );
+        return $users;
     }
 } 
 ```
