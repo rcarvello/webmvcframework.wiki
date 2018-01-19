@@ -113,7 +113,7 @@ In this section, we show how handling the content repetition and valorization of
 ```
 ##### 2. We built a static GUI design `templates\user_manager.html,tpl`, containing a block and two placeholders: 
    
- <h3>Users list</h3>
+ <h4>Users list</h4>
    <table>
       <thead>
          <tr>
@@ -141,7 +141,7 @@ In this section, we show how handling the content repetition and valorization of
 
 ##### 5. Finally, on requesting `http//localhost/user_manager`, we dynamically produced out:   
 
-  <h3>Users list</h3>  
+  <h4>Users list</h4>  
    <table>
       <thead>
          <tr>
