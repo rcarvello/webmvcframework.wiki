@@ -102,7 +102,7 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
 ## Summary
 In this section, we show how handling the content repetition and valorization of a block. What we have done is:  
 
-1. By assuming the need for processing a multidimensional array of users: 
+#### 1. By assuming the need for processing a multidimensional array of users: 
  
 ```php  
  $users = array(
@@ -111,7 +111,7 @@ In this section, we show how handling the content repetition and valorization of
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
           );
 ```
-2. We built a static GUI design `templates\user_manager.html,tpl`, containing a block and two placeholders: 
+#### 2. We built a static GUI design `templates\user_manager.html,tpl`, containing a block and two placeholders: 
    
  <h2>Users list</h2>
    <table>
@@ -135,11 +135,11 @@ In this section, we show how handling the content repetition and valorization of
       </tbody>
     </table>    
 
-3. We built the custom class `views\UserManager` for handling the template  
+#### 3. We built the custom class `views\UserManager` for handling the template  
 
-4. We build the custom class `controllers\UserManger` for handling the view as well as the HTTP requests
+#### 4. We build the custom class `controllers\UserManger` for handling the view as well as the HTTP requests
 
-4. Finally, on requesting `http//localhost/user_manager`, we dynamically produced out:   
+#### 5. Finally, on requesting `http//localhost/user_manager`, we dynamically produced out:   
 
   <h2>Users list</h2>  
    <table>
