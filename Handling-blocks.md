@@ -83,12 +83,12 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
   * Predisposes each future calling of the `setVar` method to be restricted to the content of `template_pattern`. 
 
 * Then, we start a PHP `foreach` loop on `$users`. For each element: 
-     * We call the `setVar` method to valorize the placeholders `{UserName}` and `{UserEmail}` with the value referenced 
-        by the array keys `UserName` and `UserEmail ` of the current element (`$user`) of `$users` 
+     * We call the `setVar` method by valorizing placeholders `{UserName}` and `{UserEmail}` with the values referenced 
+        by the array keys `UserName` and `UserEmail ` of the current element, `$user`, of `$users` 
      * We call the `parseCurrentBlock()` which, behind the scenes do:
-        * Concatenates the just valorized content of `template_pattern` to the content of `dynamic_content`. By doing so 
-          the content of dynamic_content, initially null,  will be greater at each loop. At the end of the loop, it will 
-          contain all the user's data rows.
+        * Concatenates the content of `template_pattern`, which now contain data rather than placeholders, to the content 
+        of `dynamic_content`. Note that, at each iteration, `parseCurrentBlock()` adds one user to 
+        dynamic_content. When `forech` end, `dynamic_content` will contain all users.
         * Regenerates the `template_pattern ` 
      * Then `foreach` evaluate if exist the next element of $user:
         * When found it, the PHP `foreach` loop back to _i_. This means that placeholders contained in the  (just 
