@@ -132,7 +132,7 @@ We started by having:
       </tbody>
     </table>    
 
-To dynamically producing:   
+Then, we dynamically produced out:   
    
    <table>
       <thead>
