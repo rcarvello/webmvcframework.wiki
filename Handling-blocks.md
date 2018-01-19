@@ -46,6 +46,9 @@ In the HTML code, two comments have been added, and they together wrap the block
 
 Now, we can write the code of `views\UserManager` and `controllers\UserManager` in order to show a table of users.
 
+First, we code `views\UserManager` and save it as `views\UserManager.php`   
+
+
 ```php
 <?php
 namespace views;
@@ -98,7 +101,46 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
 
-//TO BE CONTINUED
+Now we code the `controllers\UserManager `and save it as `controllers\UserManager.php`
+
+```php
+
+<?php
+namespace controllers;
+
+use framework\Controller;
+use views\UserManageras UserManagerView;
+
+class UserManager extends Controller
+{
+    public function __construct() 
+    {
+      $this->view = new UserManagerView();
+      parent::__construct($this->view);
+      $this->showUsersTable();
+    }
+
+    /**
+     * Provides the users table
+     */
+    private function showUsersTable() 
+    {
+        $users = array(
+            array('UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
+            array('UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
+            array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
+        );
+        $this->view->setUserBlock($users);
+    }
+} 
+```
+
+
+Now you can run the controller:   
+
+`http://localhost/user_manager`
+
+You will get the users tables (see the page summary below)
 
 
 ## Summary
