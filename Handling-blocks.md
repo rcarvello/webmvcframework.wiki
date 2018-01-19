@@ -57,14 +57,23 @@ use framework\View;
 
 class UsersManager extends View
 {
+    /**
+     * @override framework\View __construct()
+     */
     public function __construct($tplName = null)
     {
         if (empty($tplName)) {
             $tplName = "/users_manager";
-		}
+	}
         parent::__construct($tplName);
     }
-
+    
+    /**
+     * Display the given $user in the block Users 
+     * of tempalates\users_manager.html.tpl
+     *
+     * @param $user array() Array of users in the format array(array('Username'=>,'UserEmai'=>''))
+     */
     public function setUsersBlock($users)
     {
         $this->openBlock("Users");
@@ -113,6 +122,10 @@ use views\UsersManager as UsersManagerView;
 
 class UsersManager extends Controller
 {
+    
+    /**
+     * @override framework\Controller __construct()
+     */
     public function __construct() 
     {
       $this->view = new UsersManagerView();
