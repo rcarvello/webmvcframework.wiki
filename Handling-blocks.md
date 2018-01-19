@@ -181,7 +181,7 @@ In this section, we show how handling the content repetition and valorization of
 
 ##### 3. We built the custom class `views\UserManager` for handling the template  
 
-##### 4. We build the custom class `controllers\UserManger` for handling the view as well as the HTTP requests
+##### 4. We build the custom class `controllers\UserManger` for handling the view, users as well as the HTTP requests
 
 ##### 5. Finally, on requesting `http//localhost/user_manager`, we dynamically produced out:   
 
