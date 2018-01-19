@@ -9,7 +9,7 @@ A Block is nothing more than a piece of code (typically HTML but it can be also 
 * content hiding
 .
 ## Repetitions and/or dynamic valorizations of the content
-Supposing we want to show a list of users rather than a single one like we previously done in the [`controllers\Home`](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders#handling-placeholders-by-using-template-view-and-controller). On the section about [Dynamic Content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-blocks), we introduced and coded the following templates\user_manager.html.tpl, by using a block named Users suitable for this purpose. 
+Supposing we want to show a list of users rather than a single one like we previously done in the [`controllers\Home`](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders#handling-placeholders-by-using-template-view-and-controller). On the section about [Dynamic Content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-blocks), we introduced and coded the following templates\users_manager.html.tpl, by using a block named Users suitable for this purpose. 
 ```html
 <!DOCTYPE html>
 <html>
@@ -44,9 +44,9 @@ As you can guess from the HTML code, the expected dynamic behavior of the web pa
 
 In the HTML code, two comments have been added, and they together wrap the block of code that will be dynamically replaced many times in the HTML file. These comments mark the BEGIN and the END of a block of name `Users`. This means that WebMVC will be able to recognize the block.    
 
-Now, we can write the code of `views\UserManager` and `controllers\UserManager` in order to show a table of users.
+Now, we can write the code of `views\UsersManager` and `controllers\UsersManager` in order to show a table of users.
 
-First, we code `views\UserManager` and save it as `views\UserManager.php`   
+First, we code `views\UsersManager` and save it as `views\UsersManager.php`   
 
 
 ```php
@@ -55,12 +55,12 @@ namespace views;
 
 use framework\View;
 
-class UserManager extends View
+class UsersManager extends View
 {
     public function __construct($tplName = null)
     {
         if (empty($tplName)) {
-            $tplName = "/user_manager";
+            $tplName = "/users_manager";
 		}
         parent::__construct($tplName);
     }
@@ -101,7 +101,7 @@ In the view we have created a method `setUsersBlock` that uses the block `Users`
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
 
-Now we code the `controllers\UserManager `and save it as `controllers\UserManager.php`
+Now we code the `controllers\UsersManager `and save it as `controllers\UsersManager.php`
 
 ```php
 
@@ -109,13 +109,13 @@ Now we code the `controllers\UserManager `and save it as `controllers\UserManage
 namespace controllers;
 
 use framework\Controller;
-use views\UserManager as UserManagerView;
+use views\UsersManager as UsersManagerView;
 
-class UserManager extends Controller
+class UsersManager extends Controller
 {
     public function __construct() 
     {
-      $this->view = new UserManagerView();
+      $this->view = new UsersManagerView();
       parent::__construct($this->view);
       $users= $this->getUsersData();
       $this->view->setUsersBlock($users);
@@ -138,7 +138,7 @@ class UserManager extends Controller
 
 Now you can run the controller:   
 
-`http://localhost/user_manager`
+`http://localhost/users_manager`
 
 You will get the users tables (see the page summary below)
 
@@ -155,7 +155,7 @@ In this section, we show how handling the content repetition and valorization of
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
           );
 ```
-##### 2. We built a static GUI design `templates\user_manager.html,tpl`, containing a block and two placeholders: 
+##### 2. We built a static GUI design `templates\users_manager.html,tpl`, containing a block and two placeholders: 
    
  <h3>Users list</h3>
    <table>
@@ -179,11 +179,11 @@ In this section, we show how handling the content repetition and valorization of
       </tbody>
     </table>    
 
-##### 3. We built the custom class `views\UserManager` for handling the template  
+##### 3. We built the custom class `views\UsersManager` for handling the template  
 
-##### 4. We build the custom class `controllers\UserManger` for handling the view, users as well as the HTTP requests
+##### 4. We build the custom class `controllers\UsersManger` for handling the view, users as well as the HTTP requests
 
-##### 5. Finally, on requesting `http//localhost/user_manager`, we dynamically produced out:   
+##### 5. Finally, on requesting `http//localhost/users_manager`, we dynamically produced out:   
 
   <h3>Users list</h3>  
    <table>
