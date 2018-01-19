@@ -17,7 +17,7 @@ Main features:
 
 ## Why WebMVC
 
-The guidelines for the development of the framework have been to obtain a development environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
+The guidelines that led to the development of the framework have been to obtain a development environment in which the key principles of software engineering could be easily applied during the development of web applications. Particularly:
 
 * **OOP** - Having a simple mechanism for treating web pages like classes, with the capabilities to apply them all the fundamental properties of the OOP, such as extension, override, reuse and composition
 
