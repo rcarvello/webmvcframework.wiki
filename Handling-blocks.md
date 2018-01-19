@@ -100,11 +100,9 @@ In the view we have created a method `setUserBlock` that uses the block `Users` 
 
 
 ## Summary
-In this section, we show how handling the content repetition and valorization of a block.   
-    
-We started by having:  
+In this section, we show how handling the content repetition and valorization of a block. What we have done is:  
 
-* A multidimensional array of users: 
+* By assuming the need for processing a multidimensional array of users: 
  
 ```php  
  $users = array(
@@ -113,8 +111,9 @@ We started by having:
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
           );
 ```
-* A static GUI design, containing a block and two placeholders:    
-
+* We built a static GUI design `templates\user_manager.html,tpl`, containing a block and two placeholders: 
+   
+ <h2>Users list</h2>
    <table>
       <thead>
          <tr>
@@ -136,8 +135,9 @@ We started by having:
       </tbody>
     </table>    
 
-Then, we dynamically produced out:   
-   
+* After we built the cusomized classes `views\UserManager`, and `controllers\UserManger`, we dynamically produced out:   
+
+  <h2>Users list</h2>  
    <table>
       <thead>
          <tr>
