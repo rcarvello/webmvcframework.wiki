@@ -65,7 +65,7 @@ class UserManager extends View
         parent::__construct($tplName);
     }
 
-    public function setUserBlock($users)
+    public function setUsersBlock($users)
     {
         $this->openBlock("Users");
         foreach ($users as $user){
@@ -77,7 +77,7 @@ class UserManager extends View
     }
 }
 ```
-In the view we have created a method `setUserBlock` that uses the block `Users` and processes it with all the elements contained in the given `$users` array; specifically, we:
+In the view we have created a method `setUsersBlock` that uses the block `Users` and processes it with all the elements contained in the given `$users` array; specifically, we:
 
 * Invoking the `openBlock `method inherited from `framework\View`. This method, behind the scenes, do:
   * Recognizes the block Users
@@ -109,7 +109,7 @@ Now we code the `controllers\UserManager `and save it as `controllers\UserManage
 namespace controllers;
 
 use framework\Controller;
-use views\UserManageras UserManagerView;
+use views\UserManager as UserManagerView;
 
 class UserManager extends Controller
 {
@@ -117,20 +117,20 @@ class UserManager extends Controller
     {
       $this->view = new UserManagerView();
       parent::__construct($this->view);
-      $this->showUsersTable();
+      $users= $this->getUsersData();
+      $this->view->setUsersBlock($users);
     }
 
     /**
-     * Provides the users table
+     * Provides the users data
      */
-    private function showUsersTable() 
+    private function getUsersData() 
     {
         $users = array(
             array('UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
             array('UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
         );
-        $this->view->setUserBlock($users);
     }
 } 
 ```
