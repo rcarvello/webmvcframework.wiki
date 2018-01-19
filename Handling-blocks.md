@@ -123,12 +123,16 @@ We started by having:
          <tr>
       </thead> 
       <tbody>
-         <!-- BEGIN Users -->
+         <tr>
+            <td colspan="2"><i>&lt;!-- BEGIN Users --&gt;<i></td>
+         </tr>
          <tr>
             <td>{UserName}</td>
             <td>{UserEmail}</td>
          </tr>
-        <!-- END Users -->
+         <tr>
+            <td colspan="2"><i>&lt;!-- END Users --&gt;<i></td>
+         </tr>
       </tbody>
     </table>    
 
@@ -142,7 +146,6 @@ Then, we dynamically produced out:
          <tr>
       </thead> 
       <tbody>
-         <!-- BEGIN Users -->
          <tr>
             <td>Mark</td>
             <td>mark@email.com</td>
@@ -155,7 +158,6 @@ Then, we dynamically produced out:
             <td>John</td>
             <td>john@email.com</td>
          </tr>
-        <!-- END Users -->
       </tbody>
     </table>
 
