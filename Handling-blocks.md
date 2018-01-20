@@ -4,7 +4,7 @@ We can extend the idea of dynamic substitution of a placeholder with a value to 
 ## Handling blocks by using Template, View, and Controller
 A Block is nothing more than a piece of code (typically HTML but it can be also Javascript or CSS) delimited by two comments that mark its endpoints. A content inside a block is usually subject to an action in order to render a dynamic page in the browser. The management of blocks is a useful feature, for compute dynamically on:   
 
-* content repetition and/or valorization
+* [content repetition and/or valorization](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks#repetitions-andor-dynamic-valorizations-of-the-content)
 * content replacement
 * content hiding
 .
@@ -228,4 +228,4 @@ In this section, we show how handling the content repetition and valorization of
 
     
 ## Whats Next
-// TODO
+In the next page, we show you how [hiding and replacing](#) the content inside a block.
