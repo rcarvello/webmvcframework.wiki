@@ -22,6 +22,9 @@ Table  _Separation of skills and technologies for the development of Web MVC app
 
 ![SOC Matrix](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/mvc_soc_sot_sor_matrix.png)
 
+
+With WebMVC, the use of different types of programming languages is well regulated by avoiding mixtures within a single code file. 
+
 ![Programming languages](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/programming-languages.png)
 
 ## Whats next
