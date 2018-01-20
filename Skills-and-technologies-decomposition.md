@@ -24,7 +24,7 @@ Table  _Separation of skills and technologies for the development of Web MVC app
 
 With WebMVC, the usage of different types of programming languages is broken down amongst the Model, View, Template, and Controller in order to avoid mixing them within a single code file.
 
-![Programming languages](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/programming-languages.png)
+   ![Programming languages](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/programming-languages.png)
 
 ## Whats next
 In the next sections we speak about an important feature of WebMVC that emphasizes the separation of concerns: [Component Based Development]()
