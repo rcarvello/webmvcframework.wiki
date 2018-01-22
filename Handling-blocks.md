@@ -1,8 +1,8 @@
 ## Introduction
-We can extend the idea of dynamic substitution of a placeholder with a value to the case where we have to handle a block of content and we need to perform some actions on it. For this purpose, WebMVC uses the concept of **Block**.
+We can extend the idea of dynamic substitution of a placeholder with some value to the case where we have to handle a block of content and we need to perform some actions on it. For this purpose, WebMVC uses the concept of **Block**.
 
 ## Handling blocks by using Template, View, and Controller
-A Block is nothing more than a piece of code (typically HTML but it can be also Javascript or CSS) delimited by two comments that mark its endpoints. A content inside a block is usually subject to an action in order to render a dynamic page in the browser. The management of blocks is a useful feature of WebMVC for computing dynamic actioms like:   
+A Block is nothing more than a piece of code (typically HTML but it can be also Javascript or CSS) delimited by two comments that mark its endpoints. A content inside a block is usually subject to an action in order to generate a dynamic page in the browser. The management of blocks is a useful feature of WebMVC for computing dynamic actions like:   
 
 * [content repetition and/or valorization](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks#repetitions-andor-dynamic-valorizations-of-the-content)
 * content replacement
@@ -39,7 +39,7 @@ Supposing we want to show a list of users rather than a single one like we previ
 ```
 As you can guess from the HTML code, the expected dynamic behavior of the web page will be to show a table containing some users. For each user, it will show the username and email.   
 
-> This means that the HTML contained in the Users block can be considered as a **template pattern** that must be dynamical **repeated** N times, and **valued** each time with different values representing a user.
+> This means that the HTML contained in the Users block can be considered as a **Template pattern** that must be dynamical **repeated** N times, and **valued** each time with different values representing a user.
 
 
 In the HTML code, two comments have been added, and they together wrap the block of code that will be dynamically replaced many times in the HTML file. These comments mark the BEGIN and the END of a block of name `Users`. This means that WebMVC will be able to recognize the block.    
@@ -156,7 +156,7 @@ Now you can run the controller:
 
 `http://localhost/users_manager`
 
-You will get the users tables (see the page summary below)
+...and you will get the users table (see the page summary below)
 
 
 ## Summary
