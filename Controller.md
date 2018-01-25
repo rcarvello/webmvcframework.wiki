@@ -43,7 +43,7 @@ Then we ran it by requesting it from browser URL that's mean we typed its name a
 
 **say_hello** -> for specifying its **sayHello** method that must be mandatory named by using the camelCase notation
 
-then we assembled controller ad method into an HTTP request (we assumed localhost is the application root):
+then we typed both controller ad method names by separating them with a  "/" (we assumed localhost is the application root):
 
 `http://localhost/hello_world/say_hello`  
 
