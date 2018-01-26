@@ -2,7 +2,7 @@
 Consider the common situation where you have to manage and show data dynamically on the web pages. You just learned that showing output is the main role of the View. This is still valid also when data to show are dynamical. For this purpose, in this paragraph, we expose a solution for handling dynamic web page by a using static Template, View, and Controller
 
 ## Handling placeholders by using Template, View, and Controller
-Suppose we have the following `templates\home.html.tpl` , the file just is shown on the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#understanding-placeholders), in which we have placed the static placeholder {UserName}.  Now we want to assign to it a value, eg. 'Mark' but the assignment must be dynamically provided at run-time. 
+Look again at the following `templates\home.html.tpl`, we shown it on the [previous page](https://github./rcarvello/webmvcframework/wiki/Dynamic-content#understanding-placeholders). You can note we have placed the static placeholder {UserName}.  Now supposing we want to assign to it a value, eg. 'Mark' but the assignment must be dynamically provided at run-time. 
 ```html
 <!DOCTYPE html>
 <html>
@@ -43,7 +43,7 @@ class Home extends View
     /* Custom method designed to manage the dynamic content 
      * of the placeholder {UserName}.
      *
-     * @param string $name The name value to assign to {UserName}
+     * @param string $name The value to assign to {UserName}
      */
     public function setUserName($name)
     {
