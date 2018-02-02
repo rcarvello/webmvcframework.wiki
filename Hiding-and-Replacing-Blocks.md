@@ -140,8 +140,42 @@ class UsersManager extends Controller
     }
 }
 ```
-// TO BE CONTINUED
+Now you can run the controller in different ways:   
+
+By running `http://localhost/users_manager` you will get the following users list:   
+
+  <h3>Users list</h3>  
+   <table>
+      <thead>
+         <tr>
+            <th>User</th>
+            <th>Email</th>
+         <tr>
+      </thead> 
+      <tbody>
+         <tr>
+            <td>Mark</td>
+            <td>mark@email.com</td>
+         </tr>
+         <tr>
+            <td>Elen</td>
+            <td>elen@email.com</td>
+         </tr>
+         <tr>
+            <td>John</td>
+            <td>john@email.com</td>
+         </tr>
+      </tbody>
+    </table>
+
+By running `http://localhost/users_manager/hide_users` you will get the following output:
+  <h3>Users list</h3>  
+By running `http://localhost/users_manager/disallow_users` you will get the following output:  
+<h3>Users list</h3>
+<h4>Sorry, you are not allowed to access users' list</h4>  
+
 ## Summary
-// TODO
+In this page, you learned how to use the `hide($blockName)` method for hiding the content inside a block. You also learned another capability of the `setBlock()` method. In fact by calling `setBlock($text)` and by passing it a text message you can replace the content of an opened block with the given message.
+
 ## Whats Next
-// TODO
+In the next page, we speak about [nesting blocks](#)
