@@ -4,7 +4,7 @@ Inthe previous section you learned how to dynamically create content by repeatin
 ## Hiding and replacing the content of a block
 Supposing:  
 1. We want to hide the users' list of the previous `templates\users_manager.html.tpl`, statically defined using a block named `Users`. 
-2. We want to replace the users' table with a message "You are not allowed to access users' list" for simulating a protected information. For this purpose, we add a new block called `ContenUsers` in the template.   
+2. We want to replace the users' table with a message "Sorry, you are not allowed to access users' list" for simulating a protected information. For this purpose, we add a new block called `ContenUsers` in the template.   
 
 See the template code below:
 
@@ -121,7 +121,6 @@ class UsersManager extends Controller
     */   
    public function hideUsers()
     {
-        $this->autorun();
         $this->hide("ContenUsers");
         $this->render();
     }
@@ -131,9 +130,8 @@ class UsersManager extends Controller
     */   
     public function disallowUsers()
     {
-        $this->autorun("ShowDisallowMessageBlock");
         $this->view->openBlock("ContenUsers");
-        $this->view->setBlock("You are not allowed to access users' list");
+        $this->view->setBlock("Sorry, you are not allowed to access users' list");
         $this->render();
     }
 } 
