@@ -51,6 +51,7 @@ First, we code `views\UsersManager` and save it as `views\UsersManager.php`
 
 ```php
 <?php
+
 namespace views;
 
 use framework\View;
@@ -64,22 +65,23 @@ class UsersManager extends View
     {
         if (empty($tplName)) {
             $tplName = "/users_manager";
-	}
+        }
         parent::__construct($tplName);
     }
-    
+
     /**
-     * Display the given $user in the block Users 
+     * Shows the given $user in the block Users
      * of tempalates\users_manager.html.tpl
      *
-     * @param $user array() Array of users in the format array(array('Username'=>,'UserEmai'=>''))
+     * @param array $users Array of users in the format
+     *                      array(array('Username'=>,'UserEmai'=>''))
      */
     public function setUsersBlock($users)
     {
         $this->openBlock("Users");
-        foreach ($users as $user){
-            $this->setVar("UserName",$user["UserName"]);
-            $this->setVar("UserEmail",$user["UserEmail"]);
+        foreach ($users as $user) {
+            $this->setVar("UserName", $user["UserName"]);
+            $this->setVar("UserEmail", $user["UserEmail"]);
             $this->parseCurrentBlock();
         }
         $this->setBlock();
@@ -113,8 +115,8 @@ In the view we have created a method `setUsersBlock` that uses the block `Users`
 Now we code the `controllers\UsersManager `and save it as `controllers\UsersManager.php`
 
 ```php
-
 <?php
+
 namespace controllers;
 
 use framework\Controller;
@@ -122,36 +124,35 @@ use views\UsersManager as UsersManagerView;
 
 class UsersManager extends Controller
 {
-    
+
     /**
      * @override framework\Controller __construct()
      */
-    public function __construct() 
+    public function __construct()
     {
-      $this->view = new UsersManagerView();
-      parent::__construct($this->view);
-      $users= $this->getUsersData();
-      $this->view->setUsersBlock($users);
+        $this->view = new UsersManagerView();
+        parent::__construct($this->view);
+        $users = $this->getUsersData();
+        $this->view->setUsersBlock($users);
     }
 
     /**
      * Provides users data
      *
-     * @return array  Array of users in the format array(array('Username'=>,'UserEmai'=>''))
+     * @return array  Array of users in the
+     *                format array(array('Username'=>,'UserEmai'=>''))
      */
-    private function getUsersData() 
+    private function getUsersData()
     {
         $users = array(
-            array('UserName'=>'Mark', 'UserEmail'=>'mark@email.com'), 
-            array('UserName'=>'Elen', 'UserEmail'=>'elen@email.com'),  
-            array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
+            array('UserName' => 'Mark', 'UserEmail' => 'mark@email.com'),
+            array('UserName' => 'Elen', 'UserEmail' => 'elen@email.com'),
+            array('UserName' => 'John', 'UserEmail' => 'john@email.com')
         );
         return $users;
     }
-} 
+}
 ```
-
-
 Now you can run the controller:   
 
 `http://localhost/users_manager`
