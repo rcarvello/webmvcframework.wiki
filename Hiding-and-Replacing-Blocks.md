@@ -2,8 +2,12 @@
 Inthe previous section you learned how to dynamically create content by repeating and valorizing many times the static content of a block. Another interesting feature of a block is the capability to **hide** or **replace** its content.
 
 ## Hide and replace the block content
-Supposing we want to hide the users' list of the previous `templates\users_manager.html.tpl`, defined using a block named `Users`.   
- 
+Supposing:  
+1. We want to hide the users' list of the previous `templates\users_manager.html.tpl`, defined using a block named `Users`. 
+2. We want to replace the users' table with a message "You are not allowed to access users' list" for simulating a protected information. For this purpose, we add a new block called `ContenUsers` in the template
+
+See the template code below:
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -12,6 +16,7 @@ Supposing we want to hide the users' list of the previous `templates\users_manag
 </head>
 <body>
    <h1>Users list</h1>
+   <!-- BEGIN ContenUsers -->
    <table>
       <thead>
          <tr>
@@ -28,6 +33,7 @@ Supposing we want to hide the users' list of the previous `templates\users_manag
         <!-- END Users -->
       </tbody>
     </table>
+    <!-- END ContenUsers -->
 </body>
 </html>
 ```
@@ -108,6 +114,21 @@ class UsersManager extends Controller
             array('UserName'=>'John', 'UserEmail'=>'john@email.com')    
         );
         return $users;
+    }
+
+    public function hideUsers()
+    {
+        $this->autorun();
+        $this->hide("Users");
+        $this->render();
+    }
+
+    public function disallowUsers()
+    {
+        $this->autorun("ShowDisallowMessageBlock");
+        $this->view->openBlock("Users");
+        $this->view->setBlock("Empty list");
+        $this->render();
     }
 } 
 ```
