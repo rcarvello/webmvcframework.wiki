@@ -116,18 +116,24 @@ class UsersManager extends Controller
         return $users;
     }
 
-    public function hideUsers()
+   /** 
+    * Hides users list
+    */   
+   public function hideUsers()
     {
         $this->autorun();
-        $this->hide("Users");
+        $this->hide("ContenUsers");
         $this->render();
     }
 
+   /** 
+    * Disalows users list
+    */   
     public function disallowUsers()
     {
         $this->autorun("ShowDisallowMessageBlock");
-        $this->view->openBlock("Users");
-        $this->view->setBlock("Empty list");
+        $this->view->openBlock("ContenUsers");
+        $this->view->setBlock("You are not allowed to access users' list");
         $this->render();
     }
 } 
