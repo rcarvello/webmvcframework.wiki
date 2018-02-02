@@ -1,10 +1,10 @@
 ## Introduction 
 Inthe previous section you learned how to dynamically create content by repeating and valorizing many times the static content of a block. Another interesting feature of a block is the capability to **hide** or **replace** its content.
 
-## Hide and replace the block content
+## Hiding and replacing the content of a block
 Supposing:  
-1. We want to hide the users' list of the previous `templates\users_manager.html.tpl`, defined using a block named `Users`. 
-2. We want to replace the users' table with a message "You are not allowed to access users' list" for simulating a protected information. For this purpose, we add a new block called `ContenUsers` in the template
+1. We want to hide the users' list of the previous `templates\users_manager.html.tpl`, statically defined using a block named `Users`. 
+2. We want to replace the users' table with a message "You are not allowed to access users' list" for simulating a protected information. For this purpose, we add a new block called `ContenUsers` in the template.   
 
 See the template code below:
 
@@ -127,7 +127,7 @@ class UsersManager extends Controller
     }
 
    /** 
-    * Disalows users list
+    * Disallows users list
     */   
     public function disallowUsers()
     {
@@ -138,10 +138,6 @@ class UsersManager extends Controller
     }
 } 
 ```
-
-
-
-## Replace content
 
 ## Summary
 
