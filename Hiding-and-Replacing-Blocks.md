@@ -1,8 +1,8 @@
 ## Introduction 
-Inthe previous section you learned how to dynamically create content by repeating and valorizing many times the static content of a block. Another interesting feature of a block is the capability to **hide** or **replace** its content.
+In the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks), you learned how to dynamically generate content by repeating and valorizing many times a static content of a block. Another interesting feature you can do with a block is the capability to hide or to replace its content.
 
 ## Hiding and replacing the content of a block
-Supposing:  
+By supposing that:     
 1. We want to hide the users' list of the previous `templates\users_manager.html.tpl`, statically defined using a block named `Users`. 
 2. We want to replace the users' table with a message "Sorry, you are not allowed to access users' list" for simulating a protected information. For this purpose, we add a new block called `ContenUsers` in the template.   
 
