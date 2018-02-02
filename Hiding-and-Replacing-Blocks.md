@@ -77,7 +77,7 @@ class UsersManager extends View
 }
 ```
 
-Now we need to update the `controllers\UsersManager` by adding two methods: `hideUsers` and `disallowUsers`
+Now we need to update the `controllers\UsersManager` by adding two methods: `hideUsers` and `disallowUsers`. See the code:
 
 ```php
 
