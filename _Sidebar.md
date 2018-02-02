@@ -10,7 +10,7 @@
    1. [Dynamic content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content)
    2. [Handling placeholders](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders)
    3. [Handling blocks](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks)
-   4. [Hiding and Replacing](#)
+   4. [Hiding and Replacing](https://github.com/rcarvello/webmvcframework/wiki/Hiding-and-Replacing-Blocks)
    5. [Runtime Content Definition](#)
    6. [Nesting blocks](#)
 5. [Model](#)
