@@ -3,7 +3,7 @@ There are two general purposes of using the nesting of blocks:
 1. To show a set of different values when each value, in turn, contains a set of shared values 
 2. To show a set of different values when each value, in turn, contains a set of custom values 
 
-## Nesting of block for showing a sub set of shared values 
+## Nesting of blocks for showing a subset of shared values 
 We start by showing you the following `templates\nested_blocks.html.tpl`
 ```html
 <!DOCTYPE html>
