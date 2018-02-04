@@ -3,7 +3,7 @@ There are two general purposes of using the nesting of blocks:
 1. To show a set of different values when each value, in turn, contains a set of shared values 
 2. To show a set of different values when each value, in turn, contains a set of custom values 
 
-## Showing a set of different values when each value must, in turn, contains a set of shared values 
+## Nesting of block for showing a sub set of shared values 
 We start by showing you the following `templates\nested_blocks.html.tpl`
 ```html
 <!DOCTYPE html>
@@ -43,3 +43,5 @@ We start by showing you the following `templates\nested_blocks.html.tpl`
 </html>
 ```
 As you can guess from the code above the purpose of this template is to representing the static structure of a table of users and to show, for each user, a set of links for emailing, editing or deleting a user. In fact, we nested the block `UserActions` inside the block `Users`. Then we designed inside `UserActions` the static representation of an unnumbered list of actions links. Note that we coded only the static representation of an action link by representing a call to `doAction()` method and by passing it the action name and the user email.
+
+// TODO
