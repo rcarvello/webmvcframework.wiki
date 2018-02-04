@@ -229,4 +229,4 @@ In this section, we show how handling the content repetition and valorization of
 
     
 ## Whats Next
-In the next page, we show you how [hiding and replacing](https://github.com/rcarvello/webmvcframework/wiki/Hiding-and-Replacing-Blocks) the content inside a block.
+In the next page, we show you how [hiding and replacing](https://github.com/rcarvello/webmvcframework/wiki/Hiding-and-replacing-the-content-of-a-block) the content inside a block.
