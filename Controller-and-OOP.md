@@ -8,7 +8,7 @@ Now we will give you another example regarding another OOP feature: **method ove
 
 > Technically speaking, the main responsibility of a WebMVC Controller is to implement some application logic and to expose it through an interface to be called like a common HTTP request. Controller application logic has the main role to establish automatic cooperation among two external classes: **View** and **Model**. We will discuss of those classes in depth later but, right now you must take into consideration an important aspect of WebMVC architecture: **anytime you invoke from HTTP a controller execution, its default, and automatic behavior is to connect a View and a Model. Then, automatically, WevMVC will show you the GUI design provided by the connected View.**  
 
-To see in action this behavior, first reconsidering the previous `controller\HelloWord`:
+To see in action this behavior, first reconsidering the previous `controllers\HelloWord`:
 
 ```php
 <?php
