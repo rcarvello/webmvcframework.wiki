@@ -79,9 +79,9 @@ define("GLOBAL_LOGIN_PAGE",DEFAULT_LOGIN_PAGE);
 define("GLOBAL_WELCOMEMESSAGE","Welcome");
 
 ```
-For example, if you design the placeholder {GLOBAL:WELCOMEMESSAGE} inside a template, at runtime WebMVC automatically will assign to it the value of "Welcome". On[this page](#), you can see in action the use of global placeholders
+For example, if you design the placeholder {GLOBAL:WELCOMEMESSAGE} inside a template, at runtime WebMVC automatically will assign to it the value of "Welcome". On[this page](#), you can see in action an usage example of {GLOBAL:SITEURL} for automatically getting the website root URL.
 
-**Resource placeholders** are designed for handling multi-language translations. We will discuss them on [this page](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-shared-values) when we used {GLOBAL:SITEURL} for automatically getting the website root URL.
+**Resource placeholders** are designed for handling multi-language translations. We will discuss them on [this page](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-shared-values)
 
 ## Understanding Blocks
 A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
