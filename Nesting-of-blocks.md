@@ -46,7 +46,7 @@ As you can guess from the code above the purpose of this template is to represen
 To build this, we nested the block `UserActions` inside the main block `Users` we used to show users. Then we designed inside `UserActions` the static representation of an unnumbered list of actions links. Note that, like we have done for the user data,  we coded only the static representation of one action link by representing a call to `doAction()` method of `controller\NestedBlocks` controller and by passing it two parameters: the action name and the user email, their respectively designed by using `{ActionName}` and `{UserEmail}` placeholders.
 Pay also attention we used: 
 * the placeholder {CurrentAction} for dynamically showing an information about the link clicked by the user
-* the global placeholder `{GLOBAL:SITEURL}` for getting the root URL of links that will be generated at runtime
+* the [global placeholder](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#special-placeholders) `{GLOBAL:SITEURL}` for getting the root URL of links that will be generated at runtime
 
 For dynamically producing the output we also code: `views\NestedBlocks`  
 
