@@ -158,7 +158,6 @@ class NestedBlocks extends Controller
         return $users;
     }
 
-
     /**
      * Provides users actions.
      *
