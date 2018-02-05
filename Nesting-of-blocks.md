@@ -189,49 +189,5 @@ class NestedBlocks extends Controller
 }
 ```
 
-the result will be
-
-<table>
-    <tr>
-        <td>User</td>
-        <td>Email</td>
-        <td>Actions</td>
-    <tr>
-
-    <tr>
-        <td>Mark</td>
-        <td>mark@email.com</td>
-        <td>
-            <ul>
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/email/mark@email.com">Send email</a </li>     
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/edit/mark@email.com">Edit information</a> </li>           
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/erase/mark@email.com">Delete user</a> </li>  
-            </ul>
-        </td>
-    </tr>
-    
-    <tr>
-        <td>Elen</td>
-        <td>elen@email.com</td>
-        <td>
-            <ul>
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/email/elen@email.com">Send email</a> </li>               
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/edit/elen@email.com">Edit information</a> </li>               
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/erase/elen@email.com">Delete user</a> </li>
-            </ul>
-        </td>
-    </tr>    
-    <tr>
-        <td>John</td>
-        <td>john@email.com</td>
-        <td>
-            <ul>
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/email/john@email.com">Send email</a> </li>               
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/edit/john@email.com">Edit information</a> </li>            
-                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/erase/john@email.com">Delete user</a> </li>
-            </ul>
-        </td>
-    </tr>
-</table>
-
 The result
+//TODO
