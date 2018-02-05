@@ -74,14 +74,13 @@ WebMVC provides you with some special types of placeholders you can define at de
  * @license https://opensource.org/licenses/BSD-3-Clause This software is distributed under BSD-3-Clause Public License
  */
 
-define("GLOBAL_SITEURL",SITEURL);
-define("GLOBAL_LOGIN_PAGE",DEFAULT_LOGIN_PAGE);
+define("GLOBAL_SITEURL","http://loclahost");
 define("GLOBAL_WELCOMEMESSAGE","Welcome");
 
 ```
-For example, if you design the placeholder `{GLOBAL:WELCOMEMESSAGE}` inside a template, at runtime WebMVC automatically will assign to it the value of "Welcome". On [this page](#), you can see in action an usage example of `{GLOBAL:SITEURL}` for automatically getting the website root URL.
+For example, if you design the placeholder `{GLOBAL:WELCOMEMESSAGE}` inside a template, at runtime WebMVC automatically will assign to it the value of "Welcome". On [this page](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-shared-values), you can see in action an usage example of `{GLOBAL:SITEURL}` for automatically getting the website root URL.
 
-**Resource placeholders** are designed for handling multi-language translations. We will discuss them on [this page](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-shared-values) in depth
+**Resource placeholders** are designed for handling multi-language translations. We will discuss them on [this page](#) in depth
 
 ## Understanding Blocks
 A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
