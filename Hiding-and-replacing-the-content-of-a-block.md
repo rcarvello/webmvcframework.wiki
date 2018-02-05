@@ -178,4 +178,4 @@ By running `http://localhost/users_manager/disallow_users` you will get the foll
 In this page, you learned how to use the `hide($blockName)` method for hiding the content inside a block. You also learned another capability of the `setBlock()` method. In fact by calling `setBlock($text)` and by passing it a text message you can replace the content of an opened block with the given message.
 
 ## Whats Next
-In the next page, we speak about [nesting blocks](#)
+In the next page, we speak about [nesting blocks](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks)
