@@ -44,6 +44,42 @@ The role of a placeholder is to statically represent a place inside the HTML pag
 
 We will give you some practical examples on the [next page](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders) about the dynamic handling of placeholders by using the Template, View, and Controller.
 
+## Special PlaceHolders
+WebMVC provides you with some special types of placeholders you can define at design time rather than assign them a value at runtime. These special types are:  
+
+* GLOBAL placeholders
+* RESOURCE placeholders
+
+Global placeholders are simply PHP constants in the format, `GLOBAL_constant-name ` you can define into the special framework configuration file `config\globals.config.php`
+
+```php
+<?php
+/**
+ * gobal.config.php
+ *
+ * Main application global placeholders.
+ * Scope and use:
+ * A global placeholder can be used inside a template with the following
+ * notation:{GLOBAL:PLACEHOLDER_NAME}. Template engine will replace it
+ * automatically with its corresponding value.
+ * Define:
+ * A global placeholder is a common PHP defined constant that must be prefixed
+ * with GLOBAL_.
+ *
+ * @filesource global.config.php
+ * @author Rosario Carvello <rosario.carvello@gmail.com>
+ * @version GIT:v1.0.0
+ * @copyright (c) 2016 Rosario Carvello <rosario.carvello@gmail.com> - All rights reserved. See License.txt file
+ * @license BSD Clause 3 License
+ * @license https://opensource.org/licenses/BSD-3-Clause This software is distributed under BSD-3-Clause Public License
+ */
+
+define("GLOBAL_SITEURL",SITEURL);
+define("GLOBAL_LOGIN_PAGE",DEFAULT_LOGIN_PAGE);
+
+```
+
+
 ## Understanding Blocks
 A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
 For example to define a block named "Users" located somewhere in a new teplate named `templates\user_manager.html.tpl` see the code below:   
