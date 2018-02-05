@@ -42,6 +42,7 @@ We start by showing you the following `templates\nested_blocks.html.tpl`
 </body>
 </html>
 ```
-As you can guess from the code above the purpose of this template is to representing the static structure of a table of users and to show, for each user, a set of links for emailing, editing or deleting a user. In fact, we nested the block `UserActions` inside the block `Users`. Then we designed inside `UserActions` the static representation of an unnumbered list of actions links. Note that we coded only the static representation of an action link by representing a call to `doAction()` method and by passing it the action name and the user email.
-
+As you can guess from the code above the purpose of this template is to representing the static structure of a table of users and to show, for each user, a set of links for performing some actions on a user, e.g. send email, edit or delete a user data.   
+To build this, we nested the block `UserActions` inside the main block `Users` we used to show users. Then we designed inside `UserActions` the static representation of an unnumbered list of actions links. Note that, like we have done for the user data,  we coded only the static representation of one action link by representing a call to `doAction()` method of `controller\NestedBlocks` controller and by passing it two parameters: the action name and the user email, their respectively designed by using `{ActionName}` and `{UserEmail}` placeholders.
+For dynamically producing the output we code also views\NestedBlocks
 // TODO
