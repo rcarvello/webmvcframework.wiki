@@ -207,7 +207,6 @@ The result //TODO
         <th>User</th>
         <th>Email</th>
         <th>Actions</th>
-        <!-- th>Roles</th-->
     <tr>
     </thead>
     <tbody>
