@@ -284,4 +284,4 @@ The following code shows you the HTML dynamically generated after running `http:
 In this page, we showed how to code the nesting of blocks for producing a set of multiple values relating to a parent data. The examples we showed assumed to share the same set of values but with different parents.
 
 ## Whats next
-In the [next](#) page, we will show you a similar example but with the need of producing a set of custom values related to each parent data
+In the [next](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks) page, we will show you a similar example but with the need of producing a set of custom values related to each parent data.
