@@ -54,7 +54,7 @@ The following picture shows you the output of the static design in which we high
 _Figure 1_   
 ![nested blocks 1](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks00.png)
 
-For dynamically producing the output we also code: `views\NestedBlocks`  
+For dynamically producing the output we also code: `views\NestedBlocks` : 
 
 ```php
 <?php
@@ -280,5 +280,8 @@ The following code shows you the HTML dynamically generated after running `http:
 </body>
 </html>
 ```
+## Summary
+In this page, we showed how to code the nesting of blocks for producing a set of multiple values relating to a parent data. The examples we showed assumed to share the same set of values but with different parents.
+
 ## Whats next
-//TODO
+In the [next](#) page, we will show you a similar example but with the need of producing a set of custom values related to each parent data
