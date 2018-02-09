@@ -189,8 +189,17 @@ class NestedBlocks extends Controller
     }
 }
 ```
+By running `http://localost/nested_blocks` you will obtain:   
+ 
+_Figure 1_    
+![nested blocks 1](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks01.png)
 
-The result //TODO
+The following picture shows the result after clicking email link of the user Elen:   
+
+_Figure 2_   
+![nested blocks 1](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks02.png)
+
+The following code shows the HTML dynamically generated after running `http://localost/nested_blocks` of  Figure 1. You can notice how the two blocks, `Users `and `UsersActions`, were dynamically valued with the data provided by the two arrays $userActions, and $user.
 
 ```html
 <!DOCTYPE html>
