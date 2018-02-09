@@ -12,6 +12,7 @@
    3. [Handling blocks](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks)
    4. [Hiding and replacing content](https://github.com/rcarvello/webmvcframework/wiki/Hiding-and-replacing-the-content-of-a-block)
    5. [Nesting of blocks](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks)
+   6. [Insight on nesting of blocks](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks)
 5. [Model](#)
    1. [Interacting with MySQL](#)
    2. [MySQL ORM](#)
