@@ -49,7 +49,7 @@ Pay also attention we used:
 * the placeholder {CurrentAction} for dynamically showing an information about the link clicked by the user
 * the [global placeholder](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#special-placeholders) `{GLOBAL:SITEURL}` for getting the root URL of links that will be generated at runtime
 
-The following picture shows you the output of the static design in which we highlighted with red the Users block and its inner block UserActions with green:   
+The following picture shows you the output of the static design in which we highlighted with green the Users block and its inner block UserActions with red:   
 
 _Figure 1_   
 ![nested blocks 1](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks00.png)
