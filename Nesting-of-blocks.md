@@ -190,5 +190,80 @@ class NestedBlocks extends Controller
 }
 ```
 
-The result
-//TODO
+The result //TODO
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Users list</title>
+</head>
+<body>
+<h1>Users list</h1>
+<h3>Please, perform an action on user</h3>
+<table border="1">
+    <thead>
+    <tr>
+        <th>User</th>
+        <th>Email</th>
+        <th>Actions</th>
+        <!-- th>Roles</th-->
+    <tr>
+    </thead>
+    <tbody>
+    <!-- BEGIN Users -->
+    <tr>
+        <td>Mark</td>
+        <td>mark@email.com</td>
+        <td>
+            <ul>
+                <!-- BEGIN UserActions -->
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/email/mark@email.com">Send email</a> </li>
+                
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/edit/mark@email.com">Edit information</a> </li>
+                
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/erase/mark@email.com">Delete user</a> </li>
+                <!-- END UserActions -->
+            </ul>
+        </td>
+
+    </tr>
+    
+    <tr>
+        <td>Elen</td>
+        <td>elen@email.com</td>
+        <td>
+            <ul>
+                <!-- BEGIN UserActions -->
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/email/elen@email.com">Send email</a> </li>
+                
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/edit/elen@email.com">Edit information</a> </li>
+                
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/erase/elen@email.com">Delete user</a> </li>
+                <!-- END UserActions -->
+            </ul>
+        </td>
+    </tr>
+    
+    <tr>
+        <td>John</td>
+        <td>john@email.com</td>
+        <td>
+            <ul>
+                <!-- BEGIN UserActions -->
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/email/john@email.com">Send email</a> </li>
+                
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/edit/john@email.com">Edit information</a> </li>
+                
+                <li><a href="http:/localhost/mvccourse/nested_blocks/do_action/erase/john@email.com">Delete user</a> </li>
+                <!-- END UserActions -->
+            </ul>
+        </td>
+    </tr>
+    <!-- END Users -->
+    </tbody>
+</table>
+
+</body>
+</html>
+```
