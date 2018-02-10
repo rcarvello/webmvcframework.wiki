@@ -54,7 +54,7 @@ The following picture shows you the output of the static design in which we high
 _Figure 1_   
 ![nested blocks 1](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks00.png)
 
-For dynamically producing the output we also code: `views\NestedBlocks` : 
+For dynamically producing the output we also code the following `views\NestedBlocks`. Pay attention to comments for understanding the purpose of its methods: 
 
 ```php
 <?php
@@ -112,8 +112,8 @@ class NestedBlocks extends View
         $this->setBlock();
     }
 }
-```
-Finally we code `controllers\NestedBlocks` : 
+``
+Finally we code the following  `controllers\NestedBlocks` for providing users data and for interacting with the previous View: 
 
 ```php
 <?php
