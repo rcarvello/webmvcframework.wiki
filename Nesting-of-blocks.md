@@ -1,7 +1,7 @@
 ## Introduction
 There are two general purposes of using the nesting of blocks:
-1. To show a set of different values when each value, in turn, contains a set of shared values 
-2. To show a set of different values when each value, in turn, contains a set of custom values 
+1. Showing a set of different values when each value, in turn, contains a set of shared values 
+2. Showing a set of different values when each value, in turn, contains a set of custom values 
 
 ## Nesting of blocks for showing a subset of shared values 
 We start by showing you the following `templates\nested_blocks.html.tpl`
@@ -205,7 +205,7 @@ The following picture shows the result after clicking email link of the user Ele
 _Figure 3_   
 ![nested blocks 1](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks02.png)
 
-The following code shows you the HTML dynamically generated after running `http://localost/nested_blocks` of  Figure 2. You can notice how the two blocks, `Users `and `UsersActions`, were dynamically valued with the data provided by the two arrays `$userActions`, and `$user`.
+The following code shows you the HTML dynamically generated after running `http://localost/nested_blocks` of  Figure 2. You can notice how the two blocks, `Users `and `UsersActions`, were dynamically valued with the data provided by the two arrays `$userActions`, and `$user` of the controller `controllers\NestedBlocks`.
 
 ```html
 <!DOCTYPE html>
