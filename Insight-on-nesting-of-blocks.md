@@ -150,7 +150,7 @@ Now, if you will give a look inside the source code of the HTML that was dynamic
 </body>
 </html>
 ```
-Now for producing dinamically data regarding user roles we need to rearange the `views\NetsedBlocks` by adding the method,  `setUsersRoles($usersRoles)`, to handle the static block `UserEmailRoles` which dinamically will produce the differnet blocks `mark@email.comRoles`, `elen@email.comRoles`, and `john@email.comRoles`. Se the code below and also pay attention its comments:
+Now for producing dinamically data regarding user roles we need to rearange the `views\NetsedBlocks` by adding the method,  `setUsersRoles($usersRoles)`, to handle the static block `UserEmailRoles` which dinamically will produce the differnet blocks `mark@email.comRoles`, `elen@email.comRoles`, and `john@email.comRoles`. Se the code below and also pay attention to its comments:
 ```php
 <?php
 
