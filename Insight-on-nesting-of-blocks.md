@@ -337,11 +337,13 @@ class NestedBlocks extends Controller
     }
 }
 ```
-Now by running http://localhost/nested_blocks you will see the following result:
+Now by running `http://localhost/nested_blocks` you will see the following result:
+
+![nested bocks](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks04.png)
 
 
 ## Insight the example
-Keep in mind that when you nesting of blocks you have to manage the correct sequence on how to produce the repetitions of the data in order to obtain the desired output. In this example, in fact, we first generated the data relating to the _actions_ common to each _user_. Then we produced the _list of users_, also producing distinct blocks for each user's specific roles. Finally, we have enhanced the _roles_ for each distinct block in the format UserEmailRole. If you try to change this sequence, the obtained output may not be correct.
+Keep in mind that when you nesting of blocks you have to manage the correct sequence on how to produce the repetitions of the data in order to obtain the desired output. In this example, in fact, when coding the controller `__construct`, we first generated the data relating to the _actions_ common to each _user_. Then we produced the _list of users_, also producing distinct blocks for each user's specific roles. Finally, we have enhanced the _roles_ for each distinct block in the format UserEmailRole. If you try to change this sequence, the obtained output may not be correct.
 
 ## Summary
 In this page, we discussed another dynamic behavior you can obtain when using the nesting of blocks. Although we used the nesting of blocks, or even blocks in general, to produce simple HTML list, you must take in consideration that you can apply them on different GUI components like, for example, options' list, radio buttons, check boxes, divs and so on.
