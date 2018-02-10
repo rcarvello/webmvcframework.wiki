@@ -30,9 +30,7 @@ For example to define a placeholder named "UserName" located somewhere in the pr
 ```
 The static output of a template like this is:
 
-Welcome to the site Home Page   
-
-Welcome {UserName}
+![placeholder](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/placeholder.png)
 
 As you guess from the output we built a static structure that predisposes the showing of a name dynamically.  
 
