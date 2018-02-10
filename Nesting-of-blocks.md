@@ -152,8 +152,8 @@ class NestedBlocks extends Controller
     /**
      * Provides users data.
      *
-     * @return array  Array of users in the
-     *                format array( array('Username'=>'','UserEmai'=>'') )
+     * @return array Array of users in the
+     *               format array( array('Username'=>'','UserEmai'=>'') )
      */
     private function getUsersData()
     {
@@ -168,8 +168,8 @@ class NestedBlocks extends Controller
     /**
      * Provides users actions.
      *
-     * @param array $actions Array of actions in the format:
-     *                       array( array('ActionName'=>'','ActionCaption'=>'') )
+     * @return array Array of actions in the format:
+     *               array( array('ActionName'=>'','ActionCaption'=>'') )
      */
     private function getUserActions()
     {
