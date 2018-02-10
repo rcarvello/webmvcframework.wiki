@@ -5,7 +5,7 @@ It is worthwhile to observe that the decomposition into the three components of 
 
 ## WebMVC Model
 
-In WebMVC, the instantiation of a model is similar to that of a controller or a view; in fact, it is sufficient to extend the `framework\Model` class. As an example, we can further discuss the problem of showing a list of people in a browser. In the previous section, the list of users, actions, and roles were taken from the controller; while this could be convenient when the problem to solve is of small dimension (we could do without the model), it is more frequent the case where the data are managed by the model. So we can build a models\NestedBlocks in this way:
+In WebMVC, the instantiation of a model is similar to that of a controller or a view; in fact, it is sufficient to extend the `framework\Model` class. As an example, we can further discuss the problem of showing a list of people in a browser. In the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-custom-values), the list of users, actions, and roles were taken from the controller; while this could be convenient when the problem to solve is of small dimension (we could do without the model), it is more frequent the case where the data are managed by the model. So we can build a `models\NestedBlocks` in this way:
 
 ```php
 namespace models;
@@ -70,5 +70,62 @@ class NestedBlocks extends Model
     }
 }
 ```
+By using the new class `models\NestedBlocks`, in which we coded methods for providing all the necessary data,  we can now  refactor the `controllers\NestedBlocks` by:
+* Adding a reference to `models\NestedBlocks` 
+* Eliminating its previos methods getUsersData(), getUserActions(), and getUsersRoles() because they are now provided by `models\NestedBlocks`
+Se the code below:
+```php
+<?php
 
-// TODO
+namespace controllers;
+
+use framework\Controller;
+use views\NestedBlocks as NestedBlockView;
+use models\NestedBlocks as NestedBlockModel;
+
+class NestedBlocks extends Controller
+{
+    /**
+     * @override framework\Controller __construct()
+     */
+    public function __construct()
+    {
+        $this->view = new NestedBlockView();
+        $this->model = new NestedBlockModel();
+        parent::__construct($this->view);
+
+        $actions = $this->model->getUserActions();
+        $this->view->setUserActionsBlock($actions);
+
+        $users = $this->model->getUsersData();
+        $this->view->setUsersBlock($users);
+
+        $usersRoles = $this->model->getUsersRoles();
+        $this->view->setUsersRoles($usersRoles);
+    }
+
+    /**
+     * Set the default behaviour when no actions is performed
+     */
+    protected function autorun($parameters = null)
+    {
+        $this->view->setVar("CurrentAction","Please, perform an action on user");
+    }
+
+    /**
+     * Performs the given action on a given user.
+     *
+     * @param string $actionName The action to performs
+     * @param string $userEmail The user email on which to perform the action
+     */
+    public function doAction($actionName,$userEmail)
+    {
+        $currentAction = "Current action: $actionName on user $userEmail";
+        $this->view->setVar("CurrentAction",$currentAction);
+        $this->render();
+    }
+}
+```
+We don't need to update the [previuos](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-custom-values) `views\NestedBlokcs` and `templates\nested_blocks.html.tpl` because they are already decoupled from control and data logic.
+So we can run again `controllers\NestedBlocks` by typing again `http://localhost/nested_blocks` to obtain the same result of the previous page:
+
