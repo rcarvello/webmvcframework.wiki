@@ -114,7 +114,7 @@ class NestedBlocks extends View
 }
 ```
 
-Finally we code the following  `controllers\NestedBlocks` for providing users data and for interacting with the previous View: 
+Finally we code the following  `controllers\NestedBlocks` for providing users data, handling links actions, and for interacting with the previous View: 
 
 ```php
 <?php
