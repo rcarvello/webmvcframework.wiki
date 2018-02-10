@@ -112,7 +112,8 @@ class NestedBlocks extends View
         $this->setBlock();
     }
 }
-``
+```
+
 Finally we code the following  `controllers\NestedBlocks` for providing users data and for interacting with the previous View: 
 
 ```php
