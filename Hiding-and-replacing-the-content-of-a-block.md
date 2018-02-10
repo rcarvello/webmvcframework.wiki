@@ -4,9 +4,9 @@ In the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Handlin
 ## Hiding and replacing the content of a block
 By supposing that:     
 1. We want to hide the users' list of the previous `templates\users_manager.html.tpl`, statically defined using a block named `Users`. 
-2. We want to replace the users' table with a message "Sorry, you are not allowed to access users' list" for simulating a protected information. For this purpose, we add a new block called `ContenUsers` in the template.   
+2. We want to replace the users' table with a message "_Sorry, you are not allowed to access users' list_" for simulating a protected information.    
 
-See the template code below:
+For this purpose, we add a new block called `ContenUsers` in the template. See the template code below:   
 
 ```html
 <!DOCTYPE html>
@@ -140,9 +140,9 @@ class UsersManager extends Controller
     }
 }
 ```
-Now you can run the controller in different ways:   
+Now you can run the controller in three different ways:   
 
-By running `http://localhost/users_manager` you will get the following users list:   
+1\) By running `http://localhost/users_manager` you will get the following users list:   
 
   <h3>Users list</h3>  
    <table>
@@ -168,9 +168,10 @@ By running `http://localhost/users_manager` you will get the following users lis
       </tbody>
     </table>
 
-By running `http://localhost/users_manager/hide_users` you will get the following output:
+2\) By running `http://localhost/users_manager/hide_users` you will get the following output:
   <h3>Users list</h3>  
-By running `http://localhost/users_manager/disallow_users` you will get the following output:  
+
+3\) By running `http://localhost/users_manager/disallow_users` you will get the following output:  
 <h3>Users list</h3>
 <h4>Sorry, you are not allowed to access users' list</h4>  
 
