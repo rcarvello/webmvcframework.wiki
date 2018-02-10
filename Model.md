@@ -127,8 +127,12 @@ class NestedBlocks extends Controller
 }
 ```
 We don't need to update the [previuos](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-custom-values) `views\NestedBlokcs` and `templates\nested_blocks.html.tpl` because they are already decoupled from control and data logic.   
+
+![Figure1](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/view_tree_mvc.png)    
+
 So we can run again `controllers\NestedBlocks` by typing again `http://localhost/nested_blocks` to obtain the same result of the previous page:   
 
 ![Model](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks04.png)
 
 ## Summary
+// TODO
