@@ -150,7 +150,85 @@ Now, if you will give a look inside the source code of the HTML that was dynamic
 </body>
 </html>
 ```
-// TODO
+Now for producing dinamically data regarding user roles we need to rearange the `views\NetsedBlocks` by adding the method,  `setUsersRoles($usersRoles)`, to handle the static block `UserEmailRoles` which dinamically will produce the differnet blocks `mark@email.comRoles`, `elen@email.comRoles`, and `john@email.comRoles`. Se the code below and also pay attention its comments:
+```php
+<?php
+
+namespace views;
+
+use framework\View;
+
+class NestedBlocks extends View
+{
+    /**
+     * @override framework\View __construct()
+     */
+    public function __construct($tplName = null)
+    {
+        if (empty($tplName)) {
+            $tplName = "/nested_blocks";
+        }
+        parent::__construct($tplName);
+    }
+
+    /**
+     * Shows the given $user in the block Users
+     * of tempalates\nested_blocks.html.tpl
+     *
+     * @param array $users Array of users in the format:
+     *                      array( array('Username'=>'','UserEmail'=>'') )
+     */
+    public function setUsersBlock($users)
+    {
+        $this->openBlock("Users");
+        foreach ($users as $user) {
+            $this->setVar("UserName", $user["UserName"]);
+            $this->setVar("UserEmail", $user["UserEmail"]);
+            $this->parseCurrentBlock();
+        }
+        $this->setBlock();
+    }
+
+    /**
+     * Shows the given $actions in the block UserActions
+     * of tempalates\nested_blocks.html.tpl
+     *
+     * @param array $actions Array of actions in the format:
+     *                       array( array('ActionName'=>'','ActionCaption'=>'') )
+     */
+    public function setUserActionsBlock($actions)
+    {
+        $this->openBlock("UserActions");
+        foreach ($actions as $action) {
+            $this->setVar("ActionName", $action["ActionName"]);
+            $this->setVar("ActionCaption", $action["ActionCaption"]);
+            $this->parseCurrentBlock();
+        }
+        $this->setBlock();
+    }
+
+    /**
+     * Shows the given $usersRoles in the block {UserEmail}Roles
+     * of tempalates\nested_blocks.html.tpl
+     *
+     * @param array $usersRoles Array of users roles  in the format:
+     *                         array ( array("UserEmail"=>'',"UserRoles"=> array(r1,r2...,rn)))
+     */
+    public function setUsersRoles($usersRoles)
+    {
+        foreach ($usersRoles as $userRoles ) {
+            $email = $userRoles["UserEmail"];
+            $roles = $userRoles["UserRoles"];
+            $this->openBlock("$email"."Roles");
+            foreach ($roles as $roleName) {
+                $this->setVar("UserRoleName", $roleName);
+                $this->parseCurrentBlock();
+            }
+            $this->setBlock();
+        }
+    }
+}
+```
 ## Summary
 
 ## Whats next
