@@ -42,12 +42,12 @@ We start by showing you the following `templates\nested_blocks.html.tpl`
 </body>
 </html>
 ```
-As you can guess from the code above the purpose of this template is to representing the static structure of a table of users and to show, for each user, a set of links for performing some actions on a user, e.g. send email, edit or delete the user data. Note that each user will share the same names of action links. Only links parameters will be different among users. 
+As you can guess from the code above the purpose of this template is to representing the static structure of a table of users and to show, for each user, a set of links for performing some actions, e.g. send email, edit or delete the user data. Note that each user will share the same names of action links. Only links parameters will be different among differnt users. 
        
-To achieve this goal, we nested the block `UserActions` inside the main block `Users` we used to show users. Then we designed inside `UserActions` the static representation of an unnumbered list of actions links. Also note that, like we have done for the user data,  we coded only the static representation of one action link by representing a call to `doAction()` method of `controller\NestedBlocks` controller and by passing it two parameters: the action name and the user email, their respectively designed by using `{ActionName}` and `{UserEmail}` placeholders.
-Pay also attention we used: 
-* the placeholder {CurrentAction} for dynamically showing an information about the link clicked by the user
-* the [global placeholder](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#special-placeholders) `{GLOBAL:SITEURL}` for getting the root URL of links that will be generated at runtime
+To achieve this goal, we nested the block `UserActions` inside the main block `Users` we used to show users list. Then we designed inside `UserActions` the static representation of an unnumbered list of actions links. Also note that, like we have done for the user data,  we coded only the static representation of one action link by representing a call to `doAction()` method of `controller\NestedBlocks` controller and by passing it two parameters: the action name and the user email, their respectively designed by using `{ActionName}` and `{UserEmail}` placeholders.
+Pay also attention that: 
+* We used the placeholder {CurrentAction} for dynamically showing an information about the link clicked by the user
+* We used the [global placeholder](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content#special-placeholders) `{GLOBAL:SITEURL}` for getting the root URL of links that will be generated at runtime
 
 The following picture shows you the output of the static design in which we highlighted with green the Users block and its inner block UserActions with red:   
 
@@ -114,7 +114,7 @@ class NestedBlocks extends View
 }
 ```
 
-Finally we code the following  `controllers\NestedBlocks` for providing users data, handling links actions, and for interacting with the previous View: 
+Finally, we code the `controllers\NestedBlocks` for providing the users' data, handling links actions, and for interacting with the previous view `views\NestedBlocks`: 
 
 ```php
 <?php
