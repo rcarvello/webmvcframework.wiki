@@ -2,7 +2,7 @@
 In this page, we are going to expose a little variation of the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks). We now consider the need of showing a set of custom values that must be assigned to each user we previously have shown.
 
 ## Nesting of blocks for showing a subset of custom values
-Now supposing the need of having a new column in the [previous table](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks) containing the user's skills. So we need to rearrange the template templates\nested_blocks.htpl.tpl in the following way:
+Now supposing the need of having a new column in the [previous table](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks) containing the user's roles of each user. So we need to rearrange the template templates\nested_blocks.htpl.tpl in the following way:
 
 ```html
 <!DOCTYPE html>
@@ -48,7 +48,108 @@ Now supposing the need of having a new column in the [previous table](https://gi
 </body>
 </html>
 ```
+In the table header, we simply added a new column containing the caption _Role_. In the body, we also added a new column but containing a new block. We assigned the name `{UserEmail}Roles` to this block with the purpose of dynamically generate many separate blocks of type '{UserEmail}Roles' for how many users will be shown in the table.   
 
+You can better understand this result by running `http://localhost/nested_blocks`. You will obtain:
+
+![netsed blocks](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks03.png)
+
+Now, if you will give a look inside the source code of the HTML that was dynamically generated (see the code below), you will find those blocks: `mark@email.comRoles`, `elen@email.comRoles`, `john@email.comRoles` 
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Users list</title>
+</head>
+<body>
+<h1>Users list</h1>
+<h3>Please, perform an action on user</h3>
+<table border="1">
+    <thead>
+    <tr>
+        <th>User</th>
+        <th>Email</th>
+        <th>Actions</th>
+        <th>Roles</th>
+    <tr>
+    </thead>
+    <tbody>
+    <!-- BEGIN Users -->
+    <tr>
+        <td>Mark</td>
+        <td>mark@email.com</td>
+        <td>
+            <ul>
+                <!-- BEGIN UserActions -->
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/email/mark@email.com">Send email</a> </li>
+                
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/edit/mark@email.com">Edit information</a> </li>
+                
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/erase/mark@email.com">Delete user</a> </li>
+                <!-- END UserActions -->
+            </ul>
+        </td>
+        <td>
+            <ul>
+                <!-- BEGIN mark@email.comRoles -->
+                <li>{UserRoleName}</li>
+                <!-- END mark@email.comRoles -->
+            </ul>
+        </td>
+    </tr>
+    
+    <tr>
+        <td>Elen</td>
+        <td>elen@email.com</td>
+        <td>
+            <ul>
+                <!-- BEGIN UserActions -->
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/email/elen@email.com">Send email</a> </li>
+                
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/edit/elen@email.com">Edit information</a> </li>
+                
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/erase/elen@email.com">Delete user</a> </li>
+                <!-- END UserActions -->
+            </ul>
+        </td>
+        <td>
+            <ul>
+                <!-- BEGIN elen@email.comRoles -->
+                <li>{UserRoleName}</li>
+                <!-- END elen@email.comRoles -->
+            </ul>
+        </td>
+    </tr>
+    
+    <tr>
+        <td>John</td>
+        <td>john@email.com</td>
+        <td>
+            <ul>
+                <!-- BEGIN UserActions -->
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/email/john@email.com">Send email</a> </li>
+                
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/edit/john@email.com">Edit information</a> </li>
+                
+                <li><a href="https://server.local/mvccourse/nested_blocks/do_action/erase/john@email.com">Delete user</a> </li>
+                <!-- END UserActions -->
+            </ul>
+        </td>
+        <td>
+            <ul>
+                <!-- BEGIN john@email.comRoles -->
+                <li>{UserRoleName}</li>
+                <!-- END john@email.comRoles -->
+            </ul>
+        </td>
+    </tr>
+    <!-- END Users -->
+    </tbody>
+</table>
+</body>
+</html>
+```
 ## Summary
 
 ## Whats next
