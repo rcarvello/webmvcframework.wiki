@@ -92,7 +92,7 @@ class NestedBlocks extends Controller
     {
         $this->view = new NestedBlockView();
         $this->model = new NestedBlockModel();
-        parent::__construct($this->view);
+        parent::__construct($this->view,$this->model);
 
         $actions = $this->model->getUserActions();
         $this->view->setUserActionsBlock($actions);
