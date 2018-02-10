@@ -229,6 +229,115 @@ class NestedBlocks extends View
     }
 }
 ```
+Finally we udate the `controllers\NestedBlocks` for providing users' roles data and for handling v`iews\NestedBlocks`
+
+```php
+<?php
+
+namespace controllers;
+
+use framework\Controller;
+use views\NestedBlocks as NestedBlockView;
+
+class NestedBlocks extends Controller
+{
+    /**
+     * @override framework\Controller __construct()
+     */
+    public function __construct()
+    {
+        $this->view = new NestedBlockView();
+        parent::__construct($this->view);
+
+        $actions = $this->getUserActions();
+        $this->view->setUserActionsBlock($actions);
+
+        $users = $this->getUsersData();
+        $this->view->setUsersBlock($users);
+
+        $usersRoles = $this->getUsersRoles();
+        $this->view->setUsersRoles($usersRoles);
+    }
+
+    /**
+     * Set the default behaviour when no actions is performed
+     */
+    protected function autorun($parameters = null)
+    {
+        $this->view->setVar("CurrentAction","Please, perform an action on user");
+    }
+
+    /**
+     * Provides users data.
+     *
+     * @return array  Array of users in the
+     *                format array( array('Username'=>'','UserEmai'=>'') )
+     */
+    private function getUsersData()
+    {
+        $users = array(
+            array('UserName' => 'Mark', 'UserEmail' => 'mark@email.com'),
+            array('UserName' => 'Elen', 'UserEmail' => 'elen@email.com'),
+            array('UserName' => 'John', 'UserEmail' => 'john@email.com')
+        );
+        return $users;
+    }
+
+
+    /**
+     * Provides users actions.
+     *
+     * @return array Array of actions in the format:
+     *                       array( array('ActionName'=>'','ActionCaption'=>'') )
+     */
+    private function getUserActions()
+    {
+        $userActions = array(
+            array("ActionName" => "email" ,"ActionCaption" => "Send email"),
+            array("ActionName" => "edit"  ,"ActionCaption" => "Edit information"),
+            array("ActionName" => "erase","ActionCaption" => "Delete user")
+        );
+        return $userActions;
+    }
+
+    /**
+     * Provides users roles.
+     *
+     * @return array Array of users roles in the format:
+     *                       array ( array("UserEmail"=>'',"UserRoles"=>array(r1,r2...,rn)))
+     */
+    private function getUsersRoles()
+    {
+        $usersRoles = array(
+                        array(  "UserEmail" => "mark@email.com",
+                                "UserRoles" => array("admin","webmaster","moderator")
+                        ),
+                        array(  "UserEmail" => "elen@email.com",
+                                "UserRoles" => array("editor","webmaster","user")
+                        ),
+                        array(  "UserEmail" => "john@email.com",
+                                "UserRoles" => array("user","editor")
+                        )
+                    );
+        return $usersRoles;
+    }
+
+
+    /**
+     * Performs the given action on a given user.
+     *
+     * @param string $actionName The action to performs
+     * @param string $userEmail The user email on which to perform the action
+     */
+    public function doAction($actionName,$userEmail)
+    {
+        $currentAction = "Current action: $actionName on user $userEmail";
+        $this->view->setVar("CurrentAction",$currentAction);
+        $this->render();
+    }
+}
+```
+
 ## Summary
 
 ## Whats next
