@@ -54,7 +54,7 @@ You can better understand this result by running `http://localhost/nested_blocks
 
 ![netsed blocks](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks03.png)
 
-Now, if you will give a look inside the source code of the HTML that was dynamically generated (see the code below), you will find those blocks: `mark@email.comRoles`, `elen@email.comRoles`, `john@email.comRoles` 
+Now, if you will give a look inside the source code of the HTML that was dynamically generated (see the code below), you will find these blocks named `mark@email.comRoles`, `elen@email.comRoles`, and `john@email.comRoles` 
 
 ```html
 <!DOCTYPE html>
