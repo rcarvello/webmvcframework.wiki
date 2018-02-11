@@ -5,7 +5,7 @@ It is worthwhile to observe that the decomposition into the three components of 
 
 ## WebMVC Model
 
-In WebMVC, the instantiation of a model is similar to that of a controller or a view; in fact, it is sufficient to extend the `framework\Model` class. As an example, we can further discuss the problem of showing a list of people in a browser. In the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-custom-values), the list of users, actions, and roles were taken from the controller; while this could be convenient when the problem to solve is of small dimension (we could do without the model), it is more frequent the case where the data are managed by the model. So we can build a `models\NestedBlocks` in this way:
+In WebMVC, the instantiation of a model is similar to that of a controller or a view; in fact, it is sufficient to extend the `framework\Model` class. As an example, we can further discuss the problem of showing a list of people in a browser. In the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks#nesting-of-blocks-for-showing-a-subset-of-custom-values), the list of users, actions, and roles were taken from the controller; while this could be convenient when the problem to solve is of small dimension (we could do without the model), it is more frequent the case where the data are managed by the model. So we can build a news class, `models\NestedBlocks`, in this way:
 
 ```php
 namespace models;
