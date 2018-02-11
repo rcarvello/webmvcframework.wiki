@@ -150,7 +150,7 @@ Now, if you will give a look inside the source code below, regarding the HTML th
 </body>
 </html>
 ```
-Now, by having distinct blocks regarding each user's roles, for dinamically assegnin them their respective set of values,  we need to rearange the `views\NetsedBlocks` by adding the method `setUsersRoles($usersRoles)`. Se the code below and also pay attention to its comments:
+Now, by having distinct blocks regarding each user's roles, for dinamically assegnin them their respective set of values,  we need to rearange the `views\NetsedBlocks` by adding the method `setUsersRoles($usersRoles)`. See the code below and also pay attention to its comments:
 ```php
 <?php
 
@@ -229,7 +229,7 @@ class NestedBlocks extends View
     }
 }
 ```
-Finally we udate the `controllers\NestedBlocks` for providing users' roles data and for handling v`iews\NestedBlocks`
+Finally we udate the `controllers\NestedBlocks` for providing users' roles data and for handling the View
 
 ```php
 <?php
@@ -343,7 +343,7 @@ Now by running `http://localhost/nested_blocks` you will see the following resul
 
 
 ## Insight the example
-Keep in mind that when you nesting of blocks you have to manage the correct sequence on how to produce the repetitions of the data in order to obtain the desired output. In this example, in fact, when coding the controller `__construct`, we first generated the data relating to the _actions_ common to each _user_. Then we produced the _list of users_, also producing distinct blocks for each user's specific roles. Finally, we have enhanced the _roles_ for each distinct block in the format UserEmailRole. If you try to change this sequence, the obtained output may not be correct.
+Keep in mind that when you nesting of blocks you have to manage the correct sequence on how to produce the repetitions of the data in order to obtain the desired output. In this example, in fact, when coding the controller `__construct`, we first generated the data relating to the _actions_ common to each _user_. Then we produced the _list of users_, also producing distinct blocks for each user's specific roles. Finally, we have enhanced the _roles_ for each distinct block in the format UserEmailRole. If you try to change this sequence, the result could not be correct.
 
 ## Summary
 In this page, we discussed another dynamic behavior you can obtain when using the nesting of blocks. Although we used the nesting of blocks, or even blocks in general, to produce simple HTML list, you must take in consideration that you can apply them on different GUI components like, for example, options' list, radio buttons, check boxes, divs and so on.
