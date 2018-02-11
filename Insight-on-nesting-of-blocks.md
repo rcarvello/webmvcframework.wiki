@@ -2,7 +2,7 @@
 In this page, we are going to expose a little variation of the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks). We now consider the need of showing a set of custom values that must be assigned to each user we previously have shown.
 
 ## Nesting of blocks for showing a subset of custom values
-Now supposing the need of having a new column in the [previous table](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks) containing the user's roles of each user. So we need to rearrange the template templates\nested_blocks.htpl.tpl in the following way:
+Now supposing the need of adding a new column to the [previous table](https://github.com/rcarvello/webmvcframework/wiki/Nesting-of-blocks) containing distinct roles for each user. So we need to rearrange the template templates\nested_blocks.htpl.tpl in the following way:
 
 ```html
 <!DOCTYPE html>
@@ -48,13 +48,13 @@ Now supposing the need of having a new column in the [previous table](https://gi
 </body>
 </html>
 ```
-In the table header, we simply added a new column containing the caption _Role_. In the body, we also added a new column but containing a new block. We assigned the name `{UserEmail}Roles` to this block with the purpose of dynamically generate many separate blocks of type '{UserEmail}Roles' for how many users will be shown in the table.   
+In the table header, we simply added a new column containing the caption _Role_. In the body, we also added a new column but containing a new block. We assigned the name `{UserEmail}Roles` to this block with the purpose of dynamically generate many distinct block name, in the format 'UserEmailRoles', for how many users will be shown in the table.   
 
 You can better understand this result by running `http://localhost/nested_blocks`. You will obtain:
 
 ![netsed blocks](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks03.png)
 
-Now, if you will give a look inside the source code of the HTML that was dynamically generated (see the code below), you will find these blocks named `mark@email.comRoles`, `elen@email.comRoles`, and `john@email.comRoles` 
+Now, if you will give a look inside the source code below, regarding the HTML that was dynamically generated, you will find these blocks named `mark@email.comRoles`, `elen@email.comRoles`, and `john@email.comRoles`:
 
 ```html
 <!DOCTYPE html>
@@ -150,7 +150,7 @@ Now, if you will give a look inside the source code of the HTML that was dynamic
 </body>
 </html>
 ```
-Now for producing dinamically data regarding user roles we need to rearange the `views\NetsedBlocks` by adding the method,  `setUsersRoles($usersRoles)`, to handle the static block `UserEmailRoles` which dinamically will produce the differnet blocks `mark@email.comRoles`, `elen@email.comRoles`, and `john@email.comRoles`. Se the code below and also pay attention to its comments:
+Now, by having distinct blocks regarding each user's roles, for dinamically assegnin them their respective set of values,  we need to rearange the `views\NetsedBlocks` by adding the method `setUsersRoles($usersRoles)`. Se the code below and also pay attention to its comments:
 ```php
 <?php
 
