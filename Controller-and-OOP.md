@@ -1,6 +1,6 @@
 ## Introduction
 In OOP we build classes following the principle of the _**single responsibility**_ that states that every module or class should have responsibility over a single part of the functionality provided by the software and that responsibility should be entirely encapsulated by the class.   
-In this section, you will learn how to use the OOP inheritance and method overriding to handle, generalize, reuse and extend a controller responsibility.  Although all the following examples are focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model classes of WevMVC (which we will discuss later).
+In this section, you will learn how to use the OOP inheritance and method overriding to handle, generalize, reuse and extend a controller responsibility.  Although all the following examples are focused on the Controller, all of the concepts inherent the OOP can also be applied to the development of the View and Model classes of WebMVC (which we will discuss later).
 
 ## OOP inheritance and methods overriding
 In the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Controller#insights-controller-and-object-methods), we used the **OOP inheritance** to take the advantages of extending the "_abstract responsibilities_" of `framework\Controller` class to "_custom and specialized responsibilities_" of the concrete `controllers\HelloWorld` class.   
