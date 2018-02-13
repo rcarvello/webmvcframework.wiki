@@ -137,6 +137,29 @@ So we can run again `controllers\NestedBlocks` by typing  `http://localhost/nest
 ![Model](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks04.png)
 
 ## Summary
-// TODO
+By using model, the controller must now take into account the coordination of view and model following these steps:
+
+* Link the variable `$this->view` and `$this->model` to the corresponding class instances passing them to the constructor of the framework\Controller class
+* Use the instantiated model and view to retrieve and visualize the array of data provided by the Model
+
+Summary the controller, retrieve the data from the model; then, calling the view, it arranges the presentation. 
+Note that the code of view and the corresponding template are unchanged.
+
+By introducing the Model you can now better understand the **WebMVC architecture** that separates an application into four layers: Model, View, Template, and Controller.
+
+* **Model**: Model represents the shape of the data and business logic. It maintains the data of the application. Model objects retrieve and store model state in some data structures like a database, array and so on.   
+Model is a data and business logic.
+
+* **View**: View handles the user interface. View display data using Model and Template to the user and also enables them to submit an update on data. These requests will be later interceped and managed by the controller.   
+View is a User Interface logic to provide data dinamically.
+
+
+* **Template**: Templates provides the static GUI design. A template is used by the View to generate dynamic web pages also by consuming data provided by the Model.   
+Template is the User Interface design.
+
+* **Controller**: Controller handles the user request. Typically, a user interacts with View, which in-tern raises appropriate URL request, this request will be handled by a controller. The controller renders the appropriate view with the model data as a response.   
+Controller is a request handler.
+
+The following figure summarizes the interaction between Model, View, Template, and Controller.  
 
 ## Whats next
