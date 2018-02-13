@@ -162,4 +162,7 @@ Controller is a request handler.
 
 The following figure summarizes the interaction between Model, View, Template, and Controller.  
 
+![MVC Request](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/request-handling-in-webmvc.png)
+
 ## Whats next
+Having in mind the role of a Model and how to use it in the MVC architecture, we can now introduce the frequent data structures managed by WebMVC Model: [MySQL database](#)
