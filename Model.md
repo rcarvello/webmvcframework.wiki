@@ -151,14 +151,14 @@ By introducing the Model you can now better understand the **WebMVC architecture
 Model is a data and business logic.
 
 * **View**: View handles the user interface. View display data using Model and Template to the user and also enables them to submit an update on data. These requests will be later interceped and managed by the controller.   
-View is a User Interface logic to provide data dinamically.
+View is a User Interface logic to provide data dynamically.
 
 
 * **Template**: Templates provides the static GUI design. A template is used by the View to generate dynamic web pages also by consuming data provided by the Model.   
 Template is the User Interface design.
 
 * **Controller**: Controller handles the user request. Typically, a user interacts with View, which in-tern raises appropriate URL request, this request will be handled by a controller. The controller renders the appropriate view with the model data as a response.   
-Controller is a request handler.
+Controller is a request handler and a coordinator for Model and View.
 
 The following figure summarizes the interaction between Model, View, Template, and Controller.  
 
