@@ -137,7 +137,7 @@ So we can run again `controllers\NestedBlocks` by typing  `http://localhost/nest
 ![Model](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks04.png)
 
 ## Summary
-By using model, the controller must now take into account the coordination of view and model following these steps:
+By using Model, the Controller must now take into account the coordination of View and Model following these steps:
 
 * Link the variable `$this->view` and `$this->model` to the corresponding class instances passing them to the constructor of the framework\Controller class
 * Use the instantiated model and view to retrieve and visualize the array of data provided by the Model
