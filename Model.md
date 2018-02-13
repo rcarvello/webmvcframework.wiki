@@ -72,8 +72,9 @@ class NestedBlocks extends Model
 ```
 By using the new class `models\NestedBlocks`, in which we coded methods for providing all the necessary data,  we can now  refactor the `controllers\NestedBlocks` by:
 * Adding a reference to `models\NestedBlocks` 
-* Eliminating its previos methods getUsersData(), getUserActions(), and getUsersRoles() because they are now provided by `models\NestedBlocks`
-Se the code below:
+* Eliminating its protected methods `getUsersData()`, `getUserActions()`, and `getUsersRoles()` because they are now provided by `models\NestedBlocks` as public services.   
+
+Se the code below for the new version of `controllers\NestedBlocks` :
 ```php
 <?php
 
