@@ -1,6 +1,6 @@
 ## Introduction
 
-In an MVC software architecture, a model is a component that has the responsibility for data management. In other words, the model maintains a repository of data and provides the methods for data recording and retrieval.
+In an MVC software architecture, a Model is a component that has the responsibility for data management. In other words, the model maintains a repository of data and provides the methods for data recording and retrieval.
 It is worthwhile to observe that the decomposition into the three components of an MVC architecture reflects the approach of _divide et impera_ in which the controller assumes the role of coordinator that assigns the tasks of data management and data presentation to the model and view components respectively. 
 
 ## WebMVC Model
