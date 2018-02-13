@@ -349,4 +349,4 @@ Keep in mind that when you nesting of blocks you have to manage the correct sequ
 In this page, we discussed another dynamic behavior you can obtain when using the nesting of blocks. Although we used the nesting of blocks, or even blocks in general, to produce simple HTML list, you must take in consideration that you can apply them on different GUI components like, for example, options' list, radio buttons, check boxes, divs and so on.
 
 ## Whats next
-In the next page, we starting to introduce another important entity of MVC design pattern: the [Model](#)
+In the next page, we starting to introduce another important entity of MVC design pattern: the [Model](https://github.com/rcarvello/webmvcframework/wiki/Model)
