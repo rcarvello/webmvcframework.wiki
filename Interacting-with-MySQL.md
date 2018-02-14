@@ -47,8 +47,8 @@ The following figure shows the database schema and tables' relationships:
 
 ![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
 
-Note that, when we design the database, we are user lowercase and underscores, rather the camelCase or PascalCase naming convention. This convention is widely adopted in the MySQL design . 
-To build the schema use the following `mvc_wiki_db,sql` MySQL script:
+Note that, when we design the database, we use lowercase and underscores, rather the camelCase or PascalCase naming convention. This convention is widely adopted in the MySQL design. 
+To build the schema use the following `mvc_wiki_db.sql` MySQL script:
 ```sql
 -- MySQL Script for mvc_wiki database
 
@@ -150,6 +150,9 @@ INSERT INTO `users_roles` (`user_id`, `role_id`) VALUES (3, 2);
 INSERT INTO `users_roles` (`user_id`, `role_id`) VALUES (3, 1);
 COMMIT;
 ```
+To create the schema on your MySQL database open a  command line prompt and type:   
+
+`mysql -uYOUR_USER -pYOUR_PASSWORD <mvc_wiki_db.sql`
 
 // TODO
 
