@@ -74,7 +74,7 @@ By using the new class `models\NestedBlocks`, in which we coded methods for prov
 * Adding a reference to `models\NestedBlocks` 
 * Eliminating its protected methods `getUsersData()`, `getUserActions()`, and `getUsersRoles()` because they are now provided by `models\NestedBlocks` as public services.   
 
-Se the code below for the new version of `controllers\NestedBlocks` :
+See the code below for the new version of `controllers\NestedBlocks` :
 ```php
 <?php
 
