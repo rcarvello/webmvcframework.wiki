@@ -5,9 +5,9 @@ WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction wi
 We can modify the [previous example]() and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
 * WebMVC uses PHP `\MySqli` to interact with MySQL database
 * The `framework\Model` attribute `$sql`, and the methods `updateResultSet()`, and `getResultSet()` are designed for: 
-  * `$sql` is a Model class attribute to store any valid SQL statement, e.g SELECT query, INSERT, UPDATE and so on. 
-  * `updateResultSet() ` executes a SQL statement previously stored in the variable `$sql`
-  * `getResultSet() ` returns the result set of the executed SQL statement by means of `updateResultSet()`
+  * `Model->$sql` is a class attribute to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE and so on. 
+  * `Model->updateResultSet() ` executes a SQL statement previously stored in the attribute `Model->$sql`
+  * `Model->getResultSet() ` returns the result set of the executed SQL statement by means of `Model->updateResultSet()`
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME** and **DBPORT**.    
 The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
