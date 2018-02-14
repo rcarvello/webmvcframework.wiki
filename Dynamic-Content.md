@@ -82,7 +82,7 @@ For example, if you design the placeholder `{GLOBAL:WELCOMEMESSAGE}` inside a te
 
 ## Understanding Blocks
 A block is a generic HTML text encapsulated inside two special HTML comments. A block, like a placeholder, is also located somewhere in the template. The content of a block can also contain placeholders.   
-For example to define a block named "Users" located somewhere in a new teplate named `templates\user_manager.html.tpl` see the code below:   
+For example we now define a block named "Users" located somewhere in a new template named `templates\user_manager.html.tpl`. See the code below:      
 
 ```html
 <!DOCTYPE html>
@@ -209,7 +209,7 @@ The static output is:
       </tbody>
     </table>   
 
-As you guess from the output we built a static strucure  that predisposes the creation of a user list highlighting, for each user, name, email and more a bulleted list of skills.    
+As you can guess from the output we built a static strucure  that predisposes the creation of a user list, highlighting, for each user, name, email and more a bulleted list of skills.    
 
 > By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. 
 
