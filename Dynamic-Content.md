@@ -32,9 +32,9 @@ The static output of a template like this is:
 
 ![placeholder](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/placeholder.png)
 
-As you guess from the output we built a static structure that predisposes the showing of a name dynamically.  
+As you can guess from the output, we built a static structure that predisposes the dynamically showing of a username.  
 
-The role of a placeholder is to statically represent a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time,  is bound to a value.  
+The role of a placeholder is to statically represent a place inside the HTML page where a value will be dynamically shown at run-time by the View. In other terms, a placeholder, at run-time, is bound to a value.  
 
 > Note that placeholder doesn't invalidate HTML syntax. It doesn't introduce any new tags or pseudo code. It'is a simple string enclosed in braces.    
 
@@ -48,7 +48,7 @@ WebMVC provides you with some special types of placeholders you can define at de
 * GLOBAL placeholders
 * RESOURCE placeholders
 
-**Global placeholders** are simply PHP constants in the format, `GLOBAL_constant-name ` you can define into the special framework configuration file `config\globals.config.php` (pay attention to the comments):
+**Global placeholders** are simply PHP constants in the format, `GLOBAL_constant-name ` you can define into a special framework configuration file: `config\globals.config.php` (pay attention to the comments)   
 
 ```php
 <?php
