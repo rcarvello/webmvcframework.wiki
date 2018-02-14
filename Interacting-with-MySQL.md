@@ -36,8 +36,21 @@ define("DBNAME","YOUR_DB_NAME");
 define('DBPORT', '3306');
 ```
 
-In this example, we modify the models\NestedBlocks model classes by taking a set of users from a database. We assume the availability of the following table called "user" containing the same data of the array $users shown above.    
+In this example, we modify the models\NestedBlocks model classes by retrieve data from some database tables. 
+We assume:
+* the availability of a relational database schema, named _mvc_wiki_, containing tables for managing users and roles.
+* the availability of a table called _user_ containing the same data of the array `$users` shown above
+* the availability of a table called _application_role_ containing all available application roles that could be assigned to a user
+* the availability of a table called _users_roles_ containing roles of each user with the same data of the array `$usersRoles` shown above
 
+The following figure shows the database schema and tables' relationships:  
+
+![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
+
+To build the schema use the following `mvc_wiki_db,sql` MySQL script:
+```sql
+
+```
 
 // TODO
 
