@@ -1,14 +1,15 @@
 ## Introduction
-WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction with MySQL. In this page, we show you the basic step of connecting to a MySQL database and retrieving data.
+WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction with MySQL. In this page, we show you the basic step for creating, connecting and using a MySQL database and also for retrieving data.
 
 ## MySQL interaction
-We can modify the [previous example]() and retrieve the array of users from a database. Before we do so, it must be taken into account that: 
-* WebMVC uses `\MySqli` to interact with the database
+We can modify the [previous example]() and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
+* WebMVC uses PHP `\MySqli` to interact with MySQL database
 * The `framework\Model` attribute `$sql`, and the methods `updateResultSet()`, and `getResultSet()` are designed for: 
-  * `$sql` is Model public atribute to store any valid SQL statement, e.g SELECT query, INSERT, UPDATE and so on. 
+  * `$sql` is a Model class attribute to store any valid SQL statement, e.g SELECT query, INSERT, UPDATE and so on. 
   * `updateResultSet() ` executes a SQL statement previously stored in the variable `$sql`
-  * `getResultSet() ` returns the result set of the executed SQL statement by means of `updateResultSet() `
-* You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME** and **DBPORT**. The code belowe shows the section of `config\application.config.php` regarding MySQL configuration:
+  * `getResultSet() ` returns the result set of the executed SQL statement by means of `updateResultSet()`
+* You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME** and **DBPORT**.    
+The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
 ```php
 /**
@@ -40,15 +41,17 @@ In this example, we modify the models\NestedBlocks model classes by retrieve dat
 We assume:
 * the availability of a relational database schema, named _mvc_wiki_, containing tables for managing users and roles.
 * the availability of a table called _user_ containing the same data of the array `$users` shown in the [previous example](#)
-* the availability of a table called _application_role_ containing all available application roles that could be assigned to a user
-* the availability of a table called _users_roles_ containing roles of each user and reflecting the same roles assignment we did in the array `$usersRoles` shown in the [example before](#)   
+* the availability of a table called _application_role_ containing all available application roles that can be assigned to a user
+* the availability of a table called _users_roles_ containing roles of each user and also reflecting the same roles assignment we did in the array `$usersRoles` shown in the [example before](#)   
 
 The following figure shows the database schema and tables' relationships:  
 
 ![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
 
-Note that, when we design the database, we use lowercase and underscores, rather the camelCase or PascalCase naming convention. This convention is widely adopted in the MySQL design. 
-To build the schema use the following `mvc_wiki_db.sql` MySQL script:
+Note that, when we design the database, we use _lowercase_ and _under_scores_, rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design.    
+
+To build the schema you can use the following `mvc_wiki_db.sql` MySQL script:   
+
 ```sql
 -- MySQL Script for mvc_wiki database
 
@@ -137,7 +140,7 @@ COMMIT;
 
 
 -- -----------------------------------------------------
--- Data for table `users_roles`
+-- Sample data for table `users_roles`
 -- -----------------------------------------------------
 START TRANSACTION;
 INSERT INTO `users_roles` (`user_id`, `role_id`) VALUES (1, 5);
@@ -150,9 +153,9 @@ INSERT INTO `users_roles` (`user_id`, `role_id`) VALUES (3, 2);
 INSERT INTO `users_roles` (`user_id`, `role_id`) VALUES (3, 1);
 COMMIT;
 ```
-To create the schema on your MySQL database open a  command line prompt and type:   
+To create the schema on your MySQL database open a command line prompt and type (be sure the mysql excutable file is in your PATH):   
 
-`mysql -uYOUR_USER -pYOUR_PASSWORD <mvc_wiki_db.sql`
+`mysql -uYOUR_USER -pYOUR_PASSWORD < mvc_wiki_db.sql`
 
 // TODO
 
