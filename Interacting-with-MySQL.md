@@ -28,7 +28,7 @@ define("DBPASSWORD","YOUR_PASSWORD");
 /**
  *  MySQL Database
  */
-define("DBNAME","mrp");
+define("DBNAME","YOUR_DB_NAME");
 /**
  *  MySQL Port
  */
