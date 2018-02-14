@@ -209,7 +209,7 @@ The static output is:
       </tbody>
     </table>   
 
-As you can guess from the output we built a static structure that predisposes the creation of a user list, highlighting, for each user, name, email and more a bulleted list of skills.    
+As you can guess from the output we built a static structure that predisposes the creation of a users list, highlighting, for each user, name, email and more a bulleted list of skills.    
 
 > By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. 
 
