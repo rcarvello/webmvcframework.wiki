@@ -131,15 +131,15 @@ The static output of this template is:
       </tbody>
     </table>
 
-As you guess from the output we built a static structure that predisposes the creation of a user list highlighting, for each user, name and email.   
+As you can guess from the output we built a static structure that predisposes the creation of a user list highlighting, for each user, name, and email.   
 
-A block has different roles. Statically it just represents a place inside the HTML page where live some text. This text may be characterized by any type of HTML/CSS/JavaScript code, also containing placeholders. At run-time, the View can perform many actions against this static text (doing a different purpose to the text):  
+A block has different roles. Statically it just represents a place inside the HTML page where live some text. This text may be characterized by any type of HTML/CSS/JavaScript code, also containing placeholders. At run-time, the View can perform many actions against a block by doing different purposes to its text:  
 
 * It can dynamically assign values to its placeholders
-* It can dynamically repeat N times this static text
-* It can dynamically repeat N times this static text by dynamically assigning at each repetition some values to placeholders which it contains
-* It can dynamically replace this text with another one 
-* It can hide this text   
+* It can dynamically repeat N times its static text content
+* It can dynamically repeat N times its static text by dynamically assigning, at each repetition, some values to placeholders which it contains
+* It can dynamically replace its text content with another one 
+* It can hide its text   
  
 > Note that block doesn't invalidate HTML syntax. It doesn't introduce any new tags. It is text/HTML code enclosed in HTML comments.  
 
@@ -209,14 +209,14 @@ The static output is:
       </tbody>
     </table>   
 
-As you can guess from the output we built a static strucure  that predisposes the creation of a user list, highlighting, for each user, name, email and more a bulleted list of skills.    
+As you can guess from the output we built a static structure that predisposes the creation of a user list, highlighting, for each user, name, email and more a bulleted list of skills.    
 
 > By using blocks, placeholders, and the View you will able to implement different types of the dynamism of web pages, such as data tables, numbered and unnumbered lists, options select, divs repetition, content hiding and much more. 
 
 We will give you some practical examples on the [block page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks) about the dynamic handling of blocks and placeholders.
 
 ## Summary
-You learned how before beginning to generate dynamic content, WebMVC requires you must give a static representation of it by using Placeholders and Blocks.
+You learned that, before beginning to generate dynamic content, WebMVC requires you must give a static representation of it by using Placeholders and Blocks.
 
 ## Whats next
 In the [next section](https://github.com/rcarvello/webmvcframework/wiki/Handling-placeholders), we start to speak how a View can dynamically assign some values to the static content of placeholder 
