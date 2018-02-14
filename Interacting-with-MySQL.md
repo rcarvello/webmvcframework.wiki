@@ -5,7 +5,7 @@ WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction wi
 We can modify the [previous example]() and retrieve the array of users from a database. Before we do so, it must be taken into account that: 
 * WebMVC uses `\MySqli` to interact with the database
 * The `framework\Model` attribute `$sql`, and the methods `updateResultSet()`, and `getResultSet()` are designed for:
-  * `updateResultSet() ` executes a query previously stored in the variable `$this->sql`
+  * `updateResultSet() ` executes a query previously stored in the variable `$sql`
   * `getResultSet() ` returns the result set of the executed query by means of `updateResultSet() `
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME** and **DBPORT**. The code belowe shows the section of `config\application.config.php` regarding MySQL configuration:
 
@@ -36,52 +36,7 @@ define('DBPORT', '3306');
 ```
 
 In this example, we modify the models\NestedBlocks model classes by taking a set of users from a database. We assume the availability of the following table called "user" containing the same data of the array $users shown above.
-
-* user    -> table name
-* name    -> the first attribute with the person name
-* surname -> the second attribute with the family name
-
-For the sake of simplicity, we change only the methods of the previous classes:
-
-```php
-//getPeople method of model\UserList class
-public function getUsers() {
-    $this->sql = "SELECT * FROM people";
-    $this->updateResultSet();
-    return $this->getResultSet();
-}
-```
-
-```php
-//showPeople method of controllers\UserList class
-public function showUsers() {
-   $userResultSet = $this->model->getUsers();
-   $this->view->setUserBlock($userResultSet);
-   $this->render();
-}
-```
-
-```php
-//setUserBlock method of views\UserList class
- public function setUserBlock($userResultSet) {
-    $this->openBlock("Users");
-    while ($people = $userResultSet->fetch_object()) {
-       $this->setVar("FirstName", $people->name);
-	   $this->setVar("LastName", $people->surname);
-       $this->parseCurrentBlock();
-    }
-    $this->setBlock();
-} 
-```
-What if you want to execute a SQL query that is different from a select?
-You can use the query method of the model. For example to insert a person called "George" in the people table you should use:
-
-`$this->query("insert into people(name) VALUES('George')")`. 
-
-The query method can execute every type of SQL operation (e.g. insert, update, select etc). This method can return:
-* false, if an error occurred
-* true, if no error occurred and the query is not a select
-* a result set if no error occurred and the query is a select
+// TODO
 
 ## Summary
 
