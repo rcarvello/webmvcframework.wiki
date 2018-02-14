@@ -35,7 +35,9 @@ define("DBNAME","mrp");
 define('DBPORT', '3306');
 ```
 
-In this example, we modify the models\NestedBlocks model classes by taking a set of users from a database. We assume the availability of the following table called "user" containing the same data of the array $users shown above.
+In this example, we modify the models\NestedBlocks model classes by taking a set of users from a database. We assume the availability of the following table called "user" containing the same data of the array $users shown above.    
+
+
 // TODO
 
 ## Summary
