@@ -4,9 +4,10 @@ WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction wi
 ## MySQL interaction
 We can modify the [previous example]() and retrieve the array of users from a database. Before we do so, it must be taken into account that: 
 * WebMVC uses `\MySqli` to interact with the database
-* The `framework\Model` attribute `$sql`, and the methods `updateResultSet()`, and `getResultSet()` are designed for:
-  * `updateResultSet() ` executes a query previously stored in the variable `$sql`
-  * `getResultSet() ` returns the result set of the executed query by means of `updateResultSet() `
+* The `framework\Model` attribute `$sql`, and the methods `updateResultSet()`, and `getResultSet()` are designed for: 
+  * `$sql` is Model public atribute to store any valid SQL statement, e.g SELECT query, INSERT, UPDATE and so on. 
+  * `updateResultSet() ` executes a SQL statement previously stored in the variable `$sql`
+  * `getResultSet() ` returns the result set of the executed SQL statement by means of `updateResultSet() `
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME** and **DBPORT**. The code belowe shows the section of `config\application.config.php` regarding MySQL configuration:
 
 ```php
