@@ -231,9 +231,9 @@ SQL;
         //   users_roles table.
         $this->sql = <<<SQL
         SELECT 
-            user.user_id as UserId,
-            user.user_email AS UserEmail,
-            application_role.role_name AS RoleName 
+            user.user_id,
+            user.user_email,
+            application_role.role_name 
         FROM 
             user
                 JOIN users_roles ON ((user.user_id = users_roles.user_id)) 
@@ -242,28 +242,24 @@ SQL;
             application_role.role_id DESC 
 SQL;
         $this->updateResultSet();
-        $results = $this->getResultSet();
+        $mySqlResults = $this->getResultSet();
 
         // Initializing an empty array for storing users roles
         $usersRoles= array();
 
-        if ($results) {
-            while ($users_roles = $results->fetch_object()) {
-                $userId=$users_roles->UserId;
-                $userEmail=$users_roles->UserEmail;
-                $userRoleName=$users_roles->RoleName;
-
-                // Add UserEmail  to  $usersRoles array()
+        if ($mySqlResults) {
+            while ($row = $mySqlResults->fetch_array()) {
+                $userId=$row["user_id"];
+                $userEmail=$row["user_email"];
+                $userRoleName=$row["role_name"];
+                
+                // Adds email to $usersRoles array
                 $usersRoles[$userId]["UserEmail"]=$userEmail;
 
-                // Adds roles to each UserEmail in $usersRoles
-                if ($userEmail == $usersRoles[$userId]["UserEmail"]){
-                    $usersRoles[$userId]["UserRoles"][] = $userRoleName;
-                }
-
+                // Adds role to $usersRoles array
+                $usersRoles[$userId]["UserRoles"][] = $userRoleName;
             }
         }
-
         return !empty($usersRoles)? $usersRoles : false;
     }
 
