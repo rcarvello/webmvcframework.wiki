@@ -2,7 +2,7 @@
 WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction with MySQL. In this page, we show you the basic step for creating, connecting and using a MySQL database and also for retrieving data.
 
 ## MySQL interaction
-We can modify the [previous example]() and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
+We can modify the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Model) and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
 * WebMVC uses PHP `\MySqli` to interact with MySQL database
 * The `framework\Model` attribute `$sql`, and the methods `updateResultSet()`, and `getResultSet()` are designed for: 
   * `Model->$sql` is a class attribute to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE and so on. 
@@ -40,9 +40,9 @@ define('DBPORT', '3306');
 In this example, we modify the `models\NestedBlocks` for enable it to retrieve data from some database tables. 
 We assume:
 * the availability of a relational database schema, named _mvc_wiki_, containing tables and data for managing users and roles.
-* the availability of a table called _user_ containing the same data of the array `$users` shown in the [previous example](#)
+* the availability of a table called _user_ containing the same data of the array `$users` shown in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Model)
 * the availability of a table called _application_role_ containing all available application roles that can be assigned to a user
-* the availability of a table called _users_roles_ containing roles of each user and also reflecting the same roles assignment we did in the array `$usersRoles` shown in the [example before](#)   
+* the availability of a table called _users_roles_ containing roles of each user and also reflecting the same roles assignment we did in the array `$usersRoles` shown in the [example before](https://github.com/rcarvello/webmvcframework/wiki/Model)   
 
 The following figure shows the database schema and tables' relationships requirements:  
 
