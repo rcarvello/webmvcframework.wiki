@@ -157,7 +157,107 @@ To create the schema on your MySQL database open a command line prompt and type 
 
 `mysql -uYOUR_USER -pYOUR_PASSWORD < mvc_wiki_db.sql`
 
-// TODO
+Now we can modify the models\NestedBlocks by update `getUsersData()` `getUsersRoles()` with database access PHP instructions for retrieving information. Pay attention that we need to returns data retrieved from the DB by using arrays also having the same formats required by the views\NestedBlocks. See the code below:
+```php
+<?php
+namespace models;
+
+use framework\Model;
+
+class NestedBlocks extends Model
+{
+
+    /**
+     *  Retrieves users from db
+     *
+     * @return array|false Array of users in the format:
+     *                     array( array('Username'=>'','UserEmai'=>'') )
+     *                     Returns false when no data found
+     */
+    public function getUsersData()
+    {
+        // Notice: we use PHP HereDoc to specify the SQL string
+        $this->sql = <<<SQL
+        SELECT 
+            user_name as UserName,
+            user_email as UserEmail
+        FROM
+            user;
+SQL;
+        $this->updateResultSet();
+        // The mysqli result set already has the format:
+        // array( array('Username'=>'','UserEmai'=>'') )
+        return $this->getResultSet();
+    }
+
+    /**
+     * Provides users actions.
+     *
+     * @return array Array of actions in the format:
+     *               array( array('ActionName'=>'','ActionCaption'=>'') )
+     */
+    public function getUserActions()
+    {
+        $userActions = array(
+            array("ActionName" => "email" ,"ActionCaption" => "Send email"),
+            array("ActionName" => "edit"  ,"ActionCaption" => "Edit information"),
+            array("ActionName" => "erase","ActionCaption" => "Delete user")
+        );
+
+        return $userActions;
+    }
+
+    /**
+     * Retrieves users' roles from db.
+     *
+     * @return array|false Array of users roles in the format:
+     *                     array(array("UserEmail"=>'',"UserRoles"=>array(r1,r2...,rn)))
+     *                     Returns false when no data found
+     */
+    public function getUsersRoles()
+    {
+
+        // Notice: we use PHP HereDoc to specify the SQL string
+        $this->sql = <<<SQL
+        SELECT 
+            user.user_id as UserId,
+            user.user_email AS UserEmail,
+            application_role.role_name AS RoleName 
+        FROM 
+            user
+                JOIN users_roles ON ((user.user_id = users_roles.user_id)) 
+                JOIN application_role ON ((users_roles.role_id = application_role.role_id))
+        ORDER BY 
+            application_role.role_id DESC 
+SQL;
+        $this->updateResultSet();
+        $results = $this->getResultSet();
+
+        // Initializing an empty array for storing users roles
+        $usersRoles= array();
+
+        if ($results) {
+            while ($users_roles = $results->fetch_object()) {
+                $userId=$users_roles->UserId;
+                $userEmail=$users_roles->UserEmail;
+                $userRoleName=$users_roles->RoleName;
+
+                // Add UserEmail  to  $usersRoles array()
+                $usersRoles[$userId]["UserEmail"]=$userEmail;
+
+                // Adds roles to each UserEmail in $usersRoles
+                if ($userEmail == $usersRoles[$userId]["UserEmail"]){
+                    $usersRoles[$userId]["UserRoles"][] = $userRoleName;
+                }
+
+            }
+        }
+
+        return $usersRoles;
+    }
+
+}
+```
 
 ## Summary
 
