@@ -8,7 +8,7 @@ We can modify the [previous example]() and retrieve the array of users and roles
   * `Model->$sql` is a class attribute to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE and so on. 
   * `Model->updateResultSet() ` executes a SQL statement previously stored in the attribute `Model->$sql`
   * `Model->getResultSet() ` returns the result set of the executed SQL statement by means of `Model->updateResultSet()`
-* You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME** and **DBPORT**.    
+* You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME**, and **DBPORT** according to your MySQL setting.    
 The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
 ```php
