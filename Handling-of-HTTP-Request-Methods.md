@@ -87,7 +87,7 @@ You will get the following results:
 Handling HTTP POST by using $_POST array can be done in a similar way: you need to replace it instead of $_GET in the code above. Then, to execute the `sayWhatYouGet `method in conjunction with an HTTP POST you can use a tool like Linux CURL (for emulating a POST request  of HTML form) and type:
 
 ```php
-curl --data "name=Mark&skill=Developer" http://localhost/hello_world/say_what_you_get
+curl --data "name=Mark&skill=Developer" -H "Content-Type: application/x-www-form-urlencoded" -X POST http://localhost/hello_world/say_what_you_get
 ```
 
 >Note: instead of using S_GET or $_POST in the code above you can also use the $_REQUEST, the PHP associative array that by default contains the contents of $_GET, $_POST (and also $_COOKIE).
