@@ -8,7 +8,7 @@ Two commonly used methods for a request-response between a client and server are
 * GET - Requests data from a specified resource
 * POST - Submits data to be processed to a specified resource   
 
-Both GET and POST are able to send to the server a query string contaiming name/value pairs to be precessed by the resource residing on the server.
+Both GET and POST methods are able to send to the server a query string containing name/value pairs that must be processed by a resource  (that is a controller) residing on the server.
 
 ### The GET Method
 Note that the query string (name/value pairs) is sent in the URL of a GET request:   
