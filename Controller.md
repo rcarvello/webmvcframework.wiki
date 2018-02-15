@@ -1,7 +1,7 @@
 ## Introduction
 You are going to learn how fast is to start coding with the WebMVC framework.   
-We have already discussed the role of the controller in the MVC design pattern [here](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#understanding-controller).
-As follow of that, for designing and implementing your first application you only need a basic knowledge of OOP programming for writing special classes: the Controllers. In fact, by writing a controller, also equipped with some public methods, WebMVC will enable you to instantiate and execute it's logic, simply by typing special HTTP requests from your browser. 
+We have already discussed the role of the Controller in the MVC design pattern [here](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#understanding-controller).
+As follow of that, for designing and implementing your first application you only need a basic knowledge of OOP programming for writing special classes: the Controllers. In fact, by writing a Controller, also equipped with some public methods, WebMVC will enable you to instantiate and execute it's logic, simply by typing special HTTP requests from your browser. 
 
 ## Let's start coding
 Coding and running your first controller is extremely simple!   
@@ -21,11 +21,11 @@ class HelloWorld extends Controller
     }
 }
 ```
-The figure below show you the path for **HelloWorld.php**. Note that **you must use the PascalCase notation for naming a controller**.
+The figure below shows you the path for **HelloWorld.php**. Note that **you must use the _PascalCase_ notation for naming a controller**.
 
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/controller.png)
 
-At this point, the only thing you have to understand is how to instantiate the `HelloWorld` Controller and execute its `sayHello` method. Just open your favorite web browser and type the following address:     
+At this point, the only thing you have to understand is how to instantiate the `HelloWorld` Controller and execute its `sayHello` method. Just open your favorite web browser and type the following URL address:     
 
 `http://localhost/hello_world/say_hello` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello)   
   
@@ -33,17 +33,16 @@ You should see:
 
 **Hello World**
 
-Congratulations, you have just developed and executed your first application using WebMVC!
+Congratulations, you have just developed and executed your first application using the WebMVC framework!
 
 ## Explanation: How coding and executing Controller
-WebMVC requires you code a custom Controller for implementing application logic. In general, a controller has the responsibility to handle the logic and the control flow of a software application. To do this you must create a PHP Class that extends the `framework\Controller` and you must save it under the `controllers` directory. That is what we have done with `HelloWorld` controller.   
-Then we ran it by requesting it from browser URL that's mean we typed its name and its `sayHello`method by using a **WebMVC notation**. This notation is very intuitive because it mirrors the **PascalCase or camelCase notation that must be mandatory used when naming classes or methods**. It simply consists of typing the HTTP request by specifying both the Controller and  Method names you want to run, in lower case and by separating names with a slash. It also requires an underscore for separating an eventual occurrence of composite names for the controller or for methods. In fact, we used:  
+WebMVC requires you to code a custom Controller for implementing application logic. In general, a Controller has the responsibility to handle the logic and the control flow of a software application. To do this you must create a PHP Class that extends the `framework\Controller` and save it under the `controllers` directory. That is what we did by providing `HelloWorld` controller. Later we ran it by requesting it from browser URL, that's mean we typed its name and its `sayHello`method by using a specific **WebMVC notation**. This notation is very intuitive because it mirrors the **PascalCase or camelCase notation that must be mandatory used when naming classes or methods**. It simply consists of typing the HTTP request by specifying both the Controller and  Method names you want to run, in lower case and by separating names with a slash. It also requires an underscore for separating an eventual occurrence of composite names for the controller or for methods. In fact, we used:  
 
 **hello_world** -> for specifying **HelloWorld** Controller that must mandatory named by using the PascalCase notation    
 
 **say_hello** -> for specifying its **sayHello** method that must be mandatory named by using the camelCase notation
 
-then we typed both controller ad method names by separating them with a  "/" (we assumed localhost is the application root):
+then we typed both controller and method names by separating them with a  "/" (we assumed localhost is the application root):
 
 `http://localhost/hello_world/say_hello`  
 
