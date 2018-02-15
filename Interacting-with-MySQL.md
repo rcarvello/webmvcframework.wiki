@@ -161,7 +161,7 @@ Finally, we can modify the `models\NestedBlocks` by update `getUsersData()` `get
 
 ![array_format](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/users_roles_array.png)
 
-See the code below to se the new version `models\NestedBlocks`:     
+See the code below of the new version `models\NestedBlocks`:     
 
 ```php
 <?php
