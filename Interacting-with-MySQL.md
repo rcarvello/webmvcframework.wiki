@@ -157,7 +157,11 @@ To create the schema on your MySQL database open a command line prompt and type 
 
 `mysql -uYOUR_USER -pYOUR_PASSWORD < mvc_wiki_db.sql`
 
-Finally, we can modify the `models\NestedBlock`s by update `getUsersData()` `getUsersRoles()` with database access PHP instructions for retrieving information. Pay attention that we need to returns data retrieved from the DB by using arrays also having the same formats required by the `views\NestedBlocks`. See the code below:  
+Finally, we can modify the `models\NestedBlocks` by update `getUsersData()` `getUsersRoles()` with database access PHP instructions for retrieving information. Pay attention that we need to returns data retrieved from the DB by using arrays also having the same formats required by the `views\NestedBlocks`. For example, the format of $usersRoles array must be the following:
+
+![array_format](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/users_roles_array.png)
+
+See the code below to se the new version `models\NestedBlocks`:     
 
 ```php
 <?php
