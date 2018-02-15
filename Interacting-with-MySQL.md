@@ -39,7 +39,7 @@ define('DBPORT', '3306');
 
 In this example, we modify the `models\NestedBlocks` for enable it to retrieve data from some database tables. 
 We assume:
-* the availability of a relational database schema, named _mvc_wiki_, containing tables for managing users and roles.
+* the availability of a relational database schema, named _mvc_wiki_, containing tables and data for managing users and roles.
 * the availability of a table called _user_ containing the same data of the array `$users` shown in the [previous example](#)
 * the availability of a table called _application_role_ containing all available application roles that can be assigned to a user
 * the availability of a table called _users_roles_ containing roles of each user and also reflecting the same roles assignment we did in the array `$usersRoles` shown in the [example before](#)   
