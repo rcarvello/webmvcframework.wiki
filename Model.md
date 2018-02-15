@@ -14,14 +14,16 @@ use framework\Model;
 
 class NestedBlocks extends Model
 {
+
     /**
      * Provides users data.
      *
-     * @return array  Array of users in the
-     *                format array( array('Username'=>'','UserEmai'=>'') )
+     * @return array  Array of users in the format:
+     *                array( array('Username'=>'','UserEmai'=>''))
      */
     public function getUsersData()
     {
+
         $users = array(
             array('UserName' => 'Mark', 'UserEmail' => 'mark@email.com'),
             array('UserName' => 'Elen', 'UserEmail' => 'elen@email.com'),
@@ -30,12 +32,11 @@ class NestedBlocks extends Model
         return $users;
     }
 
-
     /**
      * Provides users actions.
      *
      * @return array Array of actions in the format:
-     *                       array( array('ActionName'=>'','ActionCaption'=>'') )
+     *               array( array('ActionName'=>'','ActionCaption'=>'') )
      */
     public function getUserActions()
     {
@@ -44,31 +45,34 @@ class NestedBlocks extends Model
             array("ActionName" => "edit"  ,"ActionCaption" => "Edit information"),
             array("ActionName" => "erase","ActionCaption" => "Delete user")
         );
+
         return $userActions;
     }
 
     /**
-     * Provides users roles.
+     * Provides users' roles.
      *
      * @return array Array of users roles in the format:
-     *                       array ( array("UserEmail"=>'',"UserRoles"=>array(r1,r2...,rn)))
+     *               array ( array("UserEmail"=>'',"UserRoles"=>array(r1,r2...,rn)))
      */
     public function getUsersRoles()
     {
         $usersRoles = array(
-                        array(  "UserEmail" => "mark@email.com",
-                                "UserRoles" => array("admin","webmaster","moderator")
-                        ),
-                        array(  "UserEmail" => "elen@email.com",
-                                "UserRoles" => array("editor","webmaster","user")
-                        ),
-                        array(  "UserEmail" => "john@email.com",
-                                "UserRoles" => array("user","editor")
-                        )
-                    );
+            array(  "UserEmail" => "mark@email.com",
+                "UserRoles" => array("admin","webmaster","moderator")
+            ),
+            array(  "UserEmail" => "elen@email.com",
+                "UserRoles" => array("editor","webmaster","user")
+            ),
+            array(  "UserEmail" => "john@email.com",
+                "UserRoles" => array("user","editor")
+            )
+        );
         return $usersRoles;
     }
+
 }
+
 ```
 By using the new class `models\NestedBlocks`, in which we coded methods for providing all the necessary data,  we can now  refactor the `controllers\NestedBlocks` by:
 * Adding a reference to `models\NestedBlocks` 
