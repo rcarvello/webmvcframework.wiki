@@ -169,4 +169,4 @@ The following figure summarizes the interaction between Model, View, Template, a
 ![MVC Request](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/request-handling-in-webmvc.png)
 
 ## Whats next
-Having in mind the role of a Model and how to use it in the MVC architecture, we can now introduce the data structures most used by WebMVC Model: [MySQL database](#)
+Having in mind the role of a Model and how to use it in the MVC architecture, we can now introduce the data structures most used by WebMVC Model: [MySQL database](https://github.com/rcarvello/webmvcframework/wiki/Interacting-with-MySQL)
