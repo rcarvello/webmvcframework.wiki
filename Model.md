@@ -58,14 +58,14 @@ class NestedBlocks extends Model
     public function getUsersRoles()
     {
         $usersRoles = array(
-            array(  "UserEmail" => "mark@email.com",
-                "UserRoles" => array("admin","webmaster","moderator")
+            array("UserEmail" => "mark@email.com",
+                  "UserRoles" => array("admin","webmaster","moderator")
             ),
-            array(  "UserEmail" => "elen@email.com",
-                "UserRoles" => array("editor","webmaster","user")
+            array("UserEmail" => "elen@email.com",
+                  "UserRoles" => array("moderator","editor","user")
             ),
-            array(  "UserEmail" => "john@email.com",
-                "UserRoles" => array("user","editor")
+            array("UserEmail" => "john@email.com",
+                  "UserRoles" => array("user","editor")
             )
         );
         return $usersRoles;
