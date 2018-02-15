@@ -235,8 +235,8 @@ SQL;
             user.user_email,
             application_role.role_name 
         FROM 
-            user
-                JOIN users_roles ON ((user.user_id = users_roles.user_id)) 
+            user 
+              JOIN users_roles ON ((user.user_id = users_roles.user_id)) 
                 JOIN application_role ON ((users_roles.role_id = application_role.role_id))
         ORDER BY 
             application_role.role_id DESC 
