@@ -55,7 +55,7 @@ To build the required db schema and data you can use the following `mvc_wiki_db.
 ```sql
 -- MySQL Script for mvc_wiki database
 
--- Disabling DB constraints checking
+-- Temporary disabling DB constraints checking
 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0;
 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0;
 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='TRADITIONAL,ALLOW_INVALID_DATES';
@@ -100,19 +100,19 @@ CREATE TABLE IF NOT EXISTS `users_roles` (
   PRIMARY KEY (`user_id`, `role_id`),
   INDEX `fk_user_has_application_role_application_role1_idx` (`role_id` ASC),
   INDEX `fk_user_has_application_role_user_idx` (`user_id` ASC),
-  CONSTRAINT `fk_user_has_application_role_user`
+  CONSTRAINT `fk_user_has_application_role`
     FOREIGN KEY (`user_id`)
     REFERENCES `user` (`user_id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION,
-  CONSTRAINT `fk_user_has_application_role_application_role1`
+  CONSTRAINT `fk_application_role_assigned_to_user`
     FOREIGN KEY (`role_id`)
     REFERENCES `application_role` (`role_id`)
     ON DELETE NO ACTION
     ON UPDATE NO ACTION)
 ENGINE = InnoDB;
 
-
+-- Restoring DB constraints checking
 SET SQL_MODE=@OLD_SQL_MODE;
 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS;
 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS;
