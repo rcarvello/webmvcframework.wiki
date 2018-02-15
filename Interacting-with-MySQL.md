@@ -37,20 +37,20 @@ define("DBNAME","YOUR_DB_NAME");
 define('DBPORT', '3306');
 ```
 
-In this example, we modify the models\NestedBlocks model classes by retrieve data from some database tables. 
+In this example, we modify the `models\NestedBlocks` for enable it to retrieve data from some database tables. 
 We assume:
 * the availability of a relational database schema, named _mvc_wiki_, containing tables for managing users and roles.
 * the availability of a table called _user_ containing the same data of the array `$users` shown in the [previous example](#)
 * the availability of a table called _application_role_ containing all available application roles that can be assigned to a user
 * the availability of a table called _users_roles_ containing roles of each user and also reflecting the same roles assignment we did in the array `$usersRoles` shown in the [example before](#)   
 
-The following figure shows the database schema and tables' relationships:  
+The following figure shows the database schema and tables' relationships requirements:  
 
 ![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
 
 Note that, when we design the database, we use _lowercase_ and _under_scores_, rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design.    
 
-To build the schema you can use the following `mvc_wiki_db.sql` MySQL script:   
+To build the required db schema and data you can use the following `mvc_wiki_db.sql` MySQL script:   
 
 ```sql
 -- MySQL Script for mvc_wiki database
@@ -157,7 +157,8 @@ To create the schema on your MySQL database open a command line prompt and type 
 
 `mysql -uYOUR_USER -pYOUR_PASSWORD < mvc_wiki_db.sql`
 
-Now we can modify the models\NestedBlocks by update `getUsersData()` `getUsersRoles()` with database access PHP instructions for retrieving information. Pay attention that we need to returns data retrieved from the DB by using arrays also having the same formats required by the views\NestedBlocks. See the code below:
+Finally, we can modify the `models\NestedBlock`s by update `getUsersData()` `getUsersRoles()` with database access PHP instructions for retrieving information. Pay attention that we need to returns data retrieved from the DB by using arrays also having the same formats required by the `views\NestedBlocks`. See the code below:  
+
 ```php
 <?php
 namespace models;
@@ -259,6 +260,8 @@ SQL;
 }
 ```
 
+
+// TO DO
 ## Summary
 
 To run an MVC instance of an application we have seen how to:
