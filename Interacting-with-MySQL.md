@@ -48,7 +48,7 @@ The following figure shows the database schema and tables' relationships require
 
 ![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
 
-Note that, when we design the database, we use _lowercase_ and _under_scores_, rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design.    
+>Note that, when we design the database, we use _lowercase_ and _under_scores_, rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design.    
 
 To build the required db schema and data you can use the following `mvc_wiki_db.sql` MySQL script:   
 
@@ -177,7 +177,8 @@ class NestedBlocks extends Model
      */
     public function getUsersData()
     {
-        // Notice: we use PHP HereDoc to specify the SQL string
+        // Notice: 
+        // - We use PHP HereDoc to specify the SQL string
         $this->sql = <<<SQL
         SELECT 
             user_name as UserName,
@@ -218,7 +219,12 @@ SQL;
     public function getUsersRoles()
     {
 
-        // Notice: we use PHP HereDoc to specify the SQL string
+        // Notice: 
+        // - We use PHP HereDoc to specify the SQL string
+        // 
+        // - The SQL below joins tables user and application_role for retrieving
+        //   the values for email and role name of each id stored into the
+        //   users_roles table.
         $this->sql = <<<SQL
         SELECT 
             user.user_id as UserId,
@@ -254,7 +260,7 @@ SQL;
             }
         }
 
-        return $usersRoles;
+        return !empty($usersRoles)? $usersRoles : false;
     }
 
 }
