@@ -191,7 +191,7 @@ class NestedBlocks extends Model
             user;
 SQL;
         $this->updateResultSet();
-        // The mysqli result set already has the format:
+        // getResultSet() returns a mysqli result already with the format
         // array( array('Username'=>'','UserEmai'=>'') )
         return $this->getResultSet();
     }
