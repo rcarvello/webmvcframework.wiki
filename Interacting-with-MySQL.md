@@ -279,7 +279,7 @@ To run an MVC instance designed to provide a dynamic web page we have seen how t
 * declare a block subject that must be transformed, for example in a list of values, within a template
 * created the model class taking the result set from a database of people.
 
-Pay attention to the flow of operations when you define an MVC Instance with WebMVC:  
+Pay also attention to the flow of operations when you run an MVC Instance with WebMVC:  
 
 1. The URL calls a controller or one of its method (either with or without parameters)
 2. The controller retrieves data from the model
