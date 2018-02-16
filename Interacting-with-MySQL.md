@@ -265,21 +265,27 @@ SQL;
 
 }
 ```
+So we can run once again `controllers\NestedBlocks` by typing  `http://localhost/nested_blocks` to obtain the same result on the previous page, but now with data retrieved from the database:   
 
+![Model](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks04.png)
 
-// TO DO
 ## Summary
 
-To run an MVC instance of an application we have seen how to:
-* create and run a controller and its methods calling them from the URL
+To run an MVC instance designed to provide a dynamic web page we have seen how to:  
+
+* create and run a controller and/or its methods calling them from the URL
 * create a views class linking it to a template file
 * substitute a dynamic variable to a placeholder inside a template
 * declare a block subject that must be transformed, for example in a list of values, within a template
 * created the model class taking the result set from a database of people.
 
-Pay attention to the flow of operations when you define an MVC application in WebMVC:
-1. The URL calls a controller method (either with or without parameters)
-2. The controller runs the method and retrieves data from the model
+Pay attention to the flow of operations when you define an MVC Instance with WebMVC:  
+
+1. The URL calls a controller or one of its method (either with or without parameters)
+2. The controller retrieves data from the model
 3. The data retrieved from the model are sent to the view by the controller
-4. The view organizes the data for the presentation.
-5. Finally, WebMVC sends the output of the execution to the user. 
+4. The view organizes the data for the presentation and generates the output.
+5. Finally, WebMVC sends back the output to the user. 
+
+## Whats next
+In the [next page](#), we show you how INSERT, UPDATE, and DELETE data from a database. 
