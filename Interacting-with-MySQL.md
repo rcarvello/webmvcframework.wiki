@@ -265,9 +265,11 @@ SQL;
 
 }
 ```
-So we can run once again `controllers\NestedBlocks` by typing  `http://localhost/nested_blocks` to obtain the same result on the previous page, but now with data retrieved from the database:   
+So we can run once again `controllers\Nested Blocks` by typing `http://localhost/nested blocks` to obtain the same result we shown on the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Model), but now by having data provided by MySQL:   
 
 ![Model](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks04.png)
+
+> Note that we don't need any updates on the Controller, View, and Template. This is the main purpose of MVC design, that is to separate the computational tasks in different layers also avoiding that, making a change on a layer, involves the need to modify the others.
 
 ## Summary
 
