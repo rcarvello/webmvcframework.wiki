@@ -289,5 +289,8 @@ Pay also attention to the flow of operations when you run an MVC Instance with W
 4. The view organizes the data for the presentation and generates the output.
 5. Finally, WebMVC sends back the output to the user. 
 
+The following figure gives a graphical representation of these points:
+
+![mvc mysql summary](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/request-handling-in-webmvc-mysql.png)
 ## Whats next
 In the [next page](#), we show you how INSERT, UPDATE, and DELETE data from a database. 
