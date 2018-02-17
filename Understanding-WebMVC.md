@@ -28,6 +28,23 @@ The development of a View in the web environment, unlike what happened to the de
 The Model handles the state of the application. The state is what your application is about. In WebMVC model is provided by the `framework\Model` concrete class that has the responsibility for data management of **MySql**. You can use an instance of this class or extend it with a custom class and save it under **models** folder.  
 The framework also provides you with a tool for automatically generating all the Model classes needed to manage all tables of a given MySQL schema.
 
+## Handling incoming HTTP requests
+Now you learned that WebMVC, as a result of an HTTP request, loads and runs a Controller, connected in turn with the View and with the Model. Below, we show a flow diagram to illustrate you the interaction of all these entities:
+
+![WebMVCRequestHandling](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCRequestHandling.png)
+The flow description is the following;
+1. An incoming HTTP request is delivered to the Dispatcher 
+2. The Dispatcher automatically recognizes in the HTTP request a call for a Controller execution. Then it uses the Loader to load the appropriate Controller class.
+3. The Loader imports Controller class and all its dependencies
+4. The Dispatcher is now enabled to instantiate the appropriate Controller
+   * 4b...z Its also possible that the Controller aggregates and manages the execution of one or more controllers. This is a feature of WebMVC known as "Hierarchical MVC". We will discuss it later,  in this [section](#)
+5. The Controller uses and runs the Model
+   * 5b Model connects to MySQL to retrieve or store data
+6. The Controller uses and runs the View
+   * 6b The View reads the static design of the web page from an HTML Template. The static design of the Template will be used by the View for generating the dynamic web page also by using data provided by the Model.
+7. The Controller, after loading and running the Model and View, is enabled to provide back to the Dispatcher the output that was dynamically produced.
+8. Finally, the Dispatcher sends back the output as HTTP response   
+
 ## Naming convention 
 WebMVC requires that **you must mandatorily use PascalCase and camelCase notation** for naming respectively classes or methods. Furthermore is strictly recommended (but optional)  to use a single name in every part that works together to perform an action.  For example, if you are designing the home page of your site, you can use the name "Home" for every class such as the Controller, View, Model, and the name 'home' for the Template, You can also use the name 'Home' in many other different files, such as language translation files,  which we will show you later. See the following figure:       
 
