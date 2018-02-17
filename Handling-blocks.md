@@ -96,18 +96,17 @@ In the view we have created a method `setUsersBlock` that uses the block `Users`
   * It generates an internal template that contains the HTML eclosed in the Users block.  We refer it as `template_pattern`
   * It predisposes each future calling of the `setVar` method to be restricted to the content of `template_pattern`. 
 
-* Then, we start a PHP `foreach` loop on `$users`. For each element: 
+* Then, we start a PHP `foreach` loop on `$users`. For each element of $users: 
      * We call the `setVar` method by valorizing placeholders `{UserName}` and `{UserEmail}` with the values referenced 
         by the array keys `UserName` and `UserEmail ` of the current element, `$user`, of `$users` 
      * We call the `parseCurrentBlock()` which, behind the scenes do:
-        * It concatenates si the content of `template_pattern`, which now contain data rather than placeholders, to the content 
-        of `dynamic_content`. Note that, at each iteration, `parseCurrentBlock()` adds one user to 
-        dynamic_content. When `forech` end, `dynamic_content` will contain all users.
-        * It regenerates the `template_pattern` for using it, once again, in the next iteration.
-     * Then `foreach` evaluate if exist the next element in $users:
-        * When found it, `foreach` loop back to _i_ for processing the next element. This means that placeholders 
+        * It concatenates the content of `template_pattern`, which now contain data rather than placeholders, to the content of `dynamic_content`. Note that, on each iteration, `parseCurrentBlock()` will add one user to 
+        dynamic_content. On the ending of `forech, `dynamic_content` will contain all users.
+        * It regenerates the `template_pattern` for using it, once again, on the next iteration.
+     * Then `foreach` evaluates if exist the next element in $users:
+        * When the element exists, `foreach` backs to _i_ for processing the next element. This means that placeholders 
           contained in the  (just regenerated) `template_pattern` are, once again, ready to be valorized, but now with 
-          values of the next element  of `$users`
+          the values of the next element  of `$users`
         * Else `foreach` loop exit 
 
 * Finally, by calling the `setBlock` method, we stop the processing on the opened block and, behind the scenes, method replaces the text originally enclosed in the block `Users` with the text contained into its internal variable `dynamic_content`
