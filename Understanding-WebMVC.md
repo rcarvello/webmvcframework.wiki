@@ -31,7 +31,8 @@ The framework also provides you with a tool for automatically generating all the
 ## Handling incoming HTTP requests
 Now you learned that WebMVC, as a result of an HTTP request, loads and runs a Controller, connected in turn with the View and with the Model. Below, we show a flow diagram to illustrate you the interaction of all these entities:
 
-![WebMVCRequestHandling](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCRequestHandling.png)
+![WebMVCRequestHandling](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCRequestHandling.png)   
+
 The flow description is the following;
 1. An incoming HTTP request is delivered to the Dispatcher 
 2. The Dispatcher automatically recognizes in the HTTP request a call for a Controller execution. Then it uses the Loader to load the appropriate Controller class.
