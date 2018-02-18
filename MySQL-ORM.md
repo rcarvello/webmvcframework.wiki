@@ -37,16 +37,12 @@ Each auto-generated Model class provides you with the following services:
 * Destructor to automatically close database connection
 * Defines a set of attributes corresponding to the table fields
 * Setter and Getter methods for each attribute
-* OO methods for simplifying the DML operations of: SELECT, INSERT, UPDATE, and DELETE.
+* OO methods for simplifying the DML operations of SELECT, INSERT, UPDATE, and DELETE.
 * A facility for quickly updating a previously fetched row
 * Useful methods to obtain table DDL and the last executed SQL statement
 * Error handling of SQL statements
 * Camel/Pascal case naming convention for Attributes/Class used for mapping
 	Fields/Table
-* Useful PHPDOC information about table, fields and the usage of class,
-	attributes and methods.
-    
-### Utility GUI
-![alt tag](https://raw.githubusercontent.com/rcarvello/mysqlreflection/master/docs/gui.png)
+* Useful PHPDOC information about table, fields, class attributes and usage of methods.
 
-// TODO
+ // TODO
