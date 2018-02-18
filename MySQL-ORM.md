@@ -10,15 +10,16 @@ To generate Model classes with the purpose of mapping database tables you need:
 
 3) Then, launch the utility by typing:  
    `http/localhost/util/app_create_beans.php` 
-    Note that, the GUI of the utility uses Bootstrap and jQuery from CDN. So you must have an internet connection alive.   
+    Note that, the GUI of the utility uses Bootstrap and jQuery from CDN. So you also need an internet connection alive before running it.   
 
-3) Once the utility started, click "Generate Classes" button.    
+3) Once the utility is started, click "_Generate classes_" button.    
 
 The following figure shows you the startup screen of the utility:   
 
 ### Utility GUI
 ![alt tag](https://raw.githubusercontent.com/rcarvello/mysqlreflection/master/docs/gui.png)
-After running the utility you will find all the generated classes under models\beans folder.
+
+After running the generation of classes you can close the utility. You will find all the generated classes under `models\beans` folder.
 
 Notice that:  
 
