@@ -6,7 +6,7 @@ To generate Model classes with the purpose of mapping database tables you need:
 
 1) Using lowercase an underscore, which are the widely used MySQL naming notation, on your database tables and fields names. 
 
-2) Configure your database schema by modifying 'util\mysqlreflection\mysqlreflection.config.php' file and, assign appropriate values to **DBHOST**, **DBNAME**, **DBUSER**, **DBPASSWORD**, and **DBPORT** PHP constants according to your MySQL settings.   
+2) Configure your database schema by modifying `util\mysqlreflection\mysqlreflection.config.php` file and, assigning appropriate values to **DBHOST**, **DBNAME**, **DBUSER**, **DBPASSWORD**, and **DBPORT** PHP constants, according to your MySQL settings.   
 
 3) Then, launch the utility by typing:  
    `http/localhost/util/app_create_beans.php` 
