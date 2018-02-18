@@ -25,7 +25,7 @@ Notice that:
 
 - You can find a class for each table of your MySQL schema. 
 - Each auto-generated class name is prefixed with "Bean" followed by the table name in a PascalCase format. E.g, for table name users_roles you will find a class named BeanUsersRoles. 
-- Each auto-generated class extends `framework\Model.php`. Consequently, it is itself a Model you can relate to a Controller 
+- Each auto-generated class extends `framework\Model.php` you can relate to a Controller 
 
 
 Each auto-generated Model class provides you with the following services:
