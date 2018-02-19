@@ -1,13 +1,18 @@
 ## Introduction
-WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction with MySQL. In this page, we show you the basic step for creating, connecting and using a MySQL database and also for retrieving data.
+WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction with MySQL. In this page, we will show you the basic steps for creating and connecting to a MySQL database as well as for the data retrieving.
 
-## MySQL interaction
+## WebMVC and MySQL interaction
 We can modify the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Model) and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
-* WebMVC uses PHP `\MySqli` to interact with MySQL database
-* The `framework\Model` attribute `$sql`, and the methods `updateResultSet()`, and `getResultSet()` are designed for: 
+* WebMVC uses PHP `\mysqli` to interact with MySQL database
+* The `framework\Model` provides you with its custom `$sql`atrribute, the methods `updateResultSet()`, and `getResultSet()` for: 
   * `Model->$sql` is a class attribute to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE and so on. 
   * `Model->updateResultSet() ` executes a SQL statement previously stored in the attribute `Model->$sql`
-  * `Model->getResultSet() ` returns the result set of the executed SQL statement by means of `Model->updateResultSet()`
+  * `Model->getResultSet() ` returns the result of the executed SQL statement by means of `Model->updateResultSet()`. 
+     It can be one of the following:
+    * FALSE on failure
+    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statements it returns a `\mysqli_result` object
+    * for other successful SQL statements it returns TRUE.
+  * You can also consume all public methods and attributes provided by the parent PHP `\mysqli class`, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (check the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME**, and **DBPORT** according to your MySQL setting.    
 The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
