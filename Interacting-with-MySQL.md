@@ -53,9 +53,9 @@ The following figure shows the database schema and tables' relationships require
 
 ![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
 
->Note that, when we design the database, we use _lowercase_ and _under_scores_, rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design.    
+>Note that, when we design the database, we use _lowercase_ and _under_scores_, rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design. Furthermore, by adopting this convention, WebMVC will provide you with an ORM engine to handle database tables with some specialized classes. We will discuss it later in this [page](#).
 
-To build the required db schema and data you can use the following `mvc_wiki_db.sql` MySQL script:   
+To build the required DB schema and data you can use the following `mvc_wiki_db.sql` MySQL script:   
 
 ```sql
 -- MySQL Script for mvc_wiki database
@@ -166,7 +166,7 @@ Finally, we can modify the `models\NestedBlocks` by updating `getUsersData()` an
 
 ![array_format](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/users_roles_array.png)
 
-See the code below of the new version `models\NestedBlocks`:     
+See the code below for the new version `models\NestedBlocks` by paying attention to comments:     
 
 ```php
 <?php
@@ -178,7 +178,7 @@ class NestedBlocks extends Model
 {
 
     /**
-     *  Retrieves users from db
+     * Retrieves users from db
      *
      * @return array|false Array of users in the format:
      *                     array( array('Username'=>'','UserEmai'=>'') )
@@ -195,8 +195,10 @@ class NestedBlocks extends Model
         FROM
             user;
 SQL;
+        // Run the SQL statement and store the result
         $this->updateResultSet();
-        // getResultSet() returns a mysqli result already with the format
+
+        // getResultSet() returns a mysqli_result already with the format
         // array( array('Username'=>'','UserEmai'=>'') )
         return $this->getResultSet();
     }
@@ -246,7 +248,10 @@ SQL;
         ORDER BY 
             application_role.role_id DESC 
 SQL;
+        // Run the SQL statement and store the result
         $this->updateResultSet();
+
+        // Gets the results into a variable for processing
         $mySqlResults = $this->getResultSet();
 
         // Initializing an empty array for storing users roles
