@@ -1,5 +1,5 @@
 ## Introduction
-WebMVC `framework\Model` extends PHP `\MySQLi` class for a native interaction with MySQL. In this page, we will show you the basic steps for creating and connecting to a MySQL database as well as for the data retrieving.
+WebMVC `framework\Model` extends PHP `\mysqli` class for a native interaction with MySQL. In this page, we will show you the basic steps for creating and connecting to a MySQL database as well as for the data retrieving.
 
 ## WebMVC and MySQL interaction
 We can modify the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Model) and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
