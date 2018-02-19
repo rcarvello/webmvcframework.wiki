@@ -22,7 +22,7 @@ We can modify the [previous example](https://github.com/rcarvello/webmvcframewor
           mixed fetch_row() 
      ```
     * for other successful SQL statements it returns TRUE.
-  * You can also consume all public methods and attributes provided by the parent PHP `\mysqli class`, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
+* You can also consume all public methods and attributes provided by the parent PHP `\mysqli class`, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME**, and **DBPORT** according to your MySQL setting.    
 The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
