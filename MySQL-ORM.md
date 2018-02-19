@@ -38,9 +38,11 @@ Each auto-generated Model class provides you with the following:
 
 * Automatic mapping of the different date formats which may occur between the web application and database
 
-* Defines a set of attributes corresponding to the table fields
+* It defines a set of attributes corresponding to the table fields
 
 * Setter and Getter methods for each attribute
+
+* Setter methods automatically sanitize data against SQL injection
 
 * OOP methods for simplifying the DML operations of SELECT, INSERT, UPDATE, and DELETE.
 
@@ -50,7 +52,7 @@ Each auto-generated Model class provides you with the following:
 
 * Error handling of SQL statements
 
-* Use of camelCase and PascalCase naming convention on class, attributes, and methods that were generated to map table and fields
+* It uses camelCase and PascalCase naming convention on class, attributes, and methods that were generated to map table and fields
 
 * PHPDOC on table, fields, class, attributes, and usage of methods
 
