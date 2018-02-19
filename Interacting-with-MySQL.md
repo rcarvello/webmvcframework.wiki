@@ -10,9 +10,19 @@ We can modify the [previous example](https://github.com/rcarvello/webmvcframewor
   * `Model->getResultSet() ` returns the result of the executed SQL statement by means of `Model->updateResultSet()`. 
      It can be one of the following:
     * FALSE on failure
-    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statements it returns a `\mysqli_result` object
+    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statements it returns a `\mysqli_result` object. You can fetch table 
+      rows from this object by using some methods provided by it, e.g. (see the `\mysqli_result` full documentation [here](http://php.net/manual/en/class.mysqli-result.php)) 
+     ```php
+          mixed fetch_all()
+          mixed fetch_array()
+          array fetch_assoc()
+          object fetch_field()
+          array fetch_fields()
+          object fetch_object()
+          mixed fetch_row() 
+     ```
     * for other successful SQL statements it returns TRUE.
-  * You can also consume all public methods and attributes provided by the parent PHP `\mysqli class`, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (check the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
+  * You can also consume all public methods and attributes provided by the parent PHP `\mysqli class`, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME**, and **DBPORT** according to your MySQL setting.    
 The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
