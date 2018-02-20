@@ -4,14 +4,14 @@ WebMVC `framework\Model` extends PHP `\mysqli` class for a native interaction wi
 ## WebMVC and MySQL interaction
 We can modify the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Model) and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
 * WebMVC uses PHP `\mysqli` to interact with MySQL database
-* The `framework\Model` provides you with its custom `$sql`atrribute, the methods `updateResultSet()`, and `getResultSet()` for: 
-  * `Model->$sql` is a class attribute to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE and so on. 
-  * `Model->updateResultSet() ` executes a SQL statement previously stored in the attribute `Model->$sql`
+* The `framework\Model` provides you with a custom `$sql`atrribute, the methods `updateResultSet()`, and `getResultSet()` for: 
+  * `Model->$sql` is a class attribute to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE, DELETE, and more. 
+  * `Model->updateResultSet() ` executes the SQL statement was previously stored in the attribute `Model->$sql`
   * `Model->getResultSet() ` returns the result of the executed SQL statement by means of `Model->updateResultSet()`. 
-     It can be one of the following:
+     The result can be one of the following:
     * FALSE on failure
-    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statements it returns a `\mysqli_result` object. You can fetch table 
-      rows from this object by using some methods provided by it, e.g. (see the `\mysqli_result` full documentation [here](http://php.net/manual/en/class.mysqli-result.php)) 
+    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statement it returns a `\mysqli_result` object. You can fetch table 
+      rows from this object by using some methods it provides, e.g. (see the `\mysqli_result` full documentation [here](http://php.net/manual/en/class.mysqli-result.php) for all information) 
      ```php
           mixed fetch_all()
           mixed fetch_array()
@@ -21,8 +21,8 @@ We can modify the [previous example](https://github.com/rcarvello/webmvcframewor
           object fetch_object()
           mixed fetch_row() 
      ```
-    * for other successful SQL statements it returns TRUE.
-* You can also consume all public methods and attributes provided by the parent PHP `\mysqli class`, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
+    * for other successful SQL statement it returns TRUE.
+* You can also consume all public methods and attributes provided by the parent PHP `\mysqli` class, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME**, and **DBPORT** according to your MySQL setting.    
 The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
@@ -59,7 +59,7 @@ We assume:
 * the availability of a table called _application_role_ containing all available application roles that can be assigned to a user
 * the availability of a table called _users_roles_ containing roles of each user and also reflecting the same roles assignment we did in the array `$usersRoles` shown in the [example before](https://github.com/rcarvello/webmvcframework/wiki/Model)   
 
-The following figure shows the database schema and tables' relationships requirements:  
+The following figure shows the database schema and tables' relationships:  
 
 ![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
 
