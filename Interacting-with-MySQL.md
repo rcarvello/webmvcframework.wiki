@@ -291,14 +291,14 @@ So we can run once again `controllers\Nested Blocks` by typing `http://localhost
 > Note that we don't need any updates on the Controller, View, and Template. This is the main purpose of MVC design, that is to separate the computational tasks in different layers also avoiding that, making a change on a layer, involves the need to update the others.
 
 ## Summary
+By understanding how to interacting with MySQL we are now potentially ready to build a web application. We finally, described all the steps needed to design and run a **MVC instance** which provide a dynamic web page. They are: 
 
-To run an MVC instance designed to provide a dynamic web page we have seen how to:  
-
-* create and run a controller and/or its methods calling them from the URL
-* create a views class linking it to a template file
-* substitute a dynamic variable to a placeholder inside a template
-* declare a block subject that must be transformed, for example in a list of values, within a template
-* created the model class taking the result set from a database of people.
+* create a Model class interacting with the database and fetching data, to be used within the View
+* create a View class linking it to a Template file which provides the static design of a web page.
+* replace a value, provided by the Model, to a Placeholder within the Template
+* define, within the Template, a Block of static content, that must be dynamically replaced, for example with a list of values provided by the Model
+* create and a Controller for managing  and linking Model and View
+* run a Controller and/or its public Methods calling them from the URL
 
 Pay also attention to the flow of operations when you run an MVC Instance with WebMVC:  
 
