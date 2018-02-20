@@ -1,4 +1,5 @@
 ## Introduction
+Object-relational mapping (ORM) is a mechanism that makes it possible to address, access and manipulate objects without having to consider how those objects relate to their database tables.     
 WebMVC provides you with a useful tool for the Object Relation Mapping of MySQL. The tool generates automatically Model classes for any tables of a given database schema.
 
 ## WebMVC Model and ORM - Object Relational Mapping
