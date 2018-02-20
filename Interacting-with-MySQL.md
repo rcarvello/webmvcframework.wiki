@@ -3,15 +3,14 @@ WebMVC `framework\Model` extends PHP `\mysqli` class for a native interaction wi
 
 ## WebMVC and MySQL interaction
 We can modify the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Model) and retrieve the array of users and roles from a database. Before we do so, it must be taken into account that: 
-* WebMVC uses PHP `\mysqli` to interact with MySQL database
-* The `framework\Model` provides you with a custom `$sql`atrribute, the methods `updateResultSet()`, and `getResultSet()` for: 
-  * `Model->$sql` is a class attribute to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE, DELETE, and more. 
-  * `Model->updateResultSet() ` executes the SQL statement was previously stored in the attribute `Model->$sql`
-  * `Model->getResultSet() ` returns the result of the executed SQL statement by means of `Model->updateResultSet()`. 
+* WebMVC `framework\Model` extends the PHP `\mysqli` class to interact with MySQL database
+* `framework\Model` also provides you with a custom `$sql`atrribute, the methods `updateResultSet()`, and `getResultSet()` for: 
+  * `Model->$sql` is a class attribute designed to store any valid SQL statement, e.g a SELECT query, INSERT, UPDATE, DELETE, and more. 
+  * With `Model->updateResultSet() ` you can execute the SQL statement you previously stored in the attribute `Model->$sql`
+  * With `Model->getResultSet() ` you are able to access the result of the executed SQL statement by means of `Model->updateResultSet()`. 
      The result can be one of the following:
-    * FALSE on failure
-    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statement it returns a `\mysqli_result` object. You can fetch table 
-      rows from this object by using some methods it provides, e.g. (see the `\mysqli_result` full documentation [here](http://php.net/manual/en/class.mysqli-result.php) for all information) 
+    * FALSE on failure regarding the execution of the SQL statement 
+    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statement it returns a `\mysqli_result` object. The object will contain some results in the format of data rows. You can fetch table rows from this object by using some methods it provides, like (see the `\mysqli_result` full documentation [here](http://php.net/manual/en/class.mysqli-result.php)):
      ```php
           mixed fetch_all()
           mixed fetch_array()
@@ -22,7 +21,7 @@ We can modify the [previous example](https://github.com/rcarvello/webmvcframewor
           mixed fetch_row() 
      ```
     * for other successful SQL statement it returns TRUE.
-* You can also consume all public methods and attributes provided by the parent PHP `\mysqli` class, eg. `mysqli:query()`, `mysqli:real_escape_string` etc (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
+* You can also consume all public methods and attributes provided by the parent PHP `\mysqli` class, eg. `mysqli:query()`, `mysqli:real_escape_string`, etc. (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
 * You must configure the file `config\application.config.php`. Specifically, you must modify the constants **DBHOST**, **DBUSER**, **DBPASSWORD**, **DBNAME**, and **DBPORT** according to your MySQL setting.    
 The code belowe shows the section in `config\application.config.php` regarding MySQL configuration:   
 
