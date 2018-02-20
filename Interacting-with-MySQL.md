@@ -297,16 +297,20 @@ By understanding how to interacting with MySQL we are now potentially ready to b
 * create a View class linking it to a Template file which provides the static design of a web page.
 * replace a value, provided by the Model, to a Placeholder within the Template
 * define, within the Template, a Block of static content, that must be dynamically replaced, for example with a list of values provided by the Model
-* create and a Controller for managing  and linking Model and View
+* create a Controller for managing  and linking Model and View
 * run a Controller and/or its public Methods calling them from the URL
 
 Pay also attention to the flow of operations when you run an MVC Instance with WebMVC:  
 
-1. The URL calls a controller or one of its method (either with or without parameters)
-2. The controller retrieves data from the model
-3. The data retrieved from the model are sent to the view by the controller
-4. The view organizes the data for the presentation and generates the output.
-5. Finally, WebMVC sends back the output to the user. 
+1. The URL calls a Controller or one of its Method (either with or without parameters)
+2. The Controller links and retrieves data from the Model
+3. The Controller links the View
+4. The View loads the static design from the Template
+5. The data retrieved from the Model are sent to the View by the Controller
+6. The View organizes the data for the presentation and generates the output.
+7. Finally, the Controller fetches the output from the View and sends back it to the user. 
+
+Note that, in the flow above, we intentionally omitted to describe Loader and Dispatcher actions because they are automatically executed by WebMVC
 
 The following figure gives a graphical representation of these points:
 
