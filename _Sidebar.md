@@ -1,5 +1,5 @@
 # Wiki Index
-## Intruduction
+## Overview
 1. [Home](https://github.com/rcarvello/webmvcframework/wiki/Home)
 2. [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup)
    1. [Optional configurations](#)
