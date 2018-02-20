@@ -1,7 +1,10 @@
+# Wiki INDEX
+## Intruduction
 1. [Home](https://github.com/rcarvello/webmvcframework/wiki/Home)
 2. [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup)
    1. [Optional configurations](#)
 3. [Understanding WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
+## The Basic
 3. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
    1. [Handling of HTTP Request Methods](https://github.com/rcarvello/webmvcframework/wiki/Handling-of-HTTP-Request-Methods)
    1. [Controller and OOP](https://github.com/rcarvello/webmvcframework/wiki/Controller-and-OOP)
@@ -16,6 +19,7 @@
 5. [Model](https://github.com/rcarvello/webmvcframework/wiki/Model)
    1. [Interacting with MySQL](https://github.com/rcarvello/webmvcframework/wiki/Interacting-with-MySQL)
    2. [MySQL ORM](#)
+## System decomposition 
 6. [Software decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
    1. [System decomposition](#)
    2. [Business Objects](#)
