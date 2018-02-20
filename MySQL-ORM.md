@@ -30,8 +30,7 @@ Notice that:
 
 - Each auto-generated class extends `framework\Model.php`, so you can relate it to a Controller 
 
-
-Each auto-generated Model class provides you with the following:
+Each auto-generated Model, widely known as a Database Bean, provides you with the following:
 
 * A constructor for managing a fetched data row from a table or for adding a new one on it
 
