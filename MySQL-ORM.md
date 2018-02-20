@@ -57,4 +57,4 @@ Each auto-generated Model class provides you with the following:
 
 * PHPDOC on table, fields, class, attributes, and usage of methods
 
- // TODO
+> Notice that ORM doesn't relieve you from a good DB design. This means you must design a good relational database schema, before using the ORM engine provided by WebMVC.
