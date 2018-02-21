@@ -131,6 +131,10 @@ The following list describes some of the key crosscutting concerns that you must
 * Caching. Identify what should be cached, and where to cache, to improve your application’s performance and responsiveness. Ensure that you consider Web farm and application farm issues when designing caching.
 
 ## Whats Next
-After understanding the basic principles of the System Architecture, we can now describe the key features of the framework that allow you to apply different levels of decomposition to a software application. These are:
-* item 1 /TODO
-* item 2 /TODO
+After introducing the basic principles of the Systems' Architectures, we can now describe the key features of WebMVC framework that allow you to apply different levels of decomposition to a software application. These are:
+* [System decomposition and Namespaces](#)
+* [Business Objects](#)
+* [Content Based decomposition](#)
+* [Decomposition by localization](#)
+* [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
+* [Component Based Development](#)
