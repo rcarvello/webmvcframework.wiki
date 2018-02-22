@@ -172,6 +172,6 @@ Assuming that in the table inventory there are data of components necessary to b
 
 `http://localhost/minierp/manufacturing/inventory/show_inventory`
 
-![](https://github.com/rcarvello/webmvcframework/tree/master/docs/wiki_resource/inventory_output.png)
+![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/inventory_output.png)
 
 
