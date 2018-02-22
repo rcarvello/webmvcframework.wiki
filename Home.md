@@ -35,7 +35,7 @@ The guidelines that led the development process of WebMVC are the need to having
 
 * **COMPONENT BASED DEVELOPMENT** - Getting a set of reusable, customizable, and useful server-side components, also built as MVC parts, for implementing recurring patterns in data-intensive web applications
 
-* **NAMING NOTATION OVER CONFIGURATION** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems, their correspondent physical representation into files and sub-directories, their usage, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests without the need of manual configurations of routing
+* **NAMING CONVENTION OVER CONFIGURATION** - Having an OOP-like, simple, and intuitive naming notation to be used for the logical representations of MVC classes and sub-systems, their correspondent physical representation into files and sub-directories, their usage, as well as for making easy and automatic the object instantiation of Controllers by using HTTP requests without the need of manual configurations of routing
 
 * **INTERNATIONALIZATION SUPPORT**
 Disposing of a simple and useful mechanism for applying language translations of a software application
@@ -49,7 +49,7 @@ By putting all these guidelines principles of WebMVC in the order:
 
 * **C**OMPONENT BASED DEVELOPMENT
 * **A**VOID MIXING OF PROGRAMMING LANGUAGES
-* **N**AMING NOTATION OVER CONFIGURATION
+* **N**AMING CONVENTION OVER CONFIGURATION
 * **D**ECOMPOSITION
 * **O**OP
 * **I**NTERNATIONALIZATION SUPPORT
