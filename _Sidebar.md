@@ -19,8 +19,8 @@
    1. [Interacting with MySQL](https://github.com/rcarvello/webmvcframework/wiki/Interacting-with-MySQL)
    2. [MySQL ORM](#)
 ## Advanced concepts
-7. [Software decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
-   1. [System decomposition](https://github.com/rcarvello/webmvcframework/wiki/System-decomposition)
+7. [System decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
+   1. [Subsystems decomposition](https://github.com/rcarvello/webmvcframework/wiki/System-decomposition)
    2. [Business Objects](#)
    3. [Content Based decomposition](#)
    4. [Decomposition by localization](#)
