@@ -108,7 +108,9 @@ or also
 in both cases, you will obtain an exception. The first exception is because we passed wrong numbers of values, `Mark` and `John`, to the single parameter `$message` designed into the method `sayHelloMessage` while the second one regards the access denied that occur any time we try to call from the URL a **protected** method, like `cantSayHello`.
 
 ## Summary
-This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests. Technically speaking, it means that every valid HTTP request performed by a user,  will match the execution of an action managed by a controller.
+This page exposes to you how simple is to start coding with WebMVC in accordance with the OOP programming. Just design and write your application in terms of concrete Controller classes and public methods. Then WebMVC let you execute them as common HTTP requests. Technically speaking, it means that every valid HTTP request performed by a user will match the execution of an action managed by a controller. The figure below illustrates this behavior:
+
+![Controller](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/request-handling-controller.png)
 
 ## Whats next
 In the next page, we expose how you can [handle HTTP GET/POST requests](https://github.com/rcarvello/webmvcframework/wiki/Handling-of-HTTP-Request-Methods).
