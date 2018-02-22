@@ -22,9 +22,9 @@ Figure 6.1. _An excerpt of the static system decomposition of minierp._
  
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/minierp_structure.png)
 
-# How to invoke a subsystem controller class
+## How to invoke a subsystem controller class
 
-In the quick start section, we have learned how to invoke a controller from the URL according to the format:
+In the [Controller page](https://github.com/rcarvello/webmvcframework/wiki/Controller), we have learned how to invoke a controller from the URL according to the format:
 
 `http://site/controller`
 
@@ -32,17 +32,17 @@ In the quick start section, we have learned how to invoke a controller from the 
 
 where the automatic conversion from the URL to the class name works, for example, as follows:
 
-`http://site/user_manager/get_user/1  =>   UserManager->getUser(1).`
+`http://localhost/hello_world/say_hello_message/Mark`  =>   `controllers\UserManager->sayHelloMessage('Mark')`
 
-We extend this convention in order to call a controller class located within a subsystem using formats like:
+**We extend this convention in order to call a controller class located within a subsystem using formats like**:
 
 `http://site/subsystem/controller/method/param1/param2/.../paramn`
 
 `http://site/subsystem/.../subsystem/controller/method/param1/param2/.../paramn.`
 
-# Managing the inventory record
+## Managing the inventory record
 
-An example taken from the minierp web application concerns the presentation of the _inventory record_ whose code is located within the subsystem `manufacturing/Inventory`. It is a simplified version of a software application that aims at the inventory management of a manufacturing industry. The inventory table is taken from the database named minierp and is made of the following attributes:
+An example taken from the minierp web application concerns the presentation of the _inventory records list_ whose code is located within the subsystem `manufacturing/Inventory`. It is a simplified version of a software application that aims at the inventory management of a manufacturing industry. The inventory table is taken from the database named minierp and is made of the following attributes:
 
 * `code` -> the record key
 * `description` -> the description of the good maintained in the inventory
@@ -151,6 +151,7 @@ class Inventory extends Controller
 		$this->view->setInventoryBlock($inventoryResultSet);
 		$this->render();
    }
+    
     public function getView()
     {
         $view = new InventoryView("/manufacturing/inventory");
