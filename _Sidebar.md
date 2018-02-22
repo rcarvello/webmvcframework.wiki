@@ -20,7 +20,7 @@
    2. [MySQL ORM](#)
 ## Advanced concepts
 7. [System decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
-   1. [Subsystems decomposition](https://github.com/rcarvello/webmvcframework/wiki/System-decomposition)
+   1. [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
    2. [Business Objects](#)
    3. [Content Based decomposition](#)
    4. [Decomposition by localization](#)
