@@ -40,6 +40,9 @@ where the automatic conversion from the URL to the class name works, for example
 
 `http://site/subsystem/.../subsystem/controller/method/param1/param2/.../paramn.`
 
+## Naming convention for subsystems and namespaces
+WebMVC requires that you use mandatory a single word in lowercase for naming a subsystem. It is also preferable to use a short and semantically descriptive name.
+
 ## Managing the inventory record
 
 An example taken from the minierp web application concerns the presentation of the _inventory records list_ whose code is located within the subsystem `manufacturing/Inventory`. It is a simplified version of a software application that aims at the inventory management of a manufacturing industry. The inventory table is taken from the database named minierp and is made of the following attributes:
