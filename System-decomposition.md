@@ -3,27 +3,47 @@ One of the purposes of WebMVC is to provide tools that allow software developers
 
 ## System decomposition and namespaces
 In WebMVC, the decomposition of a software can be pursued considering several perspectives. We have already seen how the splitting into model, view, and controller can be done. MVC is a canonical architectural pattern that can be applied in a great variety of software applications, and in a certain sense, we can say that the MVC decomposition pattern can be used for many application domains regardless of their structure.   
-Another decomposition perspective concerns how to split a software with respect to an application domain. Consider, for example, a software system that has the purpose to manage some fundamental functions of an enterprise such as `manufacturing`and `crm `(customers relationship management); we call it `minierp`. After the system design phase made by the software engineer, the subsystems structure can be represented in WebMVC by means of two fundamental concepts strictly related to each other. They are:
+Another decomposition perspective concerns how to split a software with respect to an application domain. Consider, for example, a software system that has the purpose to manage some fundamental functions of an enterprise such as `manufacturing`and `crm`(customers relationship management); we call it `minierp`. After the system design phase made by the software engineer, the subsystems structure can be represented in WebMVC by means of two fundamental concepts strictly related to each other. They are:
 
-* **a hierarchy of directories**, within which we can organize the different source code files used to compose the software application. ; 
+* a **hierarchy of directories**, by which, we can organize the different source code files used to compose the software application
 
-* namespaces.
+* **namespaces**, groups of related software entities, e.g. classes or interfaces, that each has a unique name or identifier and also a scope in which it was defined
 
->In the broadest definition namespaces are a way of encapsulating items. This can be seen as an abstract concept in many places. For example, in any operating system directories serve to group related files, and act as a namespace for the files within them. As a concrete example, the file foo.txt can exist in both directory /home/greg and in /home/other, but two copies of foo.txt cannot co-exist in the same directory. In addition, to access the foo.txt file outside of the /home/greg directory, we must prepend the directory name to the file name using the directory separator to get /home/greg/foo.txt. This same principle extends to namespaces in the programming world
+>In the broadest definition **namespaces** are a way of encapsulating items. This can be seen as an abstract concept in many places. For example, in any operating system directories serve to group related files, and act as a namespace for the files within them. As a concrete example, the file foo.txt can exist in both directory /home/greg and in /home/other, but two copies of foo.txt cannot co-exist in the same directory. In addition, to access the foo.txt file outside of the /home/greg directory, we must prepend the directory name to the file name using the directory separator to get /home/greg/foo.txt. This same principle extends to namespaces in the programming world
 
-For each subsystem, WebMVC uses a directory to physically store all its classes, interfaces, functions, and constants. Then it uses a namespace to refer each class (or interfaces, functions, and constants) when it needs to be instantiated and executed; **directories and namespaces must have identical names that are conventionally written in lowercase**.  
-For example, if we decide to implement the subsystem `manufacturing `we must define:
+For each subsystem, WebMVC uses both directories and namespaces:
+* It uses directories to physically store all its classes, interfaces, functions, and constants. 
+* Then it uses a namespace to refer each class (or interface, function, etc.) when it needs to be instantiated and executed; 
+
+## Naming convention for subsystems and namespaces 
+
+WebMVC directories and namespaces must mandatory have 
+
+* identical names 
+* identical path
+* they must be conventionally written in lowercase
+* it is also preferable to use a short and semantically descriptive name. 
+
+## A practical example of subsystems
+
+For example, if we decide to implement the subsystem `manufacturing` for the `minierp` application we previously introduced, we must define:
 
 1. `controllers\manufacturing` - the **directory path** where to store classes for the manufacturing subsystem;
 2. `controllers\manufacuring` - the **namespace** that we must use when coding each class of the manufacturing subsystem.
 
+An excerpt of directory structure for the minierp web application is shown in figure 6.1.   
+**We  must mandatory use two decomposition levels for defining the directories structure**: 
 
-An excerpt of directory structure for the minierp web application is shown in figure 6.1. There are now two decomposition levels: the first is the MVC decomposition (directories: controllers, models, and views/templates) and the second is provided by the structure of the application domain. Note that we have a replica of the subsystem application names within the models, views, and controllers directories as well as for the templates directory. In the minierp software, the initial application domain decomposition is made by the subsystems `crm `, and `manufacturing`; the latter comprises the class `Inventory`.
-Note that the directory `controllers `is the root directory from which all application controllers for the defined subsystems can be invoked. This is because in WebMVC the directory controllers is the entry point to access application software functionalities.
+1. the first is the **MVC decomposition**, the directories controllers, models, views and templates 
+2. the second is provided by the directories structure we have for representing the **application domain**. 
+**Important!** we have a replica of the **application domain directories structure** within the models, views, controllers, and templates directory.   
 
 Figure 6.1. _An excerpt of the static system decomposition of minierp._
  
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/minierp_structure.png)
+
+In the minierp software, the initial application domain decomposition is made by the subsystems `crm `, and `manufacturing`; the latter comprises the class `Inventory`.
+Note that the directory `controllers `is the root directory from which all application controllers for the defined subsystems can be invoked. This is because in WebMVC the directory controllers is the entry point to access application software functionalities. You can also note the replica of application domain directories structure (we did at controllers folder level) within models directory, views, and templates.   
 
 ## How to invoke a subsystem controller class
 
@@ -43,8 +63,6 @@ where the automatic conversion from the URL to the class name works, for example
 
 `http://site/subsystem/.../subsystem/controller/method/param1/param2/.../paramn.`
 
-## Naming convention for subsystems and namespaces
-WebMVC requires that you use mandatory a single word in lowercase for naming a subsystem. It is also preferable to use a short and semantically descriptive name.
 
 ## Managing the inventory record
 
