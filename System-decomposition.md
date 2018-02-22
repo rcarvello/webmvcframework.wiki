@@ -177,3 +177,4 @@ Assuming that in the table inventory there are data of components necessary to b
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/inventory_output.png)
 
 
+//TODO
