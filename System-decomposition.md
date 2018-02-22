@@ -22,7 +22,7 @@ WebMVC directories and namespaces must mandatory have
 * identical names 
 * identical path
 * they must be conventionally written in lowercase
-* it is also preferable to use a short and semantically descriptive name. 
+* it is also preferable to use shorts and semantically descriptive names. 
 
 ## A practical example of subsystems
 
