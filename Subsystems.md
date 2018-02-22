@@ -1,7 +1,7 @@
 ## Introduction
 One of the purposes of WebMVC is to provide tools that allow software developers to take advantage of sound principles when they design and implement complex web applications. An important principle of software engineering is _system decomposition_ that can be used to split out a software system into smaller interacting parts, called subsystems, in order to dominate the system complexity.
 
-## System decomposition and namespaces
+## Subsystems and namespaces
 In WebMVC, the decomposition of a software can be pursued considering several perspectives. We have already seen how the splitting into model, view, and controller can be done. MVC is a canonical architectural pattern that can be applied in a great variety of software applications, and in a certain sense, we can say that the MVC decomposition pattern can be used for many application domains regardless of their structure.   
 Another decomposition perspective concerns how to split a software with respect to an application domain. Consider, for example, a software system that has the purpose to manage some fundamental functions of an enterprise such as `manufacturing`and `crm`(customers relationship management); we call it `minierp`. After the system design phase made by the software engineer, the subsystems structure can be represented in WebMVC by means of two fundamental concepts strictly related to each other. They are:
 
