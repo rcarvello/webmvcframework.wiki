@@ -8,7 +8,9 @@ Another decomposition perspective concerns how to split a software with respect 
 * a hierarchy of directories; 
 * namespaces.
 
-For each subsystem, WebMVC uses a directory to physically store all its classes and uses a namespace to refer each class when it needs to be instantiated and executed; **directories and namespaces must have identical names that are conventionally written in lowercase**.  
+>In the broadest definition namespaces are a way of encapsulating items. This can be seen as an abstract concept in many places. For example, in any operating system directories serve to group related files, and act as a namespace for the files within them. As a concrete example, the file foo.txt can exist in both directory /home/greg and in /home/other, but two copies of foo.txt cannot co-exist in the same directory. In addition, to access the foo.txt file outside of the /home/greg directory, we must prepend the directory name to the file name using the directory separator to get /home/greg/foo.txt. This same principle extends to namespaces in the programming world
+
+For each subsystem, WebMVC uses a directory to physically store all its classes, interfaces, functions, and constants. Then it uses a namespace to refer each class (or interfaces, functions, and constants) when it needs to be instantiated and executed; **directories and namespaces must have identical names that are conventionally written in lowercase**.  
 For example, if we decide to implement the subsystem `manufacturing `we must define:
 
 1. `controllers\manufacturing` - the **directory path** where to store classes for the manufacturing subsystem;
