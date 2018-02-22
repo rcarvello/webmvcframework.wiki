@@ -139,6 +139,9 @@ You should see the bootstrap mobile version of the homepage
 ## Summary
 This example shows you how WebMVC, by separating GUI Design, View and Controller and by managing their cooperation realizes an efficient implementation of the "Separation of Concern". We will discuss [here](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition) in depth about this benefit. Right now consider only the advantage deriving from avoid to mix programming languages into a single source code when you need to show the **static content** of a web page rather than simple string messages.   
 We also focused on how OOP and even more the controller autorun behavior give you effective ways to specialize your code. 
+The figure below shows the View usage
+
+![View](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/request-handling-view.png)
 
 ## Whats next
 In the next example, we expose how to manage [dynamic content](https://github.com/rcarvello/webmvcframework/wiki/Dynamic-content). For dynamic content, we define a content inside a web page that is evaluated and generated at runtime, rather than static content we can design at development time inside a template. For this purpose, we can adopt a better practice to using and instantiating the View.
