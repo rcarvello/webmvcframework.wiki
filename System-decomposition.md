@@ -1,11 +1,12 @@
+## Introduction
 One of the purposes of WebMVC is to provide tools that allow software developers to take advantage of sound principles when they design and implement complex web applications. An important principle of software engineering is _system decomposition_ that can be used to split out a software system into smaller interacting parts, called subsystems, in order to dominate the system complexity.
 
-In WebMVC, the decomposition of a software can be pursued considering several perspectives. We have already seen how the splitting into model, view, and controller can be done. MVC is a canonical architectural pattern that can be applied in a great variety of software applications, and in a certain sense, we can say that the MVC decomposition pattern can be used for many application domains regardless of their structure.
-
+## System decomposition and namespaces
+In WebMVC, the decomposition of a software can be pursued considering several perspectives. We have already seen how the splitting into model, view, and controller can be done. MVC is a canonical architectural pattern that can be applied in a great variety of software applications, and in a certain sense, we can say that the MVC decomposition pattern can be used for many application domains regardless of their structure.   
 Another decomposition perspective concerns how to split a software with respect to an application domain. Consider, for example, a software system that has the purpose to manage some fundamental functions of an enterprise such as `manufacturing`and `crm `(client relationship management); we call it `minierp`. After the system design phase made by the software engineer, the subsystems structure can be represented in WebMVC by means of two fundamental concepts strictly related to each other. They are:
 
 * a hierarchy of directories; 
-* the namespace.
+* namespaces.
 
 For each subsystem, WebMVC uses a directory to physically store all its classes and uses a namespace to refer each class when it needs to be instantiated and executed; **directories and namespaces must have identical names that are conventionally written in lowercase**.  
 For example, if we decide to implement the subsystem `manufacturing `we must define:
@@ -14,12 +15,12 @@ For example, if we decide to implement the subsystem `manufacturing `we must def
 2. `controllers\manufacuring` - the **namespace** that we must use when coding each class of the manufacturing subsystem.
 
 
-An excerpt of directory structure for the minierp web application is shown in the figure 6.1. There are now two decomposition levels: the first is the MVC decomposition (directories: controllers, models, and views/templates) and the second is provided by the structure of the application domain. Note that we have a replica of the subsystem application names within the models, views, and controllers directories as well as for the templates directory. In the minierp software, the initial application domain decomposition is made by the subsystems `crm `, and `manufacturing`; the latter comprises the class `Inventory`.
+An excerpt of directory structure for the minierp web application is shown in figure 6.1. There are now two decomposition levels: the first is the MVC decomposition (directories: controllers, models, and views/templates) and the second is provided by the structure of the application domain. Note that we have a replica of the subsystem application names within the models, views, and controllers directories as well as for the templates directory. In the minierp software, the initial application domain decomposition is made by the subsystems `crm `, and `manufacturing`; the latter comprises the class `Inventory`.
 Note that the directory `controllers `is the root directory from which all application controllers for the defined subsystems can be invoked. This is because in WebMVC the directory controllers is the entry point to access application software functionalities.
 
 Figure 6.1. _An excerpt of the static system decomposition of minierp._
  
-![](https://github.com/rcarvello/webmvcframework/tree/master/docs/wiki_resource/minierp_structure.PNG)
+![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/minierp_structure.png)
 
 # How to invoke a subsystem controller class
 
@@ -167,6 +168,6 @@ Assuming that in the table inventory there are data of components necessary to b
 
 `http://localhost/minierp/manufacturing/inventory/show_inventory`
 
-![](https://github.com/rcarvello/webmvcframework/tree/master/docs/wiki_resource/inventory_output.PNG)
+![](https://github.com/rcarvello/webmvcframework/tree/master/docs/wiki_resource/inventory_output.png)
 
 
