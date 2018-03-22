@@ -6,7 +6,7 @@ You can use WebMVC to effectively create small and medium-sized web projects reg
 ## WebMVC concepts
 
 WebMVC defines:
-* A set of assumptions, models, and practices that constitutes a way for building a software application
+* A set of assumptions, models, and practices that constitutes a way for compounding and building a software application
 * A software system that is intended to be instantiated for:
   * defining the architecture for a family of sub-systems and providing the basic building blocks to create them
   * defining the places where adaptations for specific functionality should be made and run
