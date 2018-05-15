@@ -150,7 +150,7 @@ Now, if you will give a look inside the source code below, regarding the HTML th
 </body>
 </html>
 ```
-Now, by having distinct blocks regarding each user's roles, for dynamically assigning him their respective set of values,  we need to rearrange the `views\NetsedBlocks` by adding the method `setUsersRoles($usersRoles)`. See the code below and also pay attention to its comments:
+Now, by having distinct blocks regarding each user's roles, for dynamically assigning him the corresponding set of values,  we need to rearrange the `views\NetsedBlocks` by adding the method `setUsersRoles($usersRoles)`. See the code below and also pay attention to its comments:
 ```php
 <?php
 
