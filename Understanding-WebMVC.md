@@ -47,7 +47,7 @@ The flow description is the following;
 8. Finally, the Dispatcher sends back the output as HTTP response   
 
 ## Naming convention 
-WebMVC requires that **you must mandatorily use PascalCase and camelCase notation** for naming respectively classes or methods. Furthermore is strictly recommended (but optional)  to use a unique name for all MVC parts.  For example, if you are designing the home page of your site, you can use the name "Home" for all classes such as the Controller, View, Model, and the name 'home' for the Template, You can also use the name 'Home' for many other files, such as language translation files,  which we will show you later. See the following figure:       
+WebMVC requires that **you must mandatorily use PascalCase and camelCase notation for naming, respectively, classes and methods**. Furthermore is strictly recommended (but optional)  to use a unique name for all MVC parts.  For example, if you are designing the home page of your site, you can use the name "Home" for all classes such as the Controller, View, Model, and the name 'home' for the Template, You must also use the name 'Home' for many other files, such as language translation files,  which we will show you later. See the following figure:       
 
 ![Naming convention](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/naming_convention.png)  
 
