@@ -19,7 +19,7 @@ To install the framework:
 1. [Download](https://github.com/rcarvello/webmvcframework/archive/master.zip) it from Github
 2. Create a project folder in the root folder of your web server
 3. Copy all the directories downloaded from Github into the project folder
-4. Run `sql/mrp.sql` to install database sample tables. See the comments inside `sql/mrp.sql` to known pre-build users and passwords) 
+4. Run `sql/mrp.sql` to install database sample tables. See the comments inside `sql/mrp.sql` to known pre-build users and passwords
 5. Go into the project folder and modify the following lines of `config/application.config.php` according to your MySQL database and Apache Web Server configuration
 ```php
 /**
