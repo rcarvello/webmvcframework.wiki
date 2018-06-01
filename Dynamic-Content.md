@@ -72,7 +72,7 @@ WebMVC provides you with some special types of placeholders you can define at de
  * @license https://opensource.org/licenses/BSD-3-Clause This software is distributed under BSD-3-Clause Public License
  */
 
-define("GLOBAL_SITEURL","http://loclahost");
+define("GLOBAL_SITEURL","http://localhost");
 define("GLOBAL_WELCOMEMESSAGE","Welcome");
 
 ```
