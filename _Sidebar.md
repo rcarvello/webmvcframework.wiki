@@ -1,7 +1,7 @@
 ## Overview
 1. [Home](https://github.com/rcarvello/webmvcframework/wiki/Home)
 2. [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup)
-   1. [Optional configurations](#)
+   1. [Advancend/Optional configurations](https://github.com/rcarvello/webmvcframework/wiki/Advanced-configuration)
 3. [Understanding WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
 ## Basic concepts
 4. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
