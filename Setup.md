@@ -51,4 +51,4 @@ define("SITEURL","http://PUT_YOUR_HOST/PUT_YOUR_WEB_FOLDER");
 ```
 
 ## Whats next
-In the next section, we show you how to configure some [optional parameters](#). Alternatively, you can start understanding [how WebMVC works](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC).
+In the next section, we show you how to configure some [advanced option](https://github.com/rcarvello/webmvcframework/wiki/Advanced-configuration). Alternatively, you can start understanding [how WebMVC works](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC).
