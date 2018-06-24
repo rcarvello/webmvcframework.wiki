@@ -6,7 +6,7 @@ In order to develop using WebMVC framework you need:
 * Operating System: Linux, Mac or Windows
 * Server: Apache web server with mod_rewrite enabled
 * Database: MySQL (from 5.0 to the latest version)
-* Programming language: PHP (from 5.3 to the latest version) with DOM and mysqli extensions
+* Programming language: PHP (from 5.3 to the latest version) with DOM, MySQLi and GD extensions enabled 
 
 ## Skills requirements 
 The technical skills you need for developing with WebMVC are:    
@@ -48,6 +48,19 @@ define('DBPORT', '3306');
  * @example: http://localhost/webmvc
  */
 define("SITEURL","http://PUT_YOUR_HOST/PUT_YOUR_WEB_FOLDER");
+
+/**
+ * Defines a constant for indicating the default login controller
+ * You can use URL notation for specifying your custom Controller
+ */
+define("DEFAULT_LOGIN_PAGE", "common/login");
+
+/**
+ *  Instructs framework if MYSQL uses FULL_GROUP_BY sql mode
+ *  On MySQL > 5.7  FULL_GROUP_BY is enabled by default
+ *  If on your MySQL ULL_GROUP_BY is ON set it to true else false 
+ */
+define ("MYSQL_MODE_FULL_GROUP_BY",false);
 ```
 
 ## Whats next
