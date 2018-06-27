@@ -56,9 +56,10 @@ define("SITEURL","http://PUT_YOUR_HOST/PUT_YOUR_WEB_FOLDER");
 define("DEFAULT_LOGIN_PAGE", "common/login");
 
 /**
- *  Instructs framework if MYSQL uses FULL_GROUP_BY sql mode
+ *  Instructs framework if MYSQL uses FULL_GROUP_BY sql mode.
  *  On MySQL > 5.7  FULL_GROUP_BY is enabled by default
- *  If on your MySQL ULL_GROUP_BY is ON set it to true else false 
+ *  When MySQL FULL_GROUP_BY is ON set this constant to true
+ *  else false
  */
 define ("MYSQL_MODE_FULL_GROUP_BY",false);
 ```
