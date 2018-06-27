@@ -56,10 +56,14 @@ define("SITEURL","http://PUT_YOUR_HOST/PUT_YOUR_WEB_FOLDER");
 define("DEFAULT_LOGIN_PAGE", "common/login");
 
 /**
- *  Instructs framework if MYSQL uses FULL_GROUP_BY sql mode.
- *  On MySQL > 5.7  FULL_GROUP_BY is enabled by default
+ *  Instructs framework if MySQL uses FULL_GROUP_BY SQL mode.
+ *  On MySQL > 5.7  FULL_GROUP_BY is enabled by default.
  *  When MySQL FULL_GROUP_BY is ON set this constant to true
- *  else false
+ *  else false.
+ *  Note: 
+ *  FULL_GROUP_BY ON reduces the Paginator component performances.
+ *  So is highly recommended to configure your MySQL and set it 
+ *  to OFF.
  */
 define ("MYSQL_MODE_FULL_GROUP_BY",false);
 ```
