@@ -316,4 +316,4 @@ The following figure gives a graphical representation of these points:
 
 ![mvc mysql summary](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/request-handling-in-webmvc-mysql.png)
 ## Whats next
-In the [next page](#), we show you how INSERT, UPDATE, and DELETE data from a database. 
+In the [next page](https://github.com/rcarvello/webmvcframework/wiki/MySQL-ORM), we show you how to INSERT, UPDATE, and DELETE data from a database by using the WEB MVC ORM Engine. 
