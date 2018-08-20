@@ -48,7 +48,7 @@ then we typed both controller and method names by separating them with a  "/" (w
 
 That's it all.  
   
-Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation and method invocation in order to avoid tedious operations of configuration for running the controllers. The _convention over configuration_ mechanism used by WebMBC is simple: as we just said before, you must mandatorily use the PascalCase and camelCase notation when naming, respectively, classes and methods. 
+Therefore, you don't need to configure the execution of a particular Controller, but you just use the URL notation proposed by WebMVC. This simplicity derives from the _convention over configuration_ approach that the framework uses for object instantiation and method invocation in order to avoid tedious operations of configuration for running the controllers. The _convention over configuration_ mechanism used by WebMVC is simple: as we just said before, you must mandatorily use the PascalCase and camelCase notation when naming, respectively, classes and methods. 
 
 ## Insights: Controller and object methods 
 As you can see in the example, for creating a Controller you must write a common PHP Class that uses and extends the abstract `framework\Controller` class. Then you must and save it into the directory controllers. By adding public methods to `controllers\Home class`, you are able to implement some application logic that can be executed by an HTTP request. 
