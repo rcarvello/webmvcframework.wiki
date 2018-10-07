@@ -195,5 +195,7 @@ Assuming that in the table inventory there are data of components necessary to b
 
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/inventory_output.png)
 
+## Summary
 
-//TODO
+## What's Next
+In the next section, you will learn how WebMVC let you apply another pattern for [decomposing the content of an application](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition)
