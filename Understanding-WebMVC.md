@@ -8,7 +8,7 @@ About the templates folder, the only thing you must know is that it will contain
 
 ![WebMVC Folders Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCFolders.png)
 
-## Load and Dispatch by convention
+## Load and Dispatch by "Convention over Configuration"
 When you build a traditional PHP application, there is a one-to-one correspondence between a URL and a PHP page. If you make an HTTP request like `http://server/home.php` from the server, then there had better be a page on disk named `home.php`. If the `home.php` file does not exist, you get an ugly 404 - Page Not Found error.
 
 When building a WebMVC application, in contrast, there is no correspondence between the URL that you type into your browser's address bar and the files that you find in your application. _**In a WebMVC application, a URL corresponds to a controller action instead of a page on disk**_.
