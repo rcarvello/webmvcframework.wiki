@@ -26,7 +26,7 @@ class WebPageProductsList extends EchoController
     }
 }
 ```
-We are simulating that this page, together with its specialized responsibility to show products list, it must show others generics sections, like the site navigation bar, the status bar and credits information. We emulated this actions just by printing a message respectively for each action.      
+We are simulating a page having a specialized responsibility to show a section containing products list. The page also shows many sections that should be shared across the different pages of the e-commerce application. These sections are the site navigation bar, the status bar, and credit information. Finally, we emulated the output of the page that shows the products list just by printing one message respectively for each section.    
 Now suppose we need a new web page, we call it  `controllers\WebPageProductDetail`, that must show the same generics section regarding navigation, credits information and status bar but it must show a product detail rather than the products list.  
 We can code `controllers\WebPageProductDetail` in this way:
 ```php
