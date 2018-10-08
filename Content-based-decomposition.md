@@ -1,6 +1,6 @@
 ## Introduction
-You just learned how WebMVC let you [decompose an application into subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems). Unfortunately, thi is not the only way to better organize software development.   
-For introducing a new way or decomposing a system, you can consider the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Controller-autorun-method#usage-example-of-autorun), when we showed the web page for browsing products of an e-commerce application. We observed how it can dispose of different sections of content (such as navigation bar, status bar, and credit information) could be shared with other pages, such as product detail page, cart and so on. 
+You just learned how WebMVC let you [decompose an application into subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems). Unfortunately, this is not the only way to better organize software development.   
+For introducing a new way or decomposing a system, we consider the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Controller-autorun-method#usage-example-of-autorun), when we showed the web page for browsing products of an e-commerce application. We observed how it can dispose of different sections of content (such as navigation bar, status bar, and credit information) could be shared with other pages, such as product detail page, cart and so on. 
 So, in addition of applying a decomposition by subsystems to logically organize our e-commerce application (subsystems such as the store, orders, users), we can also decompose the content of a web page in many small sections. Then we could reuse each of these sections when shared across different pages.
 
 ## HMVC for applying the content decomposition
