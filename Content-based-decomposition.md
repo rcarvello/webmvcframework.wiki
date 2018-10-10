@@ -11,7 +11,7 @@ While subsystems provide an efficient way to apply separation of logical applica
 HMCV is a built-in feature of WebMVC framework that allows you for nesting Controllers in a very simple way for producing nested contents inside a web page.  
 Let's start coding by reconsidering the e-commerce example but by simplifying it and by assuming we need to develop just the products list, the product detail page and by sharing among them a simple navigation bar. Take a look at the following UML diagram representing controller classes relationships:  
 
-![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-01.png)
+![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-01b.png)
 
 The diagram defines:
 - Two primary subsystems (namespaces): `framework` (from WebMVC) and `ecommerce` (we use it for encapsulating all e-commerce classes)
@@ -19,6 +19,6 @@ The diagram defines:
 - Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers
 - Inside `common `namespace we put `NavigationBar`controller
 - Finally diagram shows you the following relationships: 
-    - ProductsList contains NavigationBar
-    - ProductDetail contains NavigationBar
+    - ProductsList is composed of a NavigationBar
+    - ProductDetailis is composed of NavigationBar (the same as above)
     - ProductsList, ProductDetail and NavigationBar extend the base class Controller provided by WebMC
