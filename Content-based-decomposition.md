@@ -14,7 +14,7 @@ Let's start coding by reconsidering the e-commerce example but by simplifying it
 ![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-01b.png)
 
 The diagram defines:
-- Two primary subsystems (namespaces): `framework` (from WebMVC) and `ecommerce` (we use it for encapsulating all e-commerce classes)
+- Two primary subsystems (mapped as namespaces): `framework` (obtained from WebMVC) and `ecommerce` (we will use it for encapsulating all e-commerce classes)
 - Inside the `ecommerce` subsystem, we design two child subsystems: `store` and `common` respectively used for encapsulating the store classes and the common classes we need to reuse across all classes of the e-commerce application.
 - Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers
 - Inside `common `namespace we put `NavigationBar`controller
