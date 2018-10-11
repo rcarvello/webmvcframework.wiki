@@ -284,7 +284,7 @@ SQL;
 
 }
 ```
-So we can run once again `controllers\Nested Blocks` by typing `http://localhost/nested blocks` to obtain the same result we shown on the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Model), but now by having data provided by MySQL:   
+So we can run once again `controllers\Nested Blocks` by typing `http://localhost/nested_blocks` to obtain the same result we shown on the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Model), but now by having data provided by MySQL:   
 
 ![Model](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/nested_blocks04.png)
 
