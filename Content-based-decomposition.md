@@ -33,9 +33,9 @@ The file system structure for representing subsystems and classes for controller
 Note that you can imagine having moreover subsystems: `users`, `sales`and so on.    
 As shown in the figure below, Models, Views and Templates will have a mirror structure:
 
-![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-all.png)
+![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVCFS.png)
 
 You already known that Templates folder will contain the HTML files of the GUI design.
 
-## Coding the content decomposition
+## Coding content decomposition
 //TODO
