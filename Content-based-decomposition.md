@@ -14,11 +14,19 @@ Let's start coding by reconsidering the e-commerce example but by simplifying it
 ![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-01b.png)
 
 The diagram defines:
-- Two primary subsystems (mapped as namespaces): `framework` (obtained from WebMVC) and `ecommerce` (we will use it for encapsulating all e-commerce classes)
+- Two primary subsystems inside a rettagle: `framework` (obtained from WebMVC) and `ecommerce` (we will use it for encapsulating all e-commerce classes). Also remember that subsystems will be logically mapped using namespaces.
 - Inside the `ecommerce` subsystem, we design two child subsystems: `store` and `common` respectively used for encapsulating the store classes and the common classes we need to reuse across all classes of the e-commerce application.
 - Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers
 - Inside `common `namespace we put `NavigationBar`controller
-- Finally diagram shows you the following relationships: 
+- Finally, diagram shows you the following relationships: 
     - ProductsList is composed of a NavigationBar
-    - ProductDetailis is composed of NavigationBar (the same as above)
+    - ProductDetails is composed of NavigationBar (the same as above)
     - ProductsList, ProductDetail and NavigationBar extend the base class Controller provided by WebMC
+
+The file system structure for representing subsystems and classes for controllers is shown in the following figure:
+
+![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-02-controllers.png)
+
+The file system structure for representing WebMVV controllers, models, views and templates is shown in the following figure:
+
+![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-all.png)
