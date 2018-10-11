@@ -17,25 +17,25 @@ Now, take a look at the following UML diagram we made for representing controlle
 
 Note that, just for simplifying, we are only considering controller classes. Models and Views will have a similar design.   
 The diagram defines:
-- Two primary subsystems inside a rettagle: `framework` (obtained from WebMVC) and `ecommerce` (we will use it for encapsulating all e-commerce classes). Also remember that subsystems will be logically mapped using namespaces.
+- Two primary subsystems illustrated using two boundary rectangles: `framework` (obtained from WebMVC) and `ecommerce` (we will use it for encapsulating all e-commerce classes). Also, you must remember that subsystems must be logically encapsulated by using namespaces (in the figure the names preceding colon) 
 - Inside the `ecommerce` subsystem, we design two child subsystems: `store` and `common` respectively used for encapsulating the store classes and the common classes we need to reuse across the e-commerce application.
 - Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers for managing thei respective pages
 - Inside `common `namespace we put `NavigationBar`controller for managing the navigation bar 
-- Finally, diagram shows you the following relationships rappresenting pages composition: 
-    - ProductsList is composed of a NavigationBar
-    - ProductDetails is composed of NavigationBar (the same as above)
-    - ProductsList, ProductDetail and NavigationBar extend the base class Controller provided by WebMC
+- Finally, diagram shows you the following relationships representing pages composition: 
+    - `ProductsList` is composed of a `NavigationBar`
+    - `ProductDetails` is composed of `NavigationBar` (the same as above)
+    - `ProductsList`, `ProductDetail` and `NavigationBar` extend the base class `Controller` provided by WebMC
 
 The file system structure for representing subsystems and classes for controllers is shown in the following figure:
 
 ![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-02-controllers.png)
 
 Note that you can imagine having moreover subsystems: `users`, `sales`and so on.    
-As shown in the figure below, Models, Views and Templates will have a mirror structure:
+As shown in the figure below, Models, Views, and Templates will have a mirror structure:
 
 ![HMVC UML Diagram](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVCFS.png)
 
-You already known that Templates folder will contain the HTML files of the GUI design.
+You already knew that the `Templates` folder will contain the HTML files for GUI.
 
 ## Coding content decomposition
 //TODO
