@@ -71,10 +71,10 @@ They are:
 - snake_case notation for typing URL requests and running controllers  
 
 So you simply:
-- Code your MVC classes with an HTML template for GUI design.
-- Use PascalCase, camelCase, and snake_case notation when coding or saving files.
+- Code your MVC classes and GUI HTML templates.
+- Use PascalCase, camelCase notations when coding/saving classes and snake_case notation when saving templates.
 - Store all files into their respective folders
-- type the URL request using snake_case
+- Type a controller name from a browser by using the snake_case notation 
 
 ## What's next
 After the explanation of the main architecture of WebMVC, and by understanding its basic structure we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
