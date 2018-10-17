@@ -63,11 +63,18 @@ Note that the convention we discussed so far, of using a single name for all the
 ## Summary
 We exposed the basic concepts you need to understand before using WebMVC framework for developing an application.
 They are:
-- Files organization by using special folders: controllers, models, views, and templates
-- The roles of controllers, models, views, and templates
-- PascalCase notation forn naming classes
-- camelCase notation for naming methods
-- snake_case notation for typing URL requests and running controllers 
+- The roles of models, views, controllers (MVC) classes and of templates.
+- Files organization by using special folders: models, views, controllers and templates for storing MVC classes and HTML templates.
+- PascalCase notation for naming classes 
+- camelCase notation for naming their methods
+- snake_case notation for naming templates
+- snake_case notation for typing URL requests and running controllers  
+
+So you simply:
+- Code your MVC classes with an HTML template for GUI design.
+- Use PascalCase, camelCase, and snake_case notation when coding or saving files.
+- Store all files into their respective folders
+- type the URL request using snake_case
 
 ## What's next
 After the explanation of the main architecture of WebMVC, and by understanding its basic structure we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
