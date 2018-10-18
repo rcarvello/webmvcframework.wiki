@@ -60,7 +60,8 @@ Although we can use the same name for the different MVC classes triad, the uniqu
 
 Generally, a WebMVC Assembly, that inherits its name from Controller (alias root Controller), can furthermore aggregate together many more parts, rather than only its related Controller, Model View and Template. In fact, it can assemble, into a hierarchical structure, many more parts like nested MVC triad and/or Components. All those nested elements may be also considered as Child MVC Assemblies. We will give you more technical details later about the hierarchy of MVC Assemblies when introducing [Content Decomposition](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition#designing-content-decomposition) and [Components](#).
 
-By looking at the figure above, in which we used a WebMVC Assembly name '_Home_', see the positioning of the `Home.php` classes for the Controller, View, Model in the directory hierarchy of WebMVC. Also, see how we have been using the name '_home_' for the template `home.html.tpl` by putting it under the '_templates_' folder. By convention, we used the "_**snake_case** notation_" by specifying the name using lowercase for naming those files, like template ones, that doesn't contain any classes. At the occurrence of composite words in the WebMVC Assembly name, snake_case notation uses an underscore for separating words, eg. 'hello_world.html.tpl' for naming a Template related to a WebMVC Assembly having the name HelloWorld. The file extension ".html.tpl" is mandatory when naming a Template 
+By looking at the figure above, in which we used a WebMVC Assembly name '_Home_', see the positioning of the `Home.php` classes for the Controller, View, Model in the directory hierarchy of WebMVC. Also, see how we have been using the name '_home_' for the template `home.html.tpl` by putting it under the '_templates_' folder. By convention, we used the "_**snake_case** notation_" (by specifying the name using lowercase) for naming those files, like template ones, that doesn't contain any classes. 
+Don't forget that, at the occurrence of composite words in the WebMVC Assembly name, snake_case notation uses an underscore for separating words, eg. 'hello_world.html.tpl' for naming a Template related to a WebMVC Assembly having the name HelloWorld. The file extension ".html.tpl" is mandatory when naming a Template 
 
 Note that the convention we discussed so far, of using a single name for all the main parts of MVC Assembly, is not mandatory. If you prefer you can also decide to name classes and templates by using the traditional suffixes, eg. `HomeController.php`, `HomeModel.php`, `HomeView.php` and `home_template.html.tpl`    
 
@@ -77,8 +78,9 @@ They are:
 So you simply:
 - Code your MVC classes and GUI HTML templates.
 - Use PascalCase, camelCase notations when coding/saving classes and snake_case notation when saving templates.
+- We strongly suggest to you to identify WebMVC Assembly names for logically reppresenting each MVC triad and for naming its parts.
 - Store all files into their respective folders
-- Type a controller name from a browser by using the snake_case notation 
+- Type a Controller name from a browser by using the snake_case notation 
 
 ## What's next
 After the explanation of the main architecture of WebMVC, and by understanding its basic structure we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
