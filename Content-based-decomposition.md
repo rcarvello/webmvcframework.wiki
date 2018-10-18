@@ -12,7 +12,7 @@ HMCV is a built-in feature of WebMVC framework that allows you for nesting Contr
 
 ![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/HMVC-structure.png)
 
-Each assembly functions independently from one another. An assembly can request access to another WebMVC assemby via their controllers. Both of these points allow the application to be distributed over multiple locations, if needed. In addition, the layering of WebMVC assemby allows for a more in depth and robust application development. This leads to several advantages: 
+Each assembly functions independently from one another. An assembly can request access to another WebMVC assembly via their controllers. Both of these points allow the application to be distributed over multiple locations if needed. In addition, the layering of WebMVC assembly allows for a more in-depth and robust application development. This leads to several advantages: 
 
 - Modularization: Reduction of dependencies between the disparate parts of the application.
 - Organization: Having a composition mechanism of WebMVC assemblies lighter workloads.
@@ -29,11 +29,11 @@ Now, take a look at the following UML diagram we made for representing controlle
 
 Note that, just for simplifying, we are only considering controller classes. Models and Views will have a similar design.   
 The diagram defines:
-- Two primary subsystems illustrated using two boundary rectangles: `framework` (obtained from WebMVC) and `ecommerce` (we will use it for encapsulating all e-commerce classes). Also, you must remember that subsystems must be logically encapsulated by using namespaces (in the figure the names preceding colon) 
-- Inside the `ecommerce` subsystem, we design two child subsystems: `store` and `common` respectively used for encapsulating the store classes and the common classes we need to reuse across the e-commerce application.
-- Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers for managing thei respective pages
+- Two primary subsystems illustrated using two boundary rectangles: `framework` (obtained from WebMVC) and `e-commerce` (we will use it for encapsulating all e-commerce classes). Also, you must remember that subsystems must be logically encapsulated by using namespaces (in the figure the names preceding colon) 
+- Inside the `e-commerce` subsystem, we design two child subsystems: `store` and `common` respectively used for encapsulating the store classes and the common classes we need to reuse across the e-commerce application.
+- Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers for managing their respective pages
 - Inside `common `namespace we put `NavigationBar`controller for managing the navigation bar 
-- Finally, diagram shows you the following relationships representing pages composition: 
+- Finally, the diagram shows you the following relationships representing pages composition: 
     - `ProductsList` is composed of a `NavigationBar`
     - `ProductDetails` is composed of `NavigationBar` (the same as above)
     - `ProductsList`, `ProductDetail` and `NavigationBar` extend the base class `Controller` provided by WebMC
