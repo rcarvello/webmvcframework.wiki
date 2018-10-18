@@ -51,10 +51,10 @@ WebMVC requires that **you must mandatorily use PascalCase and camelCase notatio
 
 ![Naming convention](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/naming_convention.png)  
 
->From a conceptual point of view, this means that you can specify a unique name that identifies the MVC triad. In this exampe we call it _Home_ and it defines a **WebMVC Assembly** for encapusulating the MVC triad coperation.   
-A WebMVC Assembly identifies a name we can use for phisically naming the MVC classes and the HTML template and for logically reppresenting all computational parts that cooperate toghether for realizing a goal.
+>From a conceptual point of view, this means that you can specify a unique name that identifies the MVC triad. In this example, we call it _Home_ and it defines a **WebMVC Assembly** for encapsulating the MVC triad cooperation.   
+A WebMVC Assembly identifies a name we can use for physically naming the MVC classes and the HTML template and for logically representing all computational parts that cooperate together for realizing a goal.
 
-> Techinical info:  
+> Technical info:  
 Although we can use the same name for the different MVC classes triad, the unique identification of a single class name still will be possible because WebMVC uses the **PHP namespaces** for encapsulating each class; this convention allows avoiding naming conflicts and the proliferation of names in complex projects. We will provide more details about using namespaces when they will be used for [managing subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems#subsystems-and-namespaces) for decomposing the system. 
 >   
 
@@ -69,7 +69,7 @@ Note that the convention we discussed so far, of using a single name for all the
 We exposed the basic concepts you need to understand before using WebMVC framework for developing an application.
 They are:
 - The roles of models, views, controllers (MVC) classes and of templates.
-- Files organization by using special folders: models, views, controllers and templates for storing MVC classes and HTML templates.
+- Files organization by using special folders: models, views, controllers, and templates for storing MVC classes and HTML templates.
 - PascalCase notation for naming classes 
 - camelCase notation for naming their methods
 - snake_case notation for naming templates
@@ -78,9 +78,9 @@ They are:
 So you simply:
 - Code your MVC classes and GUI HTML templates.
 - Use PascalCase, camelCase notations when coding/saving classes and snake_case notation when saving templates.
-- We strongly suggest to you to identify WebMVC Assembly names for logically reppresenting each MVC triad and for naming its parts.
+- We strongly suggest to you to identify WebMVC Assembly names for logically representing each MVC triad and for naming its parts.
 - Store all files into their respective folders
-- Type a Controller name from a browser by using the snake_case notation 
+- Tu execute a Controller (or better to execute a WebMVC Assembly) type its name from a browser by using the snake_case notation 
 
 ## What's next
 After the explanation of the main architecture of WebMVC, and by understanding its basic structure we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
