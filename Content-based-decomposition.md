@@ -32,11 +32,11 @@ The diagram defines:
 - Two primary subsystems illustrated using two boundary rectangles: `framework` (obtained from WebMVC) and `e-commerce` (we will use it for encapsulating all e-commerce classes). Also, you must remember that subsystems must be logically encapsulated by using namespaces (in the figure the names preceding colon) 
 - Inside the `e-commerce` subsystem, we design two child subsystems: `store` and `common` respectively used for encapsulating the store classes and the common classes we need to reuse across the e-commerce application.
 - Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers for managing their respective pages
-- Inside `common `namespace we put `NavigationBar`controller for managing the content for panting a navigation bar 
+- Inside `common `namespace we put `NavigationBar`controller for managing the content needed for painting a navigation bar 
 - Finally, the diagram shows you the following relationships representing pages composition: 
-    - `ProductsList` page contains a `NavigationBar`
-    - `ProductDetails` page contains a `NavigationBar` (the same as above)
-    - `ProductsList`, `ProductDetail` and `NavigationBar` extend the base class `Controller` provided by WebMC
+    - `ProductsList` contains a `NavigationBar`. Lok at the composition relationship into the UML ìdiagram.
+    - `ProductDetails` also contains the previous `NavigationBar` 
+    - `ProductsList`, `ProductDetail` and `NavigationBar` are controllers extending the base class `Controller` provided by WebMC
 
 The file system structure for representing subsystems and classes for controllers is shown in the following figure:
 
