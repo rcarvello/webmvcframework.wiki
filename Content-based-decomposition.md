@@ -34,7 +34,7 @@ The diagram defines:
 - Inside `store` namespace we put `ProductsList `and `ProductDetail` controllers for managing their respective pages
 - Inside `common `namespace we put `NavigationBar`controller for managing the content needed for painting a navigation bar 
 - Finally, the diagram shows you the following relationships representing pages composition: 
-    - `ProductsList` contains a `NavigationBar`. Lok at the composition relationship into the UML ìdiagram.
+    - `ProductsList` contains a `NavigationBar`. Look at the composition relationship into the UML diagram.
     - `ProductDetails` also contains the previous `NavigationBar` 
     - `ProductsList`, `ProductDetail` and `NavigationBar` are controllers extending the base class `Controller` provided by WebMC
 
