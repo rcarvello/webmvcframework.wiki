@@ -70,7 +70,7 @@ use framework\View;
 use controllers\ecommerce\common\NavigationBar as NavigationBar;
 
 
-class Products Listextends Controller
+class ProductsList extends Controller
 {
     protected $view;
     protected $model;
@@ -121,3 +121,4 @@ class Products Listextends Controller
 }
 
 ```
+//TODO
