@@ -50,8 +50,7 @@ As shown in the figure below, Models, Views, and Templates will have a mirror st
 You already knew that the `Templates` folder will contain the HTML files for GUI.
 
 ## Coding content decomposition
-In the following section we code controllers, and templates by ommitting views and modeles because they are not relevant for this purpose:
-These classes are:
+In the following section, we code controllers, and templates by omitting views and models because they are not relevant for this purpose. These classes are:   
 * controllers:
   * controllers\ecommerce\store\ProductsList.php
   * controllers\ecommerce\store\ProductDetail.php
