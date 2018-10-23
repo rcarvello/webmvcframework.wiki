@@ -56,7 +56,8 @@ These classes are:
   * controllers\ecommerce\store\ProductsList.php
   * controllers\ecommerce\store\ProductDetail.php
   * controllers\ecommerce\common\NavigationBar.php
-`
+
+```php
 /**
  * Class ProductsList
  *
@@ -119,4 +120,4 @@ class Products Listextends Controller
     }
 }
 
-`
+```
