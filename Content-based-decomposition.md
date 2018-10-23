@@ -88,7 +88,9 @@ class ProductsList extends Controller
     }
 
     /**
-    * Autorun method. Put your code here for running it after object creation.
+    * Autorun method is automatically executed after object creation.
+    * We do the nesting of the navigation bar.
+    *
     * @param mixed|null $parameters Parameters to manage
     *
     */
@@ -100,8 +102,9 @@ class ProductsList extends Controller
     }
 
     /**
-    * Inizialize the View by using framework\View and pasing it
-    * the GUI design of ecommerce/store/products_list.html.tpl
+    * Get the View by using an instance of concrete framework\View class.
+    * The instance will use the template containing the GUI design stored into 
+    * ecommerce/store/products_list.html.tpl
     */
     public function getView()
     {
@@ -110,7 +113,7 @@ class ProductsList extends Controller
     }
 
     /**
-    * Inizialize the Model by using framework\Model
+    * Get the Model by using an instance of concrete framework\Model class.
     */
     public function getModel()
     {
