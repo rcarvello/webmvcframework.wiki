@@ -50,4 +50,73 @@ As shown in the figure below, Models, Views, and Templates will have a mirror st
 You already knew that the `Templates` folder will contain the HTML files for GUI.
 
 ## Coding content decomposition
-//TODO
+In the following section we code controllers, and templates by ommitting views and modeles because they are not relevant for this purpose:
+These classes are:
+* controllers:
+  * controllers\ecommerce\store\ProductsList.php
+  * controllers\ecommerce\store\ProductDetail.php
+  * controllers\ecommerce\common\NavigationBar.php
+`
+/**
+ * Class ProductsList
+ *
+*/
+namespace controllers\ecommerce\store;
+
+use framework\Controller;
+use framework\Model;
+use framework\View;
+use controllers\ecommerce\common\NavigationBar as NavigationBar;
+
+
+class Products Listextends Controller
+{
+    protected $view;
+    protected $model;
+
+    /**
+    * Object constructor.
+    *
+    * @param View $view
+    * @param Model $mode
+    */
+    public function __construct(View $view=null, Model $model=null)
+    {
+        $this->view = empty($view) ? $this->getView() : $view;
+        $this->model = empty($model) ? $this->getModel() : $model;
+        parent::__construct($this->view,$this->model);
+    }
+
+    /**
+    * Autorun method. Put your code here for running it after object creation.
+    * @param mixed|null $parameters Parameters to manage
+    *
+    */
+    protected function autorun($parameters = null)
+    {
+  
+        $navigation = new NavigationBar();
+        $this->bindController($navigation);
+    }
+
+    /**
+    * Inizialize the View by using framework\View and pasing it
+    * the GUI design of ecommerce/store/products_list.html.tpl
+    */
+    public function getView()
+    {
+        $view = new View("/ecommerce/store/products_list");
+        return $view;
+    }
+
+    /**
+    * Inizialize the Model by using framework\Model
+    */
+    public function getModel()
+    {
+        $model = new Model();
+        return $model;
+    }
+}
+
+`
