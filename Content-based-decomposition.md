@@ -205,7 +205,7 @@ The following figure is the static output produced by the GUI template in which 
 
 ![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-00.png)
 
-So to make the example up un running we need to code the `NavigationBar` controller:
+So to make the example up and running we need also to code the `NavigationBar` (child) controller:
 
 ```php
 /**
@@ -267,7 +267,7 @@ class NavigationBar extends Controller
     }
 }
 ```
-and its GUI template `navigation_bar.htaml.tpl`
+and its GUI template `navigation_bar.html.tpl`
 
 ```html
  <nav class="navbar navbar-default">
