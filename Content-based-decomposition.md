@@ -306,7 +306,7 @@ The GUI template simply draws:
 
 ![HMVC nav bar template](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-04.png)  
 
-Finally the following figure shows the result running `https://server/ecommerce/store/products_list` and producing HMVC:
+Finally the following figure shows you the result running `https://server/ecommerce/store/products_list` and producing HMVC:
 
 ![HMVC products list](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-02.png)
 
