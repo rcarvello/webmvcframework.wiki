@@ -133,8 +133,75 @@ Pay attention to the folowing lines inside the `autorun() method:
        $navigation = new NavigationBar();
        $this->bindController($navigation); 
 ```
-With this two line of code we first create an istance of NavigationBar. Then we bind it inside the ProductList controller.
-By binding, a controller inside another one will produce a hierarchy structure of nested controllers. 
+With this two lines of code, we first create an instance of `NavigationBar` (remember we designed the `NavigationBar` as a child of the root controller `ProducstList`). Secondly, we put the instance inside the `ProductList` controller simply by binding it into the caller controller. The `bind` method also requires a special placeholder that must be present into the GUI of `ProducstList` and the placeholder must be also named equal to the child controller. Look at the following template we designed for ProductsList.  You will find the placeholder we just described named  {Controller:ecommerce\common\NavigationBar}: 
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>eCommerce Demo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap core CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet" media="screen">
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.js"></script>
+    <![endif]-->
+</head>
+<body>
+
+<div class="container">
+
+    {Controller:ecommerce\common\NavigationBar}
+
+    <h1>This is the products list demo page</h1>
+    <hr>
+    
+    <table id="" class="table table-hover">
+        <thead>
+            <tr>
+                <th>Product name</th>
+                <th>Description</th>
+                <th class="text-right">Price</th>
+                <th> </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Mouse</td>
+                <td>High quality mouse</td>
+                <td class="text-right">30,45</td>
+                <td><a href="#">Show detail</a></td>
+            </tr>
+            <tr>
+                <td>Printer</td>
+                <td>Laserjet 20 pages/mm</td>
+                <td class="text-right">90,00</td>
+                <td><a href="#">Show detail</a></td>
+            </tr> 
+            <tr>
+                <td>Monitor</t></td>
+                <td>LCD 23''</td>
+                <td class="text-right">150,00</td>
+                <td><a href="#">Show detail</a></td>
+            </tr>  
+        </tbody>
+    </table>
+    
+</div>
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+
+<!-- Include all compiled plugins (below), or include individual files as needed -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
+<hr><div class="container"></div><div class="well"><h3> WebMVC Assembly: controllersbuildersSkeletonBuilder</h3>Root Controller:<br><br><ul><li><i>Assembly Controller: <b>controllersbuildersSkeletonBuilder</b></i></li><li>Model: modelsbuildersSkeletonBuilder</li><li>View: viewsbuildersSkeletonBuider</li><li>Template: builders/skeleton_builder</li><br></ul></div></div></body>
+</html>
+```
+
 
 The NavigationBar controller:
 
