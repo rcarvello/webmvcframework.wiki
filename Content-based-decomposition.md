@@ -127,6 +127,14 @@ class ProductsList extends Controller
 }
 
 ```
+Pay attention to the folowing lines inside the `autorun() method: 
+
+```php
+       $navigation = new NavigationBar();
+       $this->bindController($navigation); 
+```
+With this two line of code we first create an istance of NavigationBar. Then we bind it inside the ProductList controller.
+By binding, a controller inside another one will produce a hierarchy structure of nested controllers. 
 
 The NavigationBar controller:
 
