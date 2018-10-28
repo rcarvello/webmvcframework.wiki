@@ -50,11 +50,11 @@ As shown in the figure below, Models, Views, and Templates will have a mirror st
 You already knew that the `Templates` folder will contain the HTML files for GUI.
 
 ## Coding content decomposition
-In the following section, we code controllers, and templates by omitting views and models because they are not relevant for this purpose. These classes are:   
+In the following section, we code controllers, and templates by omitting views and models because they are not relevant for this purpose. These file are:   
 * controllers:
-  * controllers\ecommerce\store\ProductsList.php
-  * controllers\ecommerce\store\ProductDetail.php
-  * controllers\ecommerce\common\NavigationBar.php
+  * `controllers\ecommerce\store\ProductsList.php`
+  * `controllers\ecommerce\store\ProductDetail.php`
+  * `controllers\ecommerce\common\NavigationBar.php`
 
 ```php
 /**
@@ -122,5 +122,66 @@ class ProductsList extends Controller
     }
 }
 
+```
+
+
+
+```php
+namespace controllers\ecommerce\common;
+
+use framework\Controller;
+use framework\Model;
+use framework\View;
+use models\ecommerce\common\NavigationBar as NavigationBarModel;
+use views\ecommerce\common\NavigationBar as NavigationBarView;
+
+class NavigationBar extends Controller
+{
+    protected $view;
+    protected $model;
+
+    /**
+    * Object constructor.
+    *
+    * @param View $view
+    * @param Model $mode
+    */
+    public function __construct(View $view=null, Model $model=null)
+    {
+        $this->view = empty($view) ? $this->getView() : $view;
+        $this->model = empty($model) ? $this->getModel() : $model;
+        parent::__construct($this->view,$this->model);
+    }
+
+    /**
+    * Autorun method. Put your code here for running it after object creation.
+    * @param mixed|null $parameters Parameters to manage
+    *
+    */
+    protected function autorun($parameters = null)
+    {
+
+    }
+
+    /**
+    * Get the View by using an instance of concrete framework\View class.
+    * The instance will use the template containing the GUI design stored into 
+    * ecommerce/common/navigation_bar.html.tpl
+    */
+    public function getView()
+    {
+        $view = new View("/ecommerce/common/navigation_bar");
+        return $view;
+    }
+
+    /**
+    * Get the Model by using an instance of concrete framework\Model class.
+    */
+    public function getModel()
+    {
+        $model = new Model();
+        return $model;
+    }
+}
 ```
 //TODO
