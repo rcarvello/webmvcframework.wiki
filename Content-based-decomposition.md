@@ -203,7 +203,7 @@ With this two lines of code, we first create an instance of `NavigationBar` (rem
 ```
 The following figure is the static output produced by the GUI template in which you will see the placeholder we designed for nesting the `NavigationBar` into `ProductsList`
 
-![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-00.png)
+![HMVC template](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-00.png)
 
 So to make the example up and running we need also to code the `NavigationBar` (child) controller:
 
@@ -304,7 +304,7 @@ and its GUI template `navigation_bar.html.tpl`
 ```
 Finally the following figure shows the result running `https://server/ecommerce/store/products_list` and producing HMVC:
 
-![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-02.png)
+![HMVC products list](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-02.png)
 
 Now, just for concluding the e-commerce example we designed in the previous UML diagram, we show you the necessary code for implementing the product detail page. Like the previous `ProductsList`, `ProductDetail`  will use HMVC for nesting (previous and shared) `NavigationBar`. 
   
@@ -402,7 +402,7 @@ A very simple GUI for the product detail ...
 
     {Controller:ecommerce\common\NavigationBar}
 
-    <h1>This is the product detail demo </h1>
+    <h1>This is the product detail demo page</h1>
     <hr>
     
 </div>
@@ -416,9 +416,9 @@ A very simple GUI for the product detail ...
 ```
 Running `https://server/ecommerce/store/product_detail` you will produce:
 
-![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-03.png)
+![HMVC product detail](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-03.png)
 
-##Summary
+## Summary
 // TODO
 
 ## What's next 
