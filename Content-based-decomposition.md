@@ -306,7 +306,7 @@ Finally the following figure shows the result running `https://server/ecommerce/
 
 ![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-02.png)
 
-To finalize the e-commerce example we designed into the previous UML diagram in the following sections we show you the code for implementing the product detail page. Like ProductsList we use HMVC for nesting controllers and also sharing the previous `NavigationBar`. 
+Now, just for concluding the e-commerce example we designed in the previous UML diagram, we show you the necessary code for implementing the product detail page. Like the previous `ProductsList`, `ProductDetail`  will use HMVC for nesting (previous and shared) `NavigationBar`. 
   
 The code for `ProductDetail` controller
 
@@ -377,7 +377,8 @@ class ProductDetail extends Controller
 }
 
 ```
-The GUI 
+A very simple GUI for the product detail ... 
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -413,3 +414,12 @@ The GUI
 <hr><div class="container"></div><div class="well"><h3> WebMVC Assembly: controllersbuildersSkeletonBuilder</h3>Root Controller:<br><br><ul><li><i>Assembly Controller: <b>controllersbuildersSkeletonBuilder</b></i></li><li>Model: modelsbuildersSkeletonBuilder</li><li>View: viewsbuildersSkeletonBuider</li><li>Template: builders/skeleton_builder</li><br></ul></div></div></body>
 </html>
 ```
+Running `https://server/ecommerce/store/product_detail` you will produce:
+
+![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-03.png)
+
+##Summary
+// TODO
+
+## What's next 
+// TODO
