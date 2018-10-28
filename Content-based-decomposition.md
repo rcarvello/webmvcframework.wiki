@@ -133,7 +133,7 @@ Pay attention to the folowing lines inside the `autorun() method:
        $navigation = new NavigationBar();
        $this->bindController($navigation); 
 ```
-With this two lines of code, we first create an instance of `NavigationBar` (remember we designed the `NavigationBar` as a child of the root controller `ProducstList`). Secondly, we put the instance inside the `ProductList` controller simply by binding it into the caller controller. The `bind` method also requires a special placeholder that must be present into the GUI of `ProducstList` and the placeholder must be also named equal to the child controller. Look at the following template we designed for ProductsList.  You will find the placeholder we just described named  {Controller:ecommerce\common\NavigationBar}: 
+With this two lines of code, we first create an instance of `NavigationBar` (remember we designed the `NavigationBar` as a child of the root controller `ProducstList`). Secondly, we put the instance inside the `ProductList` controller simply by binding it into the GUI of the caller controller (`ProductList`). The `bind` method also requires a special placeholder that must be present into the GUI of `ProducstList` and the placeholder must be also named equal to the child controller. Look at the following template we designed for ProductsList.  You will find the placeholder we just described named  {Controller:ecommerce\common\NavigationBar}: 
 
 ```html
 <!DOCTYPE html>
