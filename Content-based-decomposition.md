@@ -201,11 +201,11 @@ With this two lines of code, we first create an instance of `NavigationBar` (rem
 <hr><div class="container"></div><div class="well"><h3> WebMVC Assembly: controllersbuildersSkeletonBuilder</h3>Root Controller:<br><br><ul><li><i>Assembly Controller: <b>controllersbuildersSkeletonBuilder</b></i></li><li>Model: modelsbuildersSkeletonBuilder</li><li>View: viewsbuildersSkeletonBuider</li><li>Template: builders/skeleton_builder</li><br></ul></div></div></body>
 </html>
 ```
-The following figure is the static output produced by the GUI template in which you will see the placeholder we designed for nesting the NavigationeBar into ProductsList
+The following figure is the static output produced by the GUI template in which you will see the placeholder we designed for nesting the `NavigationBar` into `ProductsList`
 
-![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-01.png)
+![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-00.png)
 
-So now we code the `NavigationBar` controller:
+So to make the example up un running we need to code the `NavigationBar` controller:
 
 ```php
 /**
