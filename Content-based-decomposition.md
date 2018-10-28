@@ -302,4 +302,114 @@ and its GUI template `navigation_bar.html.tpl`
         </div>
     </nav>
 ```
-//TODO
+Finally the following figure shows the result running `https://server/ecommerce/store/products_list` and producing HMVC:
+
+![HMVC Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-02.png)
+
+To finalize the e-commerce example we designed into the previous UML diagram in the following sections we show you the code for implementing the product detail page. Like ProductsList we use HMVC for nesting controllers and also sharing the previous `NavigationBar`. 
+  
+The code for `ProductDetail` controller
+
+```php
+/**
+ * Class ProductDetail
+ *
+ */
+namespace controllers\ecommerce\store;
+
+use framework\Controller;
+use framework\Model;
+use framework\View;
+use controllers\ecommerce\common\NavigationBar as NavigationBar;
+
+
+class ProductDetail extends Controller
+{
+    protected $view;
+    protected $model;
+
+    /**
+    * Object constructor.
+    *
+    * @param View $view
+    * @param Model $mode
+    */
+    public function __construct(View $view=null, Model $model=null)
+    {
+        $this->view = empty($view) ? $this->getView() : $view;
+        $this->model = empty($model) ? $this->getModel() : $model;
+        parent::__construct($this->view,$this->model);
+    }
+
+    /**
+    * Autorun method is automatically executed after object creation.
+    * We do the nesting of the navigation bar.
+    *
+    * @param mixed|null $parameters Parameters to manage
+    *
+    */
+    protected function autorun($parameters = null)
+    {
+  
+        $navigation = new NavigationBar();
+        $this->bindController($navigation);
+    }
+
+    /**
+    * Get the View by using an instance of concrete framework\View class.
+    * The instance will use the template containing the GUI design stored into 
+    * ecommerce/store/products_list.html.tpl
+    */
+    public function getView()
+    {
+        $view = new View("/ecommerce/store/product_detail");
+        return $view;
+    }
+
+    /**
+    * Get the Model by using an instance of concrete framework\Model class.
+    */
+    public function getModel()
+    {
+        $model = new Model();
+        return $model;
+    }
+}
+
+```
+The GUI 
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>eCommerce Demo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap core CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet" media="screen">
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.js"></script>
+    <![endif]-->
+</head>
+<body>
+
+<div class="container">
+
+    {Controller:ecommerce\common\NavigationBar}
+
+    <h1>This is the product detail demo </h1>
+    <hr>
+    
+</div>
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+
+<!-- Include all compiled plugins (below), or include individual files as needed -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
+<hr><div class="container"></div><div class="well"><h3> WebMVC Assembly: controllersbuildersSkeletonBuilder</h3>Root Controller:<br><br><ul><li><i>Assembly Controller: <b>controllersbuildersSkeletonBuilder</b></i></li><li>Model: modelsbuildersSkeletonBuilder</li><li>View: viewsbuildersSkeletonBuider</li><li>Template: builders/skeleton_builder</li><br></ul></div></div></body>
+</html>
+```
