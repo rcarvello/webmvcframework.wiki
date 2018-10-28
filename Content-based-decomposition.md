@@ -50,17 +50,21 @@ As shown in the figure below, Models, Views, and Templates will have a mirror st
 You already knew that the `Templates` folder will contain the HTML files for GUI.
 
 ## Coding content decomposition
-In the following section, we code controllers, and templates by omitting views and models because they are not relevant for this purpose. These file are:   
-* controllers:
+In the following section, we code controllers, and templates by omitting views and models because they are not relevant for this purpose. Let's start by coding first the ProductsList and NavigationBar writing the following files
+* Controllers:   
   * `controllers\ecommerce\store\ProductsList.php`
-  * `controllers\ecommerce\store\ProductDetail.php`
   * `controllers\ecommerce\common\NavigationBar.php`
+* Templates:
+  * `templates\ecommerce\store\products_list.html.tpl`
+  * `templates\ecommerce\common\navigation_bar.html.tpl`
+
+The ProductsList controller:
 
 ```php
 /**
  * Class ProductsList
  *
-*/
+ */
 namespace controllers\ecommerce\store;
 
 use framework\Controller;
@@ -124,16 +128,18 @@ class ProductsList extends Controller
 
 ```
 
-
+The NavigationBar controller:
 
 ```php
+/**
+ * Class NavigationBar 
+ *
+ */
 namespace controllers\ecommerce\common;
 
 use framework\Controller;
 use framework\Model;
 use framework\View;
-use models\ecommerce\common\NavigationBar as NavigationBarModel;
-use views\ecommerce\common\NavigationBar as NavigationBarView;
 
 class NavigationBar extends Controller
 {
