@@ -198,6 +198,10 @@ The following table reassumes these concepts and gives you a smart report for co
     <td>Building system recurring aspects assembling <b>reusable components</b></td>
 </tr>
 
+<tr>
+    <td><b>ACL and SECURITY</b></td>
+    <td>Decomposing system scenarios looking at its different <b>access levels</b> and <b>security</b></td>
+</tr>
 </table>
 
 
