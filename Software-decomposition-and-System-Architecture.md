@@ -142,13 +142,25 @@ After introducing the basic principles of the Systems' Architectures, we can now
 The following table reassumes these concepts:
 <table>
  <tr>
-    <td>**OOP**</td>
-    <td>Logic, computational ad reusable parts that cooperates for producing a goal. Typically are basic entities of a system designed with SOLID principles:
-* **Single responsibility principle**: a class should have only a single responsibility (i.e. changes to only one part of the software's specification should be able to affect the specification of the class)
-* **Open/closed principle**:  software entities … should be open for extension, but closed for modification.
-* **Liskov substitution principle**: objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program. Also, known as Design by Contract.
-* **Interface segregation principle**: "many client-specific interfaces are better than one general-purpose interface."
-* **Dependency inversion principle**: one should "depend upon abstractions, [not] concretions.
+ <td><b>OOP</b></td>
+ <td>
+    Logic, computational ad reusable parts that cooperates for producing a goal. Typically are basic entities of a system 
+    designed with SOLID principles:
+   <ul><li>
+    <b>Single responsibility principle</b>: a class should have only a single responsibility (i.e. changes to only one part 
+    of the software's specification should be able to affect the specification of the class)
+  </li><li>
+  <b>Open/closed principle</b>:  software entities … should be open for extension, but closed for modification.
+   </li><li>
+   <b>Liskov substitution principle</b>: objects in a program should be replaceable with instances of their subtypes 
+   without altering the correctness of that program. Also, known as Design by Contract.
+   </li><li>
+   <b>Interface segregation principle</b>: "many client-specific interfaces are better than one general-purpose interface."
+  </li><li>
+  <b>Dependency inversion principle</b>: one should "depend upon abstractions, [not] concretions.
+  </li></ul>
 </td>
- </tr> 
+</tr> 
+
+
 </table>
