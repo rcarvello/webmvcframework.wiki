@@ -12,13 +12,13 @@ We can modify the [previous example](https://github.com/rcarvello/webmvcframewor
     * FALSE on failure regarding the execution of the SQL statement 
     * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statements (which returning data rows) it returns a PHP `\mysqli_result` object. The object will contain some data rows you can fetch by using some specialized methods it provides, like (see the \mysqli_result full documentation here):
      ```php
-          mixed fetch_all()
-          mixed fetch_array()
-          array fetch_assoc()
-          object fetch_field()
-          array fetch_fields()
-          object fetch_object()
-          mixed fetch_row() 
+          [mixed fetch_all()](http://php.net/manual/en/mysqli-result.fetch-all.php)
+          [mixed fetch_array()](http://php.net/manual/en/mysqli-result.fetch-array.php)
+          [array fetch_assoc()](http://php.net/manual/en/mysqli-result.fetch-assoc.php)
+          [object fetch_field()](http://php.net/manual/en/mysqli-result.fetch-field.php)
+          [array fetch_fields()](http://php.net/manual/en/mysqli-result.fetch-field.php)
+          [object fetch_object()](http://php.net/manual/en/mysqli-result.fetch-object.php)
+          [mixed fetch_row()](http://php.net/manual/en/mysqli-result.fetch-row.php)
      ```
     * for other successful SQL statements (which do not return any data rows) it returns TRUE.
 * You can also consume all public methods and attributes provided by the parent PHP `\mysqli` class, eg. `mysqli:query()`, `mysqli:real_escape_string`, etc. (see the `mysqli` full documentation [here](http://php.net/manual/en/book.mysqli.php)).
