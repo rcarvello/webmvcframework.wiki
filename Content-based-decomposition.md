@@ -133,13 +133,13 @@ Pay attention to the folowing lines inside the `autorun() method:
        $navigation = new NavigationBar();
        $this->bindController($navigation); 
 ```
-With this two lines of code, we first create an instance of `NavigationBar` (remember we designed the `NavigationBar` as a child of the root controller `ProducstList`). Secondly, we put the instance inside the `ProductsList` controller simply by binding it into the GUI of the caller controller (`ProductsList`). The `bind` method also requires a special placeholder that must be present into the GUI template of `ProducstList` and the placeholder must be also named equal to the child controller. Look at the following `protucts_list.html.tpl` template we designed for ProductsList.  You will find the placeholder we just described named  `{Controller:ecommerce\common\NavigationBar}`: 
+With this two lines of code, we first create an instance of `NavigationBar` (remember we designed the `NavigationBar` as a child of the root controller `ProducstList`). Secondly, we put the instance inside the `ProductsList` controller simply by binding it into the GUI of the caller controller (`ProductsList`). The `bind` method also requires a special placeholder that must be present into the GUI template of `ProducstList` and the placeholder must be also named equal to the child controller. Look at the following `protucts_list.html.tpl` template we designed for `ProductsList`.  You will find the placeholder we just described named  `{Controller:ecommerce\common\NavigationBar}`: 
 
 ```html
 <!DOCTYPE html>
 <html>
 <head>
-    <title>eCommerce Demo</title>
+    <title>eCommerce Demo - Products list</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -198,7 +198,8 @@ With this two lines of code, we first create an instance of `NavigationBar` (rem
 
 <!-- Include all compiled plugins (below), or include individual files as needed -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
-<hr><div class="container"></div><div class="well"><h3> WebMVC Assembly: controllersbuildersSkeletonBuilder</h3>Root Controller:<br><br><ul><li><i>Assembly Controller: <b>controllersbuildersSkeletonBuilder</b></i></li><li>Model: modelsbuildersSkeletonBuilder</li><li>View: viewsbuildersSkeletonBuider</li><li>Template: builders/skeleton_builder</li><br></ul></div></div></body>
+
+</body>
 </html>
 ```
 The following figure is the static output produced by the GUI template in which you will see the placeholder we designed for nesting the `NavigationBar` into `ProductsList`
@@ -310,9 +311,9 @@ Finally the following figure shows you the result running `https://server/ecomme
 
 ![HMVC products list](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-02.png)
 
-Now, just for concluding the e-commerce example we designed in the previous UML diagram, we show you the necessary code for implementing the product detail page. Like the previous `ProductsList`, `ProductDetail`  will use HMVC for nesting (previous and shared) `NavigationBar`. 
+Now, just for concluding the e-commerce example we designed in the previous UML diagram, we show you the necessary code for implementing the product detail page. Like the previous `ProductsList`, `ProductDetail` will use HMVC for nesting of (the previous and shared) `NavigationBar`.
   
-The code for `ProductDetail` controller
+The code for `ProductDetail` controller:
 
 ```php
 /**
@@ -381,13 +382,13 @@ class ProductDetail extends Controller
 }
 
 ```
-A very simple GUI for the product detail ... 
+A very simple GUI template (`product_detail.html.tpl`) for the product detail ... 
 
 ```html
 <!DOCTYPE html>
 <html>
 <head>
-    <title>eCommerce Demo</title>
+    <title>eCommerce Demo - Product detail</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -415,7 +416,7 @@ A very simple GUI for the product detail ...
 
 <!-- Include all compiled plugins (below), or include individual files as needed -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
-<hr><div class="container"></div><div class="well"><h3> WebMVC Assembly: controllersbuildersSkeletonBuilder</h3>Root Controller:<br><br><ul><li><i>Assembly Controller: <b>controllersbuildersSkeletonBuilder</b></i></li><li>Model: modelsbuildersSkeletonBuilder</li><li>View: viewsbuildersSkeletonBuider</li><li>Template: builders/skeleton_builder</li><br></ul></div></div></body>
+</body>
 </html>
 ```
 Running `https://server/ecommerce/store/product_detail` you will produce:
