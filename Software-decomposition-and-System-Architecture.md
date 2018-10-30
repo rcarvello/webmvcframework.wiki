@@ -182,7 +182,7 @@ The following table reassumes these concepts and gives you a smart report for co
 
 
 <tr>
-    <td><b>HMC</b></td>
+    <td><b>HMVC</b></td>
     <td>Decomposing system scenarios looking at the <b>widgetization</b> and reuse <b>of its content</b></td>
 </tr>
 
