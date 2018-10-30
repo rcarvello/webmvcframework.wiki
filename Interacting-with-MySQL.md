@@ -63,7 +63,7 @@ The following figure shows the database schema and tables' relationships:
 
 ![db_schema](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/wiki_db.png)
 
->Note that, when we design the database, we use _lowercase_ and _under_scores_, rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design. Furthermore, by adopting this convention, WebMVC will provide you with an ORM engine to handle database tables with some specialized classes. We will discuss it later in this [page](https://github.com/rcarvello/webmvcframework/wiki/MySQL-ORM).
+>Note that, when we design the database, we use the **snake_case notation** (_lowercase_ and _under_scores_), rather the _camelCase_ or _PascalCase_, for naming convention of tables and fields. This convention is widely adopted for MySQL design. Furthermore, by adopting this convention, WebMVC will provide you with an ORM engine to handle database tables with some specialized classes. We will discuss it later in this [page](https://github.com/rcarvello/webmvcframework/wiki/MySQL-ORM).
 
 To build the required DB schema and data you can use the following `mvc_wiki_db.sql` MySQL script:   
 
