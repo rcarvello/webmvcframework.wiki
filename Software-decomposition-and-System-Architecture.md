@@ -141,6 +141,13 @@ After introducing the basic principles of the Systems' Architectures, we can now
 
 The following table reassumes these concepts:
 <table>
+<tr>
+    <td colspan="2">System decomposition levels provided by WebMVC Framework</td>
+</tr>
+<tr>
+    <td>level</td>
+    <td>scope</td>
+</tr>
  <tr>
  <td><b>OOP</b></td>
  <td>
@@ -162,5 +169,34 @@ The following table reassumes these concepts:
 </td>
 </tr> 
 
+<tr>
+    <td><b>SUBSYSTEMS</b></td>
+    <td>Composing a system looking at its <b>business roles</b>. Typically, subsystems are physical directories collecting classes. Subsystems are mapped into logical namespaces/packages</td>
+</tr>
+
+<tr>
+    <td><b>MVC</b></td>
+    <td>Decomposing system scenarios (typically web pages) looking at <b>computer concerns</b>. For example data functions,  graphic presentation, flow control and so on</td>
+</tr>
+
+
+<tr>
+    <td><b>HMC</b></td>
+    <td>Decomposing system scenarios looking at the <b>widgetization</b> and reuse <b>of its content</b></td>
+</tr>
+
+
+<tr>
+    <td><b>LOCALIZATION</b></td>
+    <td>Decomposing a system scenarios looking at its different <b>language translations</b></td>
+</tr>
+
+
+<tr>
+    <td><b>CBD</b></td>
+    <td>Building a system recurring aspects assembling <b>reusable components</b></td>
+</tr>
 
 </table>
+
+
