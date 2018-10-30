@@ -10,7 +10,7 @@ We can modify the [previous example](https://github.com/rcarvello/webmvcframewor
   * With `Model->getResultSet() ` you are able to access the result of the executed SQL statement by means of `Model->updateResultSet()`. 
      The result can be one of the following:
     * FALSE on failure regarding the execution of the SQL statement 
-    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statements (which returning data rows) it returns a PHP `\mysqli_result` object. The object will contain some data rows you can fetch by using some specialized methods it provides, like (see the \mysqli_result full documentation [here](http://php.net/manual/en/class.mysqli-result.php)):
+    * for successful SELECT, SHOW, DESCRIBE or EXPLAIN statements (which returning data rows) it returns a PHP `\mysqli_result` object. The object will contain some data rows you can fetch by using some specialized methods it provides, or better it inherits from parent mysqli class. These methods are (see the \mysqli_result full documentation [here](http://php.net/manual/en/class.mysqli-result.php)):
       ```php
           mixed fetch_all()
           mixed fetch_array()
