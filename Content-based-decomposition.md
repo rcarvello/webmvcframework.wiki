@@ -414,11 +414,11 @@ Running `https://server/ecommerce/store/product_detail` you will produce:
 ![HMVC product detail](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/ecommerce-grab-03.png)
 
 ## Summary
-The largest practical benefit of using an HMVC architecture is the _widgetization_ of content structures. An example might be comments, ratings, Twitter or blog RSS feed displays, or the display of shopping cart contents across pages of an e-commerce website. It is essentially a piece of content that needs to be displayed across multiple pages, and possibly even in different places, depending on the context of the main HTTP request.  
+The largest practical benefit of using an HMVC architecture is the **_widgetization_** of content structures. An example might be comments, ratings, Twitter or blog RSS feed displays, or the display of shopping cart contents across pages of an e-commerce website. It is essentially a piece of content that needs to be displayed across multiple pages, and possibly even in different places, depending on the context of the main HTTP request.  
 
 Traditional MVC frameworks generally don't provide a direct answer for these types of content structures, so people generally end up duplicating and switching layouts, using custom helpers, creating their own widget structures or library files, or pulling in unrelated data from the main requested Controller to push through to the View and render in a partial. None of these are particularly good options, because the responsibility of rendering a particular piece of content or loading required data ends up leaking into multiple areas and getting duplicated in the places it is used.   
 
-The HMVC  feature of WebMVC has the ability to dispatch sub-requests to a Controller to handle these kinds of responsibilities.  In this regard, HMVC is really just a natural byproduct of striving for increased code modularity, re-usability, and maintaining a better separation of concerns. This is the selling point of HMVC provided by the framework.
+The HMVC feature of WebMVC has the ability to dispatch sub-requests to a Controller to handle these kinds of responsibilities. In this regard, HMVC is really just a natural byproduct of striving for increased code modularity, re-usability, and maintaining a better separation of concerns. This is the selling point of HMVC provided by the framework.
 
 ## What's next 
 In the [next](#) section, you will learn how to create a multi-language application.
