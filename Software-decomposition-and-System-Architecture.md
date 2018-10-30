@@ -195,7 +195,7 @@ The following table reassumes these concepts and gives you a smart report for co
 
 <tr>
     <td><b>CBD</b></td>
-    <td>Building a system recurring aspects assembling <b>reusable components</b></td>
+    <td>Building system recurring aspects assembling <b>reusable components</b></td>
 </tr>
 
 </table>
