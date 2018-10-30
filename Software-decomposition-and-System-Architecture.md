@@ -183,13 +183,13 @@ The following table reassumes these concepts and gives you a smart report for co
 
 <tr>
     <td><b>HMVC</b></td>
-    <td>Decomposing system scenarios looking at the <b>widgetization</b> and reuse <b>of its content</b></td>
+    <td>Decomposing system scenarios looking at the <b>widgetization</b> and reuse <b>of their content</b></td>
 </tr>
 
 
 <tr>
     <td><b>LOCALIZATION</b></td>
-    <td>Decomposing a system scenarios looking at its different <b>language translations</b></td>
+    <td>Decomposing system scenarios looking at their different <b>language translations</b></td>
 </tr>
 
 
@@ -200,7 +200,7 @@ The following table reassumes these concepts and gives you a smart report for co
 
 <tr>
     <td><b>ACL and SECURITY</b></td>
-    <td>Decomposing system scenarios looking at its different <b>access levels</b> and <b>security</b></td>
+    <td>Decomposing system scenarios looking at their different <b>access levels</b> and <b>security</b></td>
 </tr>
 </table>
 
