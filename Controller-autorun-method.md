@@ -182,6 +182,10 @@ You (still) will obtain
 By using the controller `autorun` you have the ability to automatically execute some custom code, even located outside its constructor. Then, you can potentially extend a controller just by writing or overriding the autorun code for extending a parent behavior that must be executed automatically without the need to override the constructor.   
 > In others terms, you can think about `autorun` like an event that is generated after a controller object creation. So you can **hook** this event in any child controller, to extend the main responsibility of a parent one without the need to override the constructor.  
 
+From Wikipedia
+>In computer programming, the term hooking covers a range of techniques used to alter or augment the behavior of software components by intercepting function calls or messages or events passed between software components. Code that handles such intercepted function calls, events or messages is called a hook.
+
+
 ## Whats next
 Until now we have focused on the WebMVC Controller. To clearly showing its basic features, we have introduced extended versions of it, called EchoController and EchoWebPage, that we built with different design principles. We designed both of them as sub-classes to modify the Controller basic behavior, that is, the interaction with the View and Model.
 Starting from now we will introduce the use of the [View](https://github.com/rcarvello/webmvcframework/wiki/View), an essential WebMVC class we need for generating web pages rather than simple text messages.
