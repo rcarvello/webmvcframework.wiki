@@ -51,20 +51,21 @@ WebMVC requires that **you must mandatorily use PascalCase and camelCase notatio
 
 ![Naming convention](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/naming_convention.png)  
 
->From a conceptual point of view, this means that you can specify a unique name that identifies the MVC triad. In this example, we call it _Home_ and it defines a **WebMVC Assembly** for encapsulating the MVC triad and template cooperation.   
-Summary, a WebMVC Assembly identifies a name we can use for physically naming the MVC classes triad and template that cooperates together for producing a service. The given name of a WebMVC Assembly will be used by the framework for providing to you an endpoint you can use for consuming the service.
+>From a conceptual point of view, this means that you can specify a unique name that identifies the MVC triad. In this example, we call it _Home_ and it identifies a **WebMVC assembly** that will be generated at runtime for the aggregating of the MVC triad and the template.   
+Summarizing, a WebMVC assembly identifies an entity generated at runtime that will provide a service and we can identify by a name. Then we can use this name for physically naming the MVC triad and template that cooperate together for producing the service. The name of a WebMVC assembly will match the Controller name of the triad and will be also used by the framework for providing to you an endpoint you will use for consuming the service.
 
-> Technical info:  
+***
+Technical info:  
 Although we can use the same name for the different MVC classes triad, the unique identification of a single class name still will be possible because WebMVC uses the **PHP namespaces** for encapsulating each class; this convention allows avoiding naming conflicts and the proliferation of names in complex projects. We will provide more details about using namespaces when they will be used for [managing subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems#subsystems-and-namespaces) for decomposing the system. 
->   
+***
 
-Generally, a WebMVC Assembly, that inherits its name from Controller (alias root Controller), can furthermore aggregate together many more parts, rather than only its related Controller, Model View, and Template. In fact, it can assemble, into a hierarchical structure, many more parts like nested MVC triad and/or Components. All those nested elements may be also considered as Child MVC Assemblies. We will give you more technical details later about the hierarchy of MVC Assemblies when introducing [Content Decomposition](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition#designing-content-decomposition) and [Components](#).
+Generally, a WebMVC assembly, that inherits its name from Controller (alias root Controller), can furthermore aggregate together many more parts, rather than only its related Controller, Model View, and Template. In fact, it can assemble, into a hierarchical structure, many more parts like nested MVC triad and/or Components. All those nested elements may be also considered as Child MVC assemblies. We will give you more technical details later about the hierarchy of MVC assemblies when introducing [Content Decomposition](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition#designing-content-decomposition) and [Components](#).
 
 By looking at the figure above, in which we used a WebMVC Assembly name '_Home_', see the positioning of the `Home.php` classes for the Controller, View, Model in the directory hierarchy of WebMVC. Also, see how we have been using the name '_home_' for the template `home.html.tpl` by putting it under the '_templates_' folder. By convention, we used the "_**snake_case** notation_" (by specifying the name using lowercase) for naming those files, like template ones, that doesn't contain any classes. 
-Don't forget that, at the occurrence of composite words in the WebMVC Assembly name, snake_case notation uses an underscore for separating words, eg. 'hello_world.html.tpl' for naming a Template related to a WebMVC Assembly having the name HelloWorld. The file extension ".html.tpl" is mandatory when naming a Template.    
-Finally we can use the endpoint `http:/server/home` for running the controller `controllers\Home`, or better for consuming the service provided by the the `Home` WebMVC assembly. The name of the callable endpoint will be automatically provided to you by the framework. It will be reppresented in snake_notation and it will match exactly the Assembly name. 
+Don't forget that, at the occurrence of composite words in the WebMVC assembly name, snake_case notation uses an underscore for separating words, eg. 'hello_world.html.tpl' for naming a Template related to a WebMVC assembly having the name HelloWorld. The file extension ".html.tpl" is mandatory when naming a Template.    
+Finally, we can use the endpoint `http:/server/home` for running the controller `controllers\Home`, or better for consuming the service provided by the `Home` WebMVC assembly. The name of the callable endpoint will be automatically provided to you by the framework. It will be represented in snake_notation and it will match exactly the Assembly name. 
 
-Note that the convention we discussed so far, of using a single name for all the main parts of MVC Assembly, is not mandatory. If you prefer you can also decide to name classes and templates by using the traditional suffixes, eg. `HomeController.php`, `HomeModel.php`, `HomeView.php` and `home_template.html.tpl`    
+Note that the convention we discussed so far, of using a single name for all the main parts of MVC assembly, is not mandatory. If you prefer you can also decide to name classes and templates by using the traditional suffixes, eg. `HomeController.php`, `HomeModel.php`, `HomeView.php` and `home_template.html.tpl`    
 
 ## Summary
 We exposed the basic concepts you need to understand before using WebMVC framework for developing an application.
@@ -74,14 +75,15 @@ They are:
 - PascalCase notation for naming classes 
 - camelCase notation for naming their methods
 - snake_case notation for naming templates
-- snake_case notation for typing the endpoint (URL requests) and running controllers  
+- snake_case notation for typing the endpoint (URL requests) and running controllers 
+- At runtime MVC triad and template are managed in the form of an assembly. We can identify it with a name for using when naming files.
 
 So you simply:
 - Code your MVC classes and GUI HTML templates.
 - Use PascalCase, camelCase notations when coding/saving classes and snake_case notation when saving templates.
-- We strongly suggest to you to identify WebMVC Assembly names for logically representing each MVC triad and for naming its parts.
+- We strongly suggest to you to identify WebMVC assembly names for logically representing each MVC triad and for naming its parts.
 - Store all files into their respective folders
-- Tu execute a Controller (or better to execute a WebMVC Assembly) type its name from a browser by using the snake_case notation 
+- Tu execute a Controller (or better to execute a WebMVC assembly endpoint) type its name from a browser by using the snake_case notation 
 
 ## What's next
 After the explanation of the main architecture of WebMVC, and by understanding its basic structure we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
