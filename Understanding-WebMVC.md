@@ -79,11 +79,11 @@ They are:
 - At runtime MVC triad and template are managed in the form of an assembly. We can identify it with a name for using when naming files.
 
 So you simply:
-- Code your MVC classes and GUI HTML templates.
-- Use PascalCase, camelCase notations when coding/saving classes and snake_case notation when saving templates.
-- We strongly suggest to you to identify WebMVC assembly names for logically representing each MVC triad and for naming its parts.
+- Code your MVC classes and the GUI HTML template.
+- Use PascalCase, camelCase notations when coding/saving classes and snake_case notation when saving the template.
+- We strongly suggest to you to identify WebMVC assembly name representing the service produced by the MVC triad and using it when naming files.
 - Store all files into their respective folders
-- Tu execute a Controller (or better to execute a WebMVC assembly endpoint) type its name from a browser by using the snake_case notation 
+- Tu execute a Controller (or better to consume the service produced by the WebMVC assembly) type its name (endpoint) from the web browser by using the snake_case notation for the URL request.
 
 ## What's next
 After the explanation of the main architecture of WebMVC, and by understanding its basic structure we are now ready to start coding its first entity: the [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller).
