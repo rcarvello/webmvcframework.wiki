@@ -132,13 +132,14 @@ The following list describes some of the key crosscutting concerns that you must
 
 ## What's Next
 After introducing the basic principles of the Systems' Architectures, we can now describe the key features of WebMVC framework that allow you to apply different levels of decomposition to a software application. These are:
-* [Objects](#)
+* [Objects Orientend Programming](#)
 * [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
 * [Business Objects](#)
 * [Content Based decomposition](#)
 * [Decomposition by localization](#)
 * [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
 * [Component Based Development](#)
+* [Authentication and Security](#)
 
 The following table reassumes these concepts and gives you a smart report for consulting the features provided by the framework and also show you their applicability scope. We will discuss them in dept in the next pages:
 <table>
