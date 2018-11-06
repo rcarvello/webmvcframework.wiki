@@ -172,7 +172,6 @@ The following table reassumes these concepts and gives you a smart report for co
 </tr> 
 
 <tr>
-
     <td><b>SUBSYSTEMS</b></td>
     <td>Composing a system looking at its <b>business roles</b>. Typically, subsystems are physical directories collecting classes. Subsystems are mapped into logical namespaces/packages</td>
 </tr>
@@ -184,23 +183,19 @@ For example, a "Manager" would be a business object where its attributes can be 
 </tr>
 
 <tr>
-
     <td><b>MVC</b></td>
     <td>Decomposing system scenarios (typically web pages) looking at <b>computer concerns</b>. For example data functions,  graphic presentation, flow control and so on</td>
 </tr>
-
 
 <tr>
     <td><b>HMVC</b></td>
     <td>Decomposing system scenarios looking at the <b>widgetization</b> and reuse <b>of their content</b></td>
 </tr>
 
-
 <tr>
     <td><b>LOCALIZATION</b></td>
     <td>Decomposing system scenarios looking at their different <b>language translations</b></td>
 </tr>
-
 
 <tr>
     <td><b>CBD</b></td>
