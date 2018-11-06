@@ -177,6 +177,12 @@ The following table reassumes these concepts and gives you a smart report for co
 </tr>
 
 <tr>
+    <td><b>Business Object</b></td>
+    <td>Whereas a program may implement classes, which typically end in objects managing or executing behaviors, a business object usually does nothing itself but holds a set of instance variables or properties, also known as attributes, and associations with other business objects, weaving a map of objects representing the business relationships.
+For example, a "Manager" would be a business object where its attributes can be "Name", "Second name", "Age", "Area", "Country" and it could hold an 1-n association with its employees (a collection of Employee instances). WebMVC let you to automatically generate Business Object from MySQL tables.</td>
+</tr>
+<tr>
+
     <td><b>MVC</b></td>
     <td>Decomposing system scenarios (typically web pages) looking at <b>computer concerns</b>. For example data functions,  graphic presentation, flow control and so on</td>
 </tr>
