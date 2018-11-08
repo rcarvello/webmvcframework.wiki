@@ -1,5 +1,5 @@
 ## Introduction
-You just learned how WebMVC let you decompose an application using subsystems. However, this is not a unique way of efficient organizing software design.    
+You just learned how WebMVC let you decompose an application using subsystems. However, this is not the unique way for organizing software design in an efficient way.      
 For introducing a new approach for decomposing a system, we consider the [previous example](https://github.com/rcarvello/webmvcframework/wiki/Controller-autorun-method#usage-example-of-autorun), when we showed you the web page for browsing products of an e-commerce application. We discovered how it can dispose of different sections of content (such as navigation bar, status bar, and credits information) could be shared with other pages, such as product detail page, cart and so on.  
 So, in addition of applying a decomposition by subsystems, we use for logically organize our e-commerce application (we can design subsystems such as the store, orders, users and so on), we can also design the content of a web page by composing it using different and small sections. Also, we could reuse each of these sections when they are shared across different pages.  
 
