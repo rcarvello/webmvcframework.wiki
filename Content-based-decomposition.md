@@ -14,10 +14,10 @@ HMCV is a built-in feature of WebMVC framework that allows you for nesting Contr
 
 Each assembly functions independently from one another. An assembly can request access to another WebMVC assembly via their controllers. Both of these points allow the application to be distributed over multiple locations if needed. In addition, the layering of WebMVC assembly allows for a more in-depth and robust application development. This leads to several advantages: 
 
-- Modularization: Reduction of dependencies between the disparate parts of the application.
-- Organization: Having a composition mechanism of WebMVC assemblies lighter workloads.
-- Reusability: By nature of the design it is easy to reuse nearly every piece of code.
-- Extendibility: Makes the application more extensible without sacrificing ease of maintenance.
+- <u>M</u>odularization: Reduction of dependencies between the disparate parts of the application.
+- <u>O</u>rganization: Having a composition mechanism of WebMVC assemblies lighter workloads.
+- <u>R</u>eusability: By nature of the design it is easy to reuse nearly every piece of code.
+- <u>E</u>xtendibility: Makes the application more extensible without sacrificing ease of maintenance.
 
 These advantages will allow you to get **M.O.R.E** out of your application with less headaches.  
 
