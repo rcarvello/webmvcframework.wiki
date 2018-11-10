@@ -2,7 +2,7 @@ WebMVC uses the user role-based security model, known as _**RBAC**_, "_Role Base
 RBAC establishes that:
 
   a) Each user must be assigned to a role.  
-  b) Afterwards, only the users who, after logging in, have certain roles can access the web application pages.
+  b) Afterward, only the users who, after logging in, have certain roles can access the web application pages.
 
 WebMVC, to implement a) and b) will offer you services for:
 
@@ -12,11 +12,11 @@ WebMVC, to implement a) and b) will offer you services for:
 
 ## How to define and establish database tables in which to store: users, credentials, roles and assignment of a role to users.
 
-You can use the rbac.sql script to automatically create these tables. The generated tables will also contain sample data for users and roles.
+You can use the `rbac.sql` script to automatically create these tables. The generated tables will also contain sample data for users and roles.
 These tables are designed to be automatically used by the framework.
-Specifically, the "framework / User.php" class will use the data in these tables to implement the following methods that you can use during the development of your MVC classes:
+Specifically, the `framework/User.php` class will use the data in these tables to implement the following methods that you can use during the development of your MVC classes:
 
-First of all "getter" methods:
+First of all "_getter_" methods:
 
 ```php
 <?php
@@ -101,64 +101,62 @@ Here are some useful methods to manage user login and logout:
 ```
 
 If you want to use your own tables to store and manage users and roles you need to instruct WebMVC on how to go to retrieve information.
-In this case it will be necessary to modify the file config/security.config.php
+In this case, it will be necessary to modify the file config/security.config.php
 
-```php  
-/ **
- * security.config.php
- *
- * Main application security configuration parameters.
- * You can change those values ​​according to your security
- * MySQL environment
- * /
+```php
+<?php
 
-/ **
- * Defines the constants for MySQL database User table.
- * Class User uses these information.
- * /
+/**
+ * security.config.php
+ *
+ * Main application security configuration parameters.
+ * You can change those values according to your security
+ * MySQL environment or Chiper preferences
+ */
 
-/ **
- * Constant for the User MySQL Table
- * /
-define ( "user_table", "user");
+/**
+ * Defines the constants for MySQL database User table.
+ * Class User uses these information.
+ */
 
-/ **
- * Defines a constant for INT
- * /
-define ( "USER_ID", "id_user");
+/**
+ *  Constant for the User MySQL Table
+ */
+define("USER_TABLE","user");
 
-/ **
- * Defines a constant for the UNIQUE email field of the MySQL User Table
- * Email is used as credential
- * /
-define ( "USER_EMAIL", "Email");
+/**
+ *  Defines a constant for INT Primary Key field of the User MySQL Table
+ */
+define("USER_ID","id_user");
 
-/ **
- * Defines a constant for the password field of the MySQL User Table
- * Password is used as credential
- * /
+/**
+ *  Defines a constant for the UNIQUE email field of the User MySQL Table
+ *  Email is used as credential
+ */
+define("USER_EMAIL","email");
+
+/**
+ *  Defines a constant for the password field of the User MySQL Table
+ *  Password is used as credential
+ */
 define("USER_PASSWORD","password");
 
-/ **
- * Defines a constant for the role field of the MySQL User Table
- * User role defines access levels criteria managed by RBAC Engine
- * /
-define ('USER_ROLE', 'id_access_level');
+/**
+ *  Defines a constant for the role field of the User MySQL Table
+ *  User role defines access levels criteria managed by RBAC Engine
+ */
+define('USER_ROLE', 'id_access_level');
 
-/ **
- * Defines a constant for the Administrator role id
- *
- * /
-define ('ADMIN_ROLE_ID', 100);
+/**
+ *  Defines a constant for Administrator role id
+ *
+ */
+define('ADMIN_ROLE_ID', 100);
 
-/ **
- *  Defines a constant for the enabled field 
- *  User enable can temporary disable users. Values ​​must be 1 or -1
- * /
+/**
+ *  Defines a constant for the enable field of the User MySQL Table
+ *  User enable can temporarily disable users. Values must be 1 or -1
+ */
+define('USER_ENABLED', 'enabled');
 
-define ('USER_ENABLED', 'enabled');
-
-/ **
- * Defines the constants for Cookie Chiper
- * /
 ```
