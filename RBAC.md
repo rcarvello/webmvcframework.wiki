@@ -11,11 +11,11 @@ WebMVC, let you implementing  a),b) and, c) by providing you services for:
 2) Implementing a login mechanism for authenticating and identifying users.
 3) Implementing a mechanism to establish that the access for execution of a given controller is allowed only to an authenticated user and/or who has the appropriate role.
 4) Limiting database record operations depending on user role
-## How to define and establish database tables in which to store: users, credentials, roles and assignment of a role to users.
 
-You can use the `rbac.sql` script to automatically create these tables. The generated tables will also contain sample data for users and roles.
-These tables are designed to be automatically used by the framework.
-Specifically, the `framework/User.php` class will use the data in these tables to implement the following methods that you can use during the development of your MVC classes:
+## Database tables for storing: users, credentials, roles, and assignment of a role to users.
+
+You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles. User credentials will be given by its email and password and password will be optionlly stored by using md5 one way encryption algorithm. For sample data, all md5 passwords are equal to "password".
+These tables defines the RBAC design will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout and so on (read comments):
 
 First of all "_getter_" methods:
 
@@ -23,26 +23,30 @@ First of all "_getter_" methods:
 <?php
 
     /**
-     * Gets user id
-     * @return mixed
+     * Gets user id. The id is the primary key
+     *
+     * @return int
      */
     public function getId()
 
     /**
-     * Gets user email
-     * @return mixed
+     * Gets user email. Used for credential
+     *
+     * @return string
      */
     public function getEmail()
 
     /**
-     * Gets user password
-     * @return mixed
+     * Gets user password. Used for credential
+     *
+     * @return string (Optionally encrypted by md5 algo)
      */
     public function getPassword()
 
     /**
      * Gets user role
-     * @return mixed
+     *
+     * @return int The number identifying user role
      */
     public function getRole()
 
@@ -57,7 +61,7 @@ Here are some useful methods to manage user login and logout:
      *
      * @param string $mail User email
      * @param string $password User password
-     * @return bool True if login ok, else false
+     * @return bool true if login ok, else false
      */
     public function login($email, $password)
 
