@@ -3,7 +3,7 @@ RBAC establishes that:
 
   a) Each system user must be authenticated, identified and assigned to an application role (i.e. admin, user, power user and so on).  
   b) Afterward, a user,  after logging in, can access only to web pages that were designed to be having a restricted access only to its own role.   
-c) Roles can also restrict database record operations,  like select, insert, update or delete.
+c) Roles can (or not) restrict user access to web pages. They can also restrict database record operations,  like INSERT, UPDATE or DELETE.
 
 WebMVC, let you implementing  a),b) and, c) by providing you services for:
 
