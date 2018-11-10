@@ -1,4 +1,4 @@
-WebMVC uses the user role-based security model, known as _**RBAC**_, "_Role Based Access Control_".  
+WebMVC uses a security model known as _**RBAC**_, "_Role Based Access Control_".  
 RBAC establishes that:
 
   a) Each system user must be authenticated, identified and assigned to an application role (i.e. admin, user, power user and so on).  
