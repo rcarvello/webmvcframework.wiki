@@ -81,14 +81,15 @@ Here are some useful methods to manage user login and logout:
     public function isLogged()
  
     /**
-     * Checks if a user is logged in. If false it redirects to a custom link used to show the login form and requiring
-     * user authentication. If true it redirects to a custom link.
+     * Checks if a user is logged in. If false it redirects to a custom link used to show the 
+     * login form and requiring user authentication. If true it redirects to a custom link.
      *
      * @param null|string $redirect 
      *                The Controller URL for redirecting when the user is not logged in.
      *                If null it automatically redirects to the default login page.
      * @param null|string $returnLink 
-     *                The return link to be used for redirecting if the user is successful logged in.
+     *                The return link to be used for redirecting if the user is successful 
+     *                logged in.
      *                If null it (still) will be the default login page
      * @param null|string $LoginWarningMessage  
      *                A custom warning message to show when login fail
