@@ -14,93 +14,86 @@ Specifically, the "framework / User.php" class will use the data in these tables
 
 First of all "getter" methods:
 
-```php  
+```php
+<?php
 
     /**
      * Gets user id
      * @return mixed
      */
     public function getId()
-    {
-        return $this->id;
-    }
 
     /**
      * Gets user email
      * @return mixed
      */
     public function getEmail()
-    {
-        return $this->email;
-    }
 
     /**
      * Gets user password
      * @return mixed
      */
     public function getPassword()
-    {
-        return $this->password;
-    }
 
     /**
      * Gets user role
      * @return mixed
      */
     public function getRole()
-    {
-        return $this->role;
-    }
 
 ```
 Here are some useful methods to manage user login and logout:
-```php     
-   /**
-     * Login user
-     *
-     * @param string $ mail User email
-     * @param string $ password User password
-     * @return bool True if login ok, else false
-     */
-    public function login ($ email, $ password)
+
+```php
+<?php
+
+    /**
+     * Login user
+     *
+     * @param string $mail User email
+     * @param string $password User password
+     * @return bool True if login ok, else false
+     */
+    public function login($email, $password)
+
+    /**
+     * Logout user
+     *
+     * @return bool always true
+     */
+    public function logout()
 
 
-   /**
-     * Logout user
-     *
-     * @return bool always true
-     */
-    public function logout ()
+    /**
+     * Checks if user is logged
+     *
+     * @return bool True or False
+     */
+    public function isLogged()
+ 
 
-   
-   /**
-     * Checks if user is logged
-     *
-     * @return bool True or False
-     */
-    public function isLogged ()
+    /**
+     * Checks if user is logged in. If none it redirects.
+     *
+     * @param string $redirect The Controller url path to redirecting if user is not logged in.
+     *                         If null it redirects to the default login page.
+     * @param null|string $returnLink The return link after loggin in with the the dafault
+     *                    login page
+     * @param null|string $LoginWarningMessage  A custom warning message to show
+     *
+     */
+    public function checkForLogin($redirect = null, $returnLink= null, $LoginWarningMessage=null)
 
-   /**
-     * Checks if user is logged in. If none it redirects.
-     *
-     * @param string $ redirect The Controller url path to redirect if user is not logged in.
-     * If null it redirects to the default login page.
-     * @param null | string $ returnLink The return link after loggin in with the the dafault
-     * login page
-     * @param null | string $ LoginWarningMessage A custom warning message to show
-     *
-     */
-    public function checkForLogin ($ redirect = null, $ returnLink = null, $ LoginWarningMessage = null)
-    
-   /**
-     * Auto login by using Cookies
-     * Note:
-     * It uses ChiperService class to decrypt Cookie
-     *
-     * @uses ChiperService
-     *
-     */
-    public function autoLoginFromCookies()
+    /**
+     * Auto login by using Cookies
+     * Note:
+     * It uses ChiperService class to decrypt Cookie
+     *
+     * @uses ChiperService
+     *
+     */
+    public function autoLoginFromCookies()
+
 ```
 
 If you want to use your own tables to store and manage users and roles you need to instruct WebMVC on how to go to retrieve information.
