@@ -92,6 +92,7 @@ Here are some useful methods to manage user login and logout:
      *                If null it will be the default login page
      * @param null|string $LoginWarningMessage  
      *                A custom warning message to show when login fail
+     *                If null it will be the a default message
      *
      */
     public function checkForLogin($redirect = null, $returnLink= null, $LoginWarningMessage=null)
