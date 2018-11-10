@@ -84,11 +84,14 @@ Here are some useful methods to manage user login and logout:
     /**
      * Checks if user is logged in. If none it redirects.
      *
-     * @param string $redirect The Controller url path to redirecting if user is not logged in.
-     *                         If null it redirects to the default login page.
-     * @param null|string $returnLink The return link after loggin in with the the dafault
-     *                    login page
-     * @param null|string $LoginWarningMessage  A custom warning message to show
+     * @param null|string $redirect 
+     *                The Controller URL for redirecting when the user is not logged in.
+     *                If null it automatically redirects to the default login page.
+     * @param null|string $returnLink 
+     *                The return link to be used for redirecting  after a successful login 
+     *                If null it will be the default login page
+     * @param null|string $LoginWarningMessage  
+     *                A custom warning message to show when login fail
      *
      */
     public function checkForLogin($redirect = null, $returnLink= null, $LoginWarningMessage=null)
