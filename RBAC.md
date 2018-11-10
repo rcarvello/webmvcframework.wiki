@@ -3,7 +3,7 @@ RBAC establishes that:
 
   a) Each system user must be authenticated, identified and assigned to an application role (i.e. admin, user, power user and so on).  
   b) Afterward, a user,  after logging in, can access only to web pages that were designed to be having a restricted access only to its own role.   
-c) Roles can aslo restrict database record operations,  like select, insert, update or delete.
+c) Roles can also restrict database record operations,  like select, insert, update or delete.
 
 WebMVC, let you implementing  a),b) and, c) by providing you services for:
 
@@ -14,8 +14,8 @@ WebMVC, let you implementing  a),b) and, c) by providing you services for:
 
 ## Database tables for storing: users, credentials, roles, and assignment of a role to users.
 
-You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles. User credentials will be given by its email and password and password will be optionlly stored by using md5 one way encryption algorithm. For sample data, all md5 passwords are equal to "password".
-These tables defines the RBAC design will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout and so on (read comments):
+You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles. User credentials will be given by its email and password and password will be optionally stored by using md5 one-way encryption algorithm. For sample data, all md5 passwords are equal to "password".
+These tables define the RBAC design will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout and so on (read comments):
 
 First of all "_getter_" methods:
 
@@ -96,7 +96,7 @@ Here are some useful methods to manage user login and logout:
      *                If null it will be the a default message
      *
      */
-    public function checkForLogin($redirect = null, $returnLink= null, $LoginWarningMessage=null)
+    public function checkForLogin($redirect=null, $returnLink=null, $LoginWarningMessage=null)
 
     /**
      * Auto-login by using Cookies
