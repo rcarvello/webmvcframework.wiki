@@ -7,12 +7,12 @@ c) Roles can (or not) restrict user access to web pages. They can also restrict 
 
 WebMVC, let you implementing  a),b) and, c) by providing you services for:
 
-1) Defining and establishing the database tables in which to store: users, credentials, roles, and assignment of a role to users
+1) Defining the database tables in which to store: users, credentials, roles, and assignment of a role to users
 2) Implementing a login mechanism for authenticating and identifying users.
 3) Implementing a mechanism to establish that the access for execution of a given controller is allowed only to an authenticated user and/or who has the appropriate role.
 4) Limiting database record operations depending on user role
 
-## Database tables for storing: users, credentials, roles, and assignment of a role to users.
+## Database tables for storing users, credentials, roles, and assignment of a role to users.
 
 You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles. User credentials will be given by its email and password and password will be optionally stored by using md5 one-way encryption algorithm. For sample data, all md5 passwords are equal to "password".
 These tables define the RBAC design will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout and so on (read comments):
