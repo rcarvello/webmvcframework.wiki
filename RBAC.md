@@ -61,6 +61,7 @@ Here are some useful methods to manage user login and logout:
      *
      * @param string $mail User email
      * @param string $password User password
+     *
      * @return bool true if login ok, else false
      */
     public function login($email, $password)
@@ -68,28 +69,27 @@ Here are some useful methods to manage user login and logout:
     /**
      * Logout user
      *
-     * @return bool always true
+     * @return bool 
      */
     public function logout()
 
-
     /**
-     * Checks if user is logged
+     * Checks if user is successful logged in
      *
-     * @return bool True or False
+     * @return bool true if logged in, else false
      */
     public function isLogged()
  
-
     /**
-     * Checks if user is logged in. If none it redirects.
+     * Checks if a user is logged in. If false it redirects to a custom link used to show the login form and requiring
+     * user authentication. If true it redirects to a custom link.
      *
      * @param null|string $redirect 
      *                The Controller URL for redirecting when the user is not logged in.
      *                If null it automatically redirects to the default login page.
      * @param null|string $returnLink 
-     *                The return link to be used for redirecting  after a successful login 
-     *                If null it will be the default login page
+     *                The return link to be used for redirecting if the user is successful logged in.
+     *                If null it (still) will be the default login page
      * @param null|string $LoginWarningMessage  
      *                A custom warning message to show when login fail
      *                If null it will be the a default message
@@ -98,12 +98,10 @@ Here are some useful methods to manage user login and logout:
     public function checkForLogin($redirect = null, $returnLink= null, $LoginWarningMessage=null)
 
     /**
-     * Auto login by using Cookies
-     * Note:
-     * It uses ChiperService class to decrypt Cookie
+     * Auto-login by using Cookies
      *
      * @uses ChiperService
-     *
+     * It uses ChiperService class to decrypt Cookie
      */
     public function autoLoginFromCookies()
 
