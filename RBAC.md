@@ -155,7 +155,9 @@ define('ADMIN_ROLE_ID', 100);
 
 /**
  *  Defines a constant for the enable field of the User MySQL Table
- *  User enable can temporarily disable users. Values must be 1 or -1
+ *  User enable field can temporarily disable users. 
+ *  Leave blank the value for USER_ENABLED if you don't want to manage the enabling/disabling of users.
+ *  Note: User enable database field value must be 1 or -1
  */
 define('USER_ENABLED', 'enabled');
 
