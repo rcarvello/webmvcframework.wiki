@@ -113,7 +113,7 @@ Here are some useful methods to manage user login and logout:
 
 ```
 
-If you prefer to define and use your custom tables for storing and managing users and roles you must instruct WebMVC how to find tables for getting information. In this case, it will be necessary to modify the file `config/security.config.php`
+If you prefer to define and use your custom tables for storing and managing users and roles you must instruct WebMVC how to find tables for getting information. In this case, it will be necessary to modify the file `config/security.config.php` (please read comments)
 
 ```php
 <?php
