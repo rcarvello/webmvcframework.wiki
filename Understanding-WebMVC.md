@@ -13,7 +13,7 @@ When you build a traditional PHP application, there is a one-to-one corresponden
 
 When building a WebMVC application, in contrast, there is no correspondence between the URL that you type into your browser's address bar and the files that you find in your application. _**In a WebMVC application, a URL corresponds to a controller action instead of a page on disk**_.
 
->In a traditional PHP application, browser requests are mapped to pages. In a WebMVC application, in contrast, browser requests are mapped to controller actions. A PHP application is content-centric. A _**WebMVC application**_, in contrast, _**is application logic centric**_.
+>In a traditional PHP application, browser requests are mapped into pages. In a WebMVC application, in contrast, browser requests are mapped to controller actions. A PHP application is content-centric. A _**WebMVC application**_, in contrast, _**is application logic centric**_.
 
 In WebMVC any browser request gets mapped to a controller action through a feature called **_Loading_** and **_Dispatching_**. This feature is built on architectural design named "_Convention over Configuration_" to automatically handle incoming HTTP requests and routes them to the corresponding controller actions. We will give you later more technical  details about this feature in [Controller Page](https://github.com/rcarvello/webmvcframework/wiki/Controller),
 
