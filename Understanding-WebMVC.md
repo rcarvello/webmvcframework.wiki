@@ -34,7 +34,7 @@ Now you learned that WebMVC, as a result of an HTTP request, loads and runs a Co
 ![WebMVCRequestHandling](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCRequestHandling.png)   
 
 The flow description is the following;
-1. An incoming HTTP request is delivered to the Dispatcher 
+1. An incoming HTTP request is delivered to the Web MVC Dispatcher 
 2. The Dispatcher automatically recognizes in the HTTP request a call for a Controller execution. Then it uses the Loader to load the appropriate Controller class.
 3. The Loader imports Controller class and all its dependencies
 4. The Dispatcher is now enabled to instantiate the appropriate Controller
@@ -43,7 +43,7 @@ The flow description is the following;
    * 5b Model connects to MySQL to retrieve or store data
 6. The Controller uses and runs the View
    * 6b The View reads the static design of the web page from an HTML Template. The static design of the Template will be used by the View for generating the dynamic web page also by using data provided by the Model.
-7. The Controller, after loading and running the Model and View, is enabled to provide back to the Dispatcher the output that was dynamically produced.
+7. The Controller, after loading and processing the Model and View, is enabled to provide back to the Dispatcher the output that was dynamically produced.
 8. Finally, the Dispatcher sends back the output as HTTP response   
 
 ## Naming convention 
