@@ -14,7 +14,7 @@ WebMVC, let you implementing  a),b) and, c) by providing you services for:
 
 ## Database tables for storing users, credentials, roles, and assignment of a role to users.
 
-You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles. User credentials will be given by its email and password and password will be optionally stored by using md5 one-way encryption algorithm. In sample data, all md5 passwords are equal to "password".  
+You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles. User credentials will be given by its email and password and password will be optionally stored by using md5 or password_hash one-way encryption algorithm. In sample data, all md5 passwords are equal to "password".  
 The figure below shows you the tables diagram:
 
 ![System Architecture](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/RBACdb.png)
