@@ -13,7 +13,7 @@ To generate Model classes with the purpose of mapping database tables you need t
    `http/localhost/util/app_create_beans.php` 
     Note that, the GUI of the utility uses Bootstrap and jQuery from CDN. So you also need an internet connection alive before running it.   
 
-3) Once the utility is started, click "_Generate classes_" button.    
+4) Once the utility is started, click "_Generate classes_" button.    
 
 The following figure shows you the startup screen of the utility:   
 
