@@ -44,7 +44,7 @@ The flow description is the following;
 6. The Controller uses and runs the View
    * 6b The View reads the static design of the web page from an HTML Template. The static design of the Template will be used by the View for generating the dynamic web page also by using data provided by the Model.
 7. The Controller, after loading and processing the Model and View, is enabled to provide back to the Dispatcher the output that was dynamically produced.
-8. Finally, the Dispatcher sends back the output as HTTP response   
+8. Finally, the Dispatcher sends back the output as an HTTP response   
 
 ## Naming convention 
 WebMVC requires that **you must mandatorily use PascalCase and camelCase notation for naming, respectively, classes and methods**. Furthermore is strictly recommended (but optional)  to use a unique name for all MVC parts.  For example, if you are designing the home page of your site, you can use the name "Home" for all classes such as the Controller, View, Model, and the name 'home' for the Template, You must also use the name 'Home' for many other files, such as language translation files,  which we will show you later. See the following figure:       
