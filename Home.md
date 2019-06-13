@@ -60,4 +60,11 @@ we could imagine using the acronym of "**CAN DO IT**" for indicating the criteri
 ## Whats next
 Follow this wiki to learn and to start using the framework!. Let's start with the [Setup](https://github.com/rcarvello/webmvcframework/wiki/Setup) of WebMVC
 
-
+# Thanks
+Many and many thanks to       
+![https://www.jetbrains.com](https://raw.githubusercontent.com/rcarvello/webmvcframework/master/docs/jetbrains.png)  
+for granting me an open source license of magic   
+   
+![https://www.jetbrains.com/phpstorm/](https://raw.githubusercontent.com/rcarvello/webmvcframework/master/docs/phpstorm.png)   **PHPStorm**       
+    
+that I used in the development PHP Web MVC Framework.   
