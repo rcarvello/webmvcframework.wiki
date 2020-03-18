@@ -22,7 +22,7 @@
 7. [System decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
    1. [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
    2. [Business Objects](#)
-   3. [Content Based decomposition and HMVC](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition)
+   3. [Content Based decomposition and HMVC](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
    4. [Decomposition by localization](https://github.com/rcarvello/webmvcframework/wiki/localization)
    5. [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
    6. [Component Based Development](#)
