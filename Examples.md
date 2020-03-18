@@ -10,7 +10,7 @@ All these examples are organized into the following subsystems:
 
 Below is the directory structure:  
 
-![https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/examples_folders-controllers.png](Examples)
+![Exaple](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/examples_folders-controllers.png)
 
 You can alls run a demo [here](https://www.webmvcframework.com/)   
 
