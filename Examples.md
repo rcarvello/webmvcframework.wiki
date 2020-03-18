@@ -24,9 +24,11 @@ a subsystem, in WebMVC, is identified at two levels:
 
 For each subsystem, WebMVC uses a directory to physically store all its classes and uses a namespace to refer each class when it needs to be instantiated and executed; **directories and namespaces must have identical names** that are conventionally written in lowercase.
 
-> In conclusion, you need to take in mind that there are now two decomposition levels when writing code with WebMVC: 
+> In conclusion, you need to take in mind that there are two decomposition levels when writing code with WebMVC: 
 > * First is the MVC decomposition (directories: controllers, models, views and templates) 
-> * Second is provided by the application subsystems, that is a folders/files structure you need to replicate within the controllers, models, views, as well as, for the templates directory. Also, remember that the directory controllers are the root directory from which all application controllers for the defined subsystems can be invoked. This is because in WebMVC the directory controllers are the entry point to access application software functionalities.
-> Inside those two levels live each WebMVC assembly, a logical definition for representing, with a unique name the aggregation of the model, view, controller and, template.
+> * Second is provided by the application subsystems, that is a folders/files structure you need to replicate within the controllers, models, views, as well as, for the templates directory.  
+Also, remember that the directory controllers are the root directory from which all application controllers for the defined subsystems can be invoked. This is because in WebMVC the directory controllers are the entry point to access application software functionalities.
+
+Inside all levels live each WebMVC assembly, a logical and physical name for representing, aggregation of the model, view, controller and, template and you can use for naming classes and template.
 
 
