@@ -28,3 +28,6 @@ For each subsystem, WebMVC uses a directory to physically store all its classes 
 > * Second is provided by the structure of the application subsystems. 
 > Inside those two levels live each WebMVC assembly, a logical definition for representing with a unique name the aggregation of the model, view, controller and, template.
 
+Also note that we have a replica of the subsystem application names/folders within the models, views, directories as well as for the templates directory. The directory controllers are the root directory from which all application controllers for the defined subsystems can be invoked. This is because in WebMVC the directory controllers are the entry point to access application software functionalities.
+
+
