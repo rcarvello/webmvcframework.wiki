@@ -13,9 +13,13 @@ Like other frameworks, WebMVC provides support to write software applications ai
 
 The term localization is the counterpart of internationalization. Having a product or service that is ready for the international market, with the term localization we refer to the process that adapt a product or service to meet the needs of a language, culture or desired population’s “look-and-feel”. From one side, we can say that the internationalization focuses on the structure of your application because it builds several static contents ready to serve people of different nations or culture. On the other side, the localization process places a user within a context that is near, familiar and easy to use. It can be regarded as a dynamic aspect that restrict the wide context of a multilinguistic application to the smaller context suitable for the user. It is trivially to observe that the most important part of a localization process is the translation of a word or a text from one language to another, but localization is a bit more. For example, a message could be written in a completely different manner when we write it for a nation rather than another one, even if the message conveys the same semantics.  
 
-These aspects are considered by WebMVC by means of a standard way to build multilanguage applications. In the following figure , we show an example of WebMVC assembly, named Localization, that manages a GUI capable to shift language from a page written in English to a page written in Italian:
+These aspects are considered by WebMVC by means of a standard way to build multilanguage applications.  
 
-![Sample lGUI using WebMVC localization](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui.png)  
+In the following figure , we show an example of WebMVC assembly, named Localization, that manages a GUI capable to shift language from a page written in English to a page written in Italian. The following example is taken from some examples we provide with the framework located into `examples/cms/localization`
+
+![Sample lGUI using WebMVC localization_en](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_en.png)  
+![Sample lGUI using WebMVC localization_it](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_it.png)   
+
 
 WebMVC manages the technicalities of internationalization/localization providing a folder locales where resource files containing the presentation content can be placed in different subfolders, one for each natural language. Again, the folder locales has to reflect the structure of system decomposition that we made for our project PROJECTFOLDER/controllers. Because the folder myproject is simple (with no subsystems) the structure of myproject/locales does not contains application subsystems. In fig. 8.2, the directories en and it-it contain the resource files for the translation of the content shown in fig. 8.1. In particular, for the welcome page of fig. 8.1.a), the file 
 
