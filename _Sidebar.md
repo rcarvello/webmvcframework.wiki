@@ -21,7 +21,7 @@
 ## Advanced concepts
 7. [System decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
    1. [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
-     1.1. [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Examples)
+      1.1. [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Examples)
    2. [Content Based decomposition and HMVC](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
    3. [Decomposition by localization](https://github.com/rcarvello/webmvcframework/wiki/localization)
    4. [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
