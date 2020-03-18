@@ -17,7 +17,7 @@ These aspects are considered by WebMVC by means of a standard way to build multi
 
 In the following figure , we show an example of WebMVC assembly, named Localization, that manages a GUI capable to shift language from a page written in English to a page written in Italian. The following example is taken from some examples we provide with the framework located into `examples/cms/localization`
 
-![Sample lGUI using WebMVC localization_en](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_en.png)  
+![Sample lGUI using WebMVC localization_en](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_en.png)
 ![Sample lGUI using WebMVC localization_it](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_it.png)   
 
 
