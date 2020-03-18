@@ -21,11 +21,11 @@
 ## Advanced concepts
 7. [System decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
    1. [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
-   2. [Business Objects](#)
-   3. [Content Based decomposition and HMVC](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
-   4. [Decomposition by localization](https://github.com/rcarvello/webmvcframework/wiki/localization)
-   5. [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
-   6. [Component Based Development](#)
+   2. [Content Based decomposition and HMVC](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
+   3. [Decomposition by localization](https://github.com/rcarvello/webmvcframework/wiki/localization)
+   4. [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
+   5. [Component Based Development](#)
+   6. [Business Objects](#)
 8. [Content observing](#)
 ## Securing WebMVC
 9. [Security](#)
