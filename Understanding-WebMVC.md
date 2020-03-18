@@ -38,7 +38,7 @@ The flow description is the following;
 2. The Dispatcher automatically recognizes in the HTTP request a call for a Controller execution. Then it uses the Loader to load the appropriate Controller class.
 3. The Loader imports Controller class and all its dependencies
 4. The Dispatcher is now enabled to instantiate the appropriate Controller
-   * 4b...z Its also possible that the Controller aggregates and manages the execution of one or more controllers. This is a feature of WebMVC known as "Hierarchical MVC". We will discuss it later,  in this [section](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition)
+   * 4b...z Its also possible that the Controller aggregates and manages the execution of one or more controllers. This is a feature of WebMVC known as "Hierarchical MVC". We will discuss it later,  in this [section](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
 5. The Controller uses and runs the Model
    * 5b Model connects to MySQL to retrieve or store data
 6. The Controller uses and runs the View
