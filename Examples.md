@@ -19,10 +19,10 @@ You can run a demo from [here](https://www.webmvcframework.com/)
 
 As we just described in the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
 a subsystem, in WebMVC, is identified at two levels: 
-1. a physical level, the **pathname**. For example, the pathname `examples/cms` identify the subsystem `cms` which is contained into the main subsystem `examples`;
-2. a logical level, the **namespace**.  In this case, it is the name `examples/cms` and must be equal to its pathname. Namespaces are used in source code for structuring and organizing naming conflicts.
+1. a physical level, by defining a **path** in the file system. For example, the pathname `examples/cms` identify the subsystem `cms` which is contained into the main subsystem `examples`;
+2. a logical level, by using **namespace** in source code and its name must be equal to filesystem pathname.  In this case, it is the name `examples/cms` and must be equal to its pathname. Namespaces are used in source code for structuring and organizing naming conflicts.
 
-For each subsystem, WebMVC uses a directory to physically store all its classes and uses a namespace to refer each class when it needs to be instantiated and executed; **directories and namespaces must have identical names** that are conventionally written in lowercase.
+> So, for each subsystem, WebMVC uses a directory to physically store all its classes and uses a namespace to refer each class when it needs to be instantiated and executed; **directories and namespaces must have identical names** that are conventionally written in lowercase.
 
 > In conclusion, you need to take in mind that there are two decomposition levels when writing code with WebMVC: 
 > * First is the MVC decomposition (directories: controllers, models, views and templates) 
