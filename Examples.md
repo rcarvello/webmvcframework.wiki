@@ -29,6 +29,6 @@ a subsystem, in WebMVC, is identified at two levels:
 > * Second is provided by the application subsystems, that is a folders/files structure you need to replicate within the controllers, models, views, as well as, for the templates directory.  
 Also, remember that the directory controllers are the root directory from which all application controllers for the defined subsystems can be invoked. This is because in WebMVC the directory controllers are the entry point to access application software functionalities.
 
-Inside all levels live each WebMVC assembly, a logical and physical name for representing, aggregation of the model, view, controller and, template and you can use for naming classes and template.
+Inside all levels live each WebMVC assembly, a logical and physical name you need to choose for representing, aggregation of the model, view, controller and, template and you can use for naming classes and template must be stored into models, views, controllers and, templates folders.
 
 
