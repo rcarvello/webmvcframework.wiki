@@ -196,6 +196,10 @@ Assuming that in the table inventory there are data of components necessary to b
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/inventory_output.png)
 
 ## Summary
+Subsystems allow splitting software with respect to an application domain. After the system design phase made by the software engineer, the subsystems structure can be represented in WebMVC by means of two fundamental concepts strictly related to each other. They are: 
+* a hierarchy of directories
+* the namespace.
+For each subsystem, WebMVC uses a directory to physically store all its classes and uses a namespace to refer each class when it needs to be instantiated and executed.  
 Into WebMVC package you will find different examples of subsystems [here](https://github.com/rcarvello/webmvcframework/wiki/Examples)  
 
 
