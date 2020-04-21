@@ -22,7 +22,12 @@ In the following figure , we show an example of WebMVC assembly, named Localizat
 ![Sample lGUI using WebMVC localization_it](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_it.png)   
 
 
-WebMVC manages the technicalities of internationalization/localization providing a folder locales where resource files containing the presentation content can be placed in different subfolders, one for each natural language. Again, the folder locales has to reflect the structure of system decomposition that we made for our project PROJECTFOLDER/controllers. Because the folder myproject is simple (with no subsystems) the structure of myproject/locales does not contains application subsystems. In fig. 8.2, the directories en and it-it contain the resource files for the translation of the content shown in fig. 8.1. In particular, for the welcome page of fig. 8.1.a), the file 
+WebMVC manages the technicalities of internationalization/localization providing a folder locales where resource files containing the presentation content can be placed in different subfolders, one for each natural language. Again, the folder locales has to reflect the structure of system decomposition that we made for our project PROJECTFOLDER/controllers.   
+The following image shows the files structure for controllers, models, views, templates and locales  
+![locales](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locales_folders.png)
+
+As you can see, insides the folders locales you //TODO
+Because the folder myproject is simple (with no subsystems) the structure of myproject/locales does not contains application subsystems. In fig. 8.2, the directories en and it-it contain the resource files for the translation of the content shown in fig. 8.1. In particular, for the welcome page of fig. 8.1.a), the file 
 
 locales/en/application.txt 
 
