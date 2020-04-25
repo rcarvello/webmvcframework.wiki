@@ -116,7 +116,26 @@ The template file:  `template/examples/cms/localization.html.tpl`
 </html>
 ```
 
-The resource file:  `locales/en/controllers/examples/cms/Localization.txt` 
+The resource file:  `locales/en/controllers/examples/cms/Localization.txt`   
+
+```
+#Comment:Translations for controller Localization
+ProjectName=MRP Management System
+Contacts=Contact us
+Setting=Settings
+LanguageSettings=Language settings
+English=English
+Italian=Italian
+GuiSettings=GUI settings
+LookAndFeel=Look and Feel
+Exit=Exit (TOC)
+InfoMessage=Click Settings->Language settings to change language. Traslations are placed into "locales" folder.
+```
+The resource file:  `locales/en/applicaton.txt`  
+
+```
+Welcome=Welcome
+``` 
 
 For example, the resource identifier InfoMessage is linked to the value  ”Message from the localization file: Click Settings->Language settings to change language”  that will replace the placeholder {RES:InfoMessage} appearing in the templates/localization file. 
 
