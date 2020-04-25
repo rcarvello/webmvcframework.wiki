@@ -15,16 +15,20 @@ The term localization is the counterpart of internationalization. Having a produ
 
 These aspects are considered by WebMVC by means of a standard way to build multilanguage applications.  
 
-In the following figure, we show an example of [WebMVC Assembly](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#insights-webmvc-assembly), named **Localization**, that manages a GUI capable to shift the language from a page written in English to a page written in Italian.  
-The following example is taken from some examples we provide with the framework located in examples/cms/localization`. 
+In the following figure, we show an example of [WebMVC Assembly](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#insights-webmvc-assembly), named **Localization**, that manages a GUI capable to shift the language from a page written in English to a page written in Italian.  The showed example is taken from examples we provide with the framework and it is located in examples/cms/localization`. 
 
-By running `https://localhost/webmvcframework/examples/cms/localization?locale=en` the output will be shown in **English**:  
+Som by running `https://localhost/webmvcframework/examples/cms/localization?locale=en` the output will be shown in **English**:  
 
 ![Sample GUI using WebMVC localization_en](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_en.png)    
 
 By running `https://localhost/webmvcframework/examples/cms/localization?locale=it-t` the output will be shown in **Italian**:   
 
 ![Sample GUI using WebMVC localization_it](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_it.png)   
+
+Note we used a URL parameter `locale` with a given value `en` or `it-it` to apply respectively English or Italian translation of the content.  
+
+By running `https://localhost/webmvcframework/examples/cms/localization`, without `locale` parameter, the output will be shown in the default browser language:  
+
 
 WebMVC manages the technicalities of internationalization/localization providing the folder `locales` where resource files containing the presentation content can be placed in different subfolders, one for each natural language. Again, the folder locales have to reflect the structure of system decomposition that we made for our project `examples/cms/controllers`.   
 The following image shows the files structure for `controllers`, `models`, `views`, `templates`, and `locales`    
