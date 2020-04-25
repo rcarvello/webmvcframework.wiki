@@ -51,7 +51,7 @@ Note: we just consider the resource files regarding English because for Italian,
 
 The template file:  `template/examples/cms/localization.html.tpl` 
 
-`
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -114,8 +114,7 @@ The template file:  `template/examples/cms/localization.html.tpl`
 <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
 </body>
 </html>
-
-`
+```
 
 The resource file:  `locales/en/controllers/examples/cms/Localization.txt` 
 
