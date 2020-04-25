@@ -1,6 +1,6 @@
 ## Internationalization & Localization
 
-Definitions about internationalization and localizations are:  
+Definitions about internationalization and localization are:  
 
 _Internationalization_
 >   1) Commerce: The growing tendency of corporations to operate across national boundaries.
@@ -11,7 +11,7 @@ _Localization_
 
 Like other frameworks, WebMVC provides support to write software applications aiming at reaching a larger audience by means of internationalization and localization. The definition 2) of internationalization is interpreted in WebMVC how the capability to build, with little effort, the GUI of a software in different natural languages. This capability allows the presentation of your application to people of different nations or with specific visualization requirements. 
 
-The term localization is the counterpart of internationalization. Having a product or service that is ready for the international market, with the term localization we refer to the process that adapt a product or service to meet the needs of a language, culture or desired population’s “look-and-feel”. From one side, we can say that the internationalization focuses on the structure of your application because it builds several static contents ready to serve people of different nations or culture. On the other side, the localization process places a user within a context that is near, familiar and easy to use. It can be regarded as a dynamic aspect that restrict the wide context of a multilinguistic application to the smaller context suitable for the user. It is trivially to observe that the most important part of a localization process is the translation of a word or a text from one language to another, but localization is a bit more. For example, a message could be written in a completely different manner when we write it for a nation rather than another one, even if the message conveys the same semantics.  
+The term localization is the counterpart of internationalization. Having a product or service that is ready for the international market, with the term localization we refer to the process that adapts a product or service to meet the needs of a language, culture, or desired population’s “look-and-feel”. From one side, we can say that the internationalization focuses on the structure of your application because it builds several static contents ready to serve people of different nations or cultures. On the other side, the localization process places a user within a context that is near, familiar, and easy to use. It can be regarded as a dynamic aspect that restricts the wide context of a multilinguistic application to the smaller context suitable for the user. It is trivially to observe that the most important part of a localization process is the translation of a word or a text from one language to another, but localization is a bit more. For example, a message could be written in a completely different manner when we write it for a nation rather than another one, even if the message conveys the same semantics.  
 
 These aspects are considered by WebMVC by means of a standard way to build multilanguage applications.  
 
@@ -34,13 +34,21 @@ The following image shows the files structure for `controllers`, `models`, `view
 As you can see, insides the folders locales you need to reflect the same system decomposition assigned to the `controllers` folder (as well as `models`, `views`, and `templates`).  
 In the previous figure, the directories `en` and `it-it` contain the resource files for the translation of the content shown in GUI. In particular, for the welcome page managed by the controller `https://localhost/webmvcframework/examples/cms/localization`, the file 
 
-`locales/en/application.txt `
+`locales/en/application.txt ` and `locales/it-it/application.txt` 
 
-contains the translation shared among all controllers of your application, whereas the file 
+contains a list of the resource identifiers that will be used to respectively translate, in English or Italian, that will be shared among all controllers of your application, whereas the file 
 
-`locales/en/controllers/Localization.txt` 
+`locales/en/controllers/Localization.txt` and `locales/it-it/controllers/Localization.txt` 
 
-contains a list of the resource identifiers that will be used to translate the page content managed by the controller `https://localhost/webmvcframework/examples/cms/localization`.   
+contains a list of the resource identifiers that will be used to respectively translate, in English or Italian, the page content managed by the controller `https://localhost/webmvcframework/examples/cms/localization`. 
+
+By now, to show you as the resource identifiers are organized and managed by WebMVC in order of applying translations, in the following sections, we illustrate the content of all .txt files and of the template file
+.
+We just consider the resource files regarding English because for Italian, as well as for more other languages you need, logic, structure, and principles are the same.  
+
+File :  
 
 For example, the resource identifier InfoMessage is linked to the value  ”Message from the localization file: Click Settings->Language settings to change language”  that will replace the placeholder {RES:InfoMessage} appearing in the templates/localization file. 
+
+
 Note that both pages of fig. 8.1 also convey a message coming from the model according to the current language setting for the browser.
