@@ -44,13 +44,14 @@ contains a list of the resource identifiers that will be used to respectively tr
 
 `locales/en/controllers/Localization.txt` and `locales/it-it/controllers/Localization.txt` 
 
-contains a list of the resource identifiers that will be used to respectively translate, in English or Italian, the page content managed by the controller `https://localhost/webmvcframework/examples/cms/localization`. 
+contains a list of the resource identifiers that will be used to respectively translate, in English or Italian, the page content managed by the controller `controllers/examples/cms/Localization.php`. 
 
 By now, to show you as the resource identifiers are organized and managed by WebMVC in order of applying translations, in the following sections, we illustrate the content of all .txt files and of the template file
-.
-We just consider the resource files regarding English because for Italian, as well as for more other languages you need, logic, structure, and principles are the same.  
+Note: we just consider the resource files regarding English because for Italian, as well as for more other languages you need, logic, structure, and principles are the same.  
 
-File :  
+The template file:  `template/examples/cms/localization.html.tpl` 
+
+The resource file:  `locales/en/controllers/examples/cms/Localization.php` 
 
 For example, the resource identifier InfoMessage is linked to the value  ”Message from the localization file: Click Settings->Language settings to change language”  that will replace the placeholder {RES:InfoMessage} appearing in the templates/localization file. 
 
