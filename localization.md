@@ -15,26 +15,32 @@ The term localization is the counterpart of internationalization. Having a produ
 
 These aspects are considered by WebMVC by means of a standard way to build multilanguage applications.  
 
-In the following figure , we show an example of WebMVC assembly, named Localization, that manages a GUI capable to shift language from a page written in English to a page written in Italian. The following example is taken from some examples we provide with the framework located into `examples/cms/localization`
+In the following figure, we show an example of [WebMVC Assembly](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#insights-webmvc-assembly), named **Localization**, that manages a GUI capable to shift the language from a page written in English to a page written in Italian.  
+The following example is taken from some examples we provide with the framework located in examples/cms/localization`. 
 
-![Sample lGUI using WebMVC localization_en](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_en.png)  
+By running `https://localhost/webmvcframework/examples/cms/localization?locale=en` the output will be shown in **English**:  
 
-![Sample lGUI using WebMVC localization_it](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_it.png)   
+![Sample GUI using WebMVC localization_en](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_en.png)    
 
+By running `https://localhost/webmvcframework/examples/cms/localization?locale=it-t` the output will be shown in **Italian**:   
 
-WebMVC manages the technicalities of internationalization/localization providing a folder locales where resource files containing the presentation content can be placed in different subfolders, one for each natural language. Again, the folder locales has to reflect the structure of system decomposition that we made for our project PROJECTFOLDER/controllers.   
-The following image shows the files structure for controllers, models, views, templates and locales  
+![Sample GUI using WebMVC localization_it](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_gui_it.png)   
+
+WebMVC manages the technicalities of internationalization/localization providing the folder `locales` where resource files containing the presentation content can be placed in different subfolders, one for each natural language. Again, the folder locales have to reflect the structure of system decomposition that we made for our project `examples/cms/controllers`.   
+The following image shows the files structure for `controllers`, `models`, `views`, `templates`, and `locales`    
   
-![locales](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_folders.png)
+![locales](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_folders.png)  
 
-As you can see, insides the folders locales you //TODO
-Because the folder myproject is simple (with no subsystems) the structure of myproject/locales does not contains application subsystems. In fig. 8.2, the directories en and it-it contain the resource files for the translation of the content shown in fig. 8.1. In particular, for the welcome page of fig. 8.1.a), the file 
+As you can see, insides the folders locales you need to reflect the same system decomposition assigned to the `controllers` folder (as well as `models`, `views`, and `templates`).  
+In the previous figure, the directories `en` and `it-it` contain the resource files for the translation of the content shown in GUI. In particular, for the welcome page managed by the controller `https://localhost/webmvcframework/examples/cms/localization`, the file 
 
-locales/en/application.txt 
+`locales/en/application.txt `
 
-contains the translation of the Welcome word, whereas the file 
+contains the translation shared among all controllers of your application, whereas the file 
 
-locales/en/controllers/Localization.txt 
+`locales/en/controllers/Localization.txt` 
 
-contains a list of the resource identifiers that will be used to translate the page content. For example, the resource identifier InfoMessage is linked to the value  ”Message from the localization file: Click Settings->Language settings to change language”  that will replace the placeholder {RES:InfoMessage} appearing in the templates/localization file. 
+contains a list of the resource identifiers that will be used to translate the page content managed by the controller `https://localhost/webmvcframework/examples/cms/localization`.   
+
+For example, the resource identifier InfoMessage is linked to the value  ”Message from the localization file: Click Settings->Language settings to change language”  that will replace the placeholder {RES:InfoMessage} appearing in the templates/localization file. 
 Note that both pages of fig. 8.1 also convey a message coming from the model according to the current language setting for the browser.
