@@ -136,7 +136,7 @@ After introducing the basic principles of the Systems' Architectures, we can now
 * [MVC Design Pattern](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
 * [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
 * [Content Based decomposition and HMVC](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
-* [Decomposition by localization](https://github.com/rcarvello/webmvcframework/wiki/localization)
+* [Decomposition by localization](https://github.com/rcarvello/webmvcframework/wiki/Decomposition-by-Internationalization--and-Localization)
 * [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
 * [Component Based Development](#)
 * [Business Objects](#)
