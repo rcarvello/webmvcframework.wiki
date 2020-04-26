@@ -37,7 +37,7 @@ The following image shows the files structure for `controllers`, `models`, `view
   
 ![locales](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/locale_folders.png)  
 
-As you can see, insides the folders locales (into the blue box) you need to reflect the same system decomposition assigned to the `controllers` folder (into the red box, as well as `models`, `views`, and `templates`).  
+As you can see, insides the folders locales (the blue box) you need to reflect the same system decomposition assigned to the `controllers` folder (the red box, as well as `models`, `views`, and `templates`).  
 In the blu box, the directories `en` and `it-it` contain the resource files for the translation of the content shown in GUI. In particular, for the welcome page managed by the controller `https://localhost/webmvcframework/examples/cms/localization`, the following files: 
 
 `locales/en/application.txt ` and `locales/it-it/application.txt` 
