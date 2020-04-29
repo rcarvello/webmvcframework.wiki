@@ -37,7 +37,7 @@ ALTER TABLE `customer`
   MODIFY `customer_id` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;
 ``` 
-The **customer** table stores name, email, nationality ( Italian or guest), and assurance level (low, middle or high) for any customers.
+As you can see in the SQL code above, the `customer` table design stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normal forms](https://en.wikipedia.org/wiki/Database_normalization) (no duplicate tuples). Always remember of taking care to be compliant with DB design principles when building a database.
 
 Then we need a  **GUI design**  for covering all previous system requirements. We decided to provide two user scenarios, or better two web pages, for the purpose.
 
