@@ -30,7 +30,6 @@ CREATE TABLE `customer` (
 ALTER TABLE `customer`
   ADD PRIMARY KEY (`customer_id`);
 
-
 --
 -- AUTO_INCREMENT for table `customer`
 --
@@ -46,5 +45,5 @@ Then we need a  **GUI design**  for covering all previous system requirements. W
 * Then for providing for showing, editing the data record of a previously selected customer, to delete it, or to add a new one.
 
 Finally, we provide the **System Design** to organize the **Implementation** of the system,  by using two Web MVC Assemblies: `CustomersManager` for browsing customers and `CustomerRecord` for customer data manipulation.
-Because the system is very simple we do not have the need for any **subsystem design**
+Because the system is very simple we do not have the need for any **subsystems design**
 
