@@ -170,4 +170,84 @@ As you can note, these resource files selected contain the values for RES type p
 
 For example, the resource identifier `InfoMessage` is linked to the value  ”_Message from the localization file: Click Settings->Language settings to change language_”  that will replace the placeholder `{RES:InfoMessage}` appearing in the template 
 
-Just a bit more of information about the resource file: you can store in the file `application.txt` differents values that you can be shared among many different controllers or use a specific resource file for a given controller, like we made when using `Localization.txt` for the controller `controllers\example\cms\Localizatio.php`.
+Just a bit more of information about the resource file: you can store in the file `application.txt` differents values that you can be shared among many different controllers or use a specific resource file for a given controller like we made when using `Localization.txt` for the controller `controllers\example\cms\Localizatio.php`.
+
+Finally, we show you View and Model source code for Localization example  
+
+file `models\examples\cms\Localization.php` 
+
+```php
+<?php
+namespace models\examples\cms;
+
+use framework\Model;
+
+class Localization extends Model
+{
+
+    private $pageBodies;
+
+    public function __construct()
+    {
+        // Simulate a multi language database
+        $bodiesDb = array(
+            "it-it"     =>  "Questo è il contenuto della pagina per la lingua italiana.",
+            "en"        =>  "This is the page objectContent for english language",
+        );
+
+        $this->pageBodies = $bodiesDb;
+    }
+
+    /**
+     *
+     * Gets page body
+     * @param string $locale string identifying LCID
+     * @return string
+     */
+    public function getBody($locale)
+    {
+
+        if (isset($_REQUEST[LOCALE_REQUEST_PARAMETER])) {
+            $locale = $_REQUEST[LOCALE_REQUEST_PARAMETER];
+        }
+        return $this->pageBodies[$locale];
+    }
+}
+```php  
+
+file `views\examples\cms\Localization.php`  
+
+```php
+<?php
+
+namespace views\examples\cms;
+
+use framework\View;
+
+class Localization extends View
+{
+
+    /**
+    * Object constructor.
+    *
+    * @param string|null $tplName The html template containing the static design.
+    */
+    public function __construct($tplName = null)
+    {
+        if (empty($tplName))
+            $tplName = "/examples/cms/localization";
+        parent::__construct($tplName);
+    }
+    
+    /**
+    * Sets value for BodyMessage placeholder
+    *
+    * @param mixed $value
+    */
+    public function setVarBodyMessage($value)
+    {
+        $this->setVar("BodyMessage",$value);
+    }
+
+}
+```
