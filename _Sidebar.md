@@ -17,8 +17,8 @@
    6. [Insight on nesting of blocks](https://github.com/rcarvello/webmvcframework/wiki/Insight-on-nesting-of-blocks)
 6. [Model](https://github.com/rcarvello/webmvcframework/wiki/Model)
    1. [Interacting with MySQL](https://github.com/rcarvello/webmvcframework/wiki/Interacting-with-MySQL)
-   2. [MySQL ORM](https://github.com/rcarvello/webmvcframework/wiki//MySQL-ORM)
-   3. [Example of a DB Application] (https://github.com/rcarvello/webmvcframework/wiki/A-fully-functioning-DB-application)
+   2. [MySQL ORM](https://github.com/rcarvello/webmvcframework/wiki/MySQL-ORM)
+   3. [Example of a DB Application](https://github.com/rcarvello/webmvcframework/wiki/A-fully-functioning-DB-application)
 ## Advanced concepts
 7. [System decomposition](https://github.com/rcarvello/webmvcframework/wiki/Software-decomposition-and-System-Architecture)
    1. [Subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems)
