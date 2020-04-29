@@ -31,13 +31,18 @@ ALTER TABLE `customer`
   ADD PRIMARY KEY (`customer_id`);
 
 --
+-- Unique index for email field
+-- 
+ALTER TABLE `customer` ADD UNIQUE(`email`);
+
+--
 -- AUTO_INCREMENT for table `customer`
 --
 ALTER TABLE `customer`
   MODIFY `customer_id` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;
 ``` 
-As you can see in the SQL code above, the `customer` table design stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normal forms](https://en.wikipedia.org/wiki/Database_normalization) (no duplicate tuples). Always remember of taking care to be compliant with DB design principles when building a database.
+As you can see in the SQL code above, the `customer` table design stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normal forms](https://en.wikipedia.org/wiki/Database_normalization) (no duplicate tuples), and a Unique index for the email field (**Non-Functional Requirement**). You always must remember having the care to be compliant with DB design principles,  when building a database.
 
 Due to the simplicity of the system, we made a rapid  "System Analysis" for deciding its  **GUI Design**  capable of covering all previous system requirements. So, we decided to provide two user scenarios, or better two web pages, for the purpose.
 
