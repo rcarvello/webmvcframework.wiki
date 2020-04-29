@@ -138,10 +138,11 @@ and
 ```
 The values for these type of placeholders is automatically computed by the framework  by using the following criterias:  
 * Determining the current locale language defined by the given URL parameter `locale` or by the browser default language
-* Appling to each placeholeder the corresponding  value, phisically stored in an appropriate resource file, which is automatically selected by the framework depending on current language an current running controller
-So, when you run `https://localhost/webmvcframework/examples/cms/localization?locale=en`
+* Appling to each placeholeder the corresponding  value, phisically stored in an appropriate resource file, which is automatically selected by the framework depending on current language and by current running controller.  
 
-The resource file:  `locales/en/controllers/examples/cms/Localization.txt`   
+So, when you run `https://localhost/webmvcframework/examples/cms/localization?locale=en` framework, automatically select the resource file:   
+
+ `locales/en/controllers/examples/cms/Localization.txt`   which contains:  
 
 ```
 #Comment:Translations for controller Localization
@@ -156,13 +157,14 @@ LookAndFeel=Look and Feel
 Exit=Exit (TOC)
 InfoMessage=Click Settings->Language settings to change language. Traslations are placed into "locales" folder.
 ```
-The resource file:  `locales/en/applicaton.txt`  
+
+and, also, it selects the file  `locales/en/applicaton.txt`  which contains:
 
 ```
 Welcome=Welcome
 ``` 
+As you can note, these resource files were selected for the appropriate language, and they contain the values for RES type placeholders. 
 
 For example, the resource identifier InfoMessage is linked to the value  ”Message from the localization file: Click Settings->Language settings to change language”  that will replace the placeholder {RES:InfoMessage} appearing in the templates/localization file. 
 
-
-Note that both pages of fig. 8.1 also convey a message coming from the model according to the current language setting for the browser.
+Just a bit more of information about the resource file: you can store in the file `application.txt` differents values that you can share among many controllers
