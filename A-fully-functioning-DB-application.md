@@ -9,7 +9,7 @@ A generic application user must be able:
 * To select a customer from the list for showing, editing its data or, eventually, delete its record from the DB
 * To add a new customer record to the DB 
 
-First of all, we need to define the **database design** to store and manage customers. In our system it is very simple, just the  single table  `customer` below:
+First of all, we need to define the **Database Design** to store and manage customers. In our system it is very simple, just the  single table  `customer` below:
 
 ```sql
 
@@ -39,10 +39,10 @@ COMMIT;
 ``` 
 As you can see in the SQL code above, the `customer` table design stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normal forms](https://en.wikipedia.org/wiki/Database_normalization) (no duplicate tuples). Always remember of taking care to be compliant with DB design principles when building a database.
 
-Then we need a  **GUI design**  for covering all previous system requirements. We decided to provide two user scenarios, or better two web pages, for the purpose.
+Due to the simplicity of the system, we made a rapid  "System Analysis" for deciding its  **GUI Design**  capable of covering all previous system requirements. So, we decided to provide two user scenarios, or better two web pages, for the purpose.
 
-* First for providing the browsing and a customer selection
-* Then for providing for showing, editing the data record of a previously selected customer, to delete it, or to add a new one.
+* One for providing the browsing and, then, a customer selection
+* The second for providing the showing or editing of a customer record previously selected from the browsing, as well as to delete it, or for adding a new one.
 
 Finally, we provide the **System Design** to organize the **Implementation** of the system,  by using two Web MVC Assemblies: `CustomersManager` for browsing customers and `CustomerRecord` for customer data manipulation.
 Because the system is very simple we do not have the need for any **Subsystems Design**
