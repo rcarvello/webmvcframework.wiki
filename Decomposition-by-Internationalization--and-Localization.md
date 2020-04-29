@@ -213,7 +213,7 @@ class Localization extends Model
         return $this->pageBodies[$locale];
     }
 }
-```php  
+```
 
 file `views\examples\cms\Localization.php`  
 
