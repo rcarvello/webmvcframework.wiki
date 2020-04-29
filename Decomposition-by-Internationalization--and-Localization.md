@@ -119,6 +119,27 @@ The template file:  `template/examples/cms/localization.html.tpl`
 </body>
 </html>
 ```
+In the above template we used a new type of placeholders defined by the format `{RES:PlaceHolderName}`.  
+In the HTML code above they are: 
+```
+{RES:ProjectName} 
+{RES:Contacts}
+{RES:Setting} 
+{RES:LanguageSettings}
+{RES:English}
+{RES:Italian}
+{RES:GuiSettings}
+{RES:LookAndFeel}
+{RES:Exit}
+{BodyMessage}
+{RES:InfoMessage}
+and
+{RES:Welcome}
+```
+The values for these type of placeholders is automatically computed by the framework  by using the following criterias:  
+* Determining the current locale language defined by the given URL parameter `locale` or by the browser default language
+* Appling to each placeholeder the corresponding  value, phisically stored in an appropriate resource file, which is automatically selected by the framework depending on current language an current running controller
+So, when you run `https://localhost/webmvcframework/examples/cms/localization?locale=en`
 
 The resource file:  `locales/en/controllers/examples/cms/Localization.txt`   
 
