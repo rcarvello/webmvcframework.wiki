@@ -42,15 +42,15 @@ In the blu box, the directories `en` and `it-it` contain the resource files for 
 
 `locales/en/application.txt ` and `locales/it-it/application.txt` 
 
-contains a list of the resource identifiers that will be used to respectively translate, in English or Italian, and that could also be shared among all controllers of your application   
+contain a list of the resource identifiers that will be used to respectively translate, in English or Italian, and that could also be shared among all controllers of your application   
 
 whereas the following files: 
 
 `locales/en/controllers/Localization.txt` and `locales/it-it/controllers/Localization.txt` 
 
-contains a list of the resource identifiers that will be used to respectively translate, in English or Italian, the page content managed by the controller `controllers/examples/cms/Localization.php`. 
+contain a list of the resource identifiers that will be used to respectively translate, in English or Italian, the page content managed by the controller `controllers/examples/cms/Localization.php`. 
 
-By now, to show you as the resource identifiers are organized and managed by WebMVC in order of applying translations, in the following sections, we illustrate the content of all .txt files and of the template file
+By now, to show you as the resource identifiers are organized and managed by WebMVC for applying translations, in the following sections, we illustrate the content of all .txt files and of the template file.  
 Note: we just consider the resource files regarding English because for Italian, as well as for more other languages you need, logic, structure, and principles are the same.  
 
 The code for HTM template file:  `template/examples/cms/localization.html.tpl` is:  
@@ -138,14 +138,14 @@ and
 {RES:Welcome}
 ```  
 
-The values for this type of placeholders is automatically computed by the framework  by using the following criteria:  
+Values for this type of placeholders is automatically computed by the framework  by using the following criteria:  
 
 * Determining the current locale language defined by the given URL parameter `locale` or by the browser default language  
-* Appling to each placeholder the corresponding value, phisically stored in an appropriate resource file, which is automatically selected by the framework depending on selected language and by the current running controller.  
+*Appling, to each placeholder,  the corresponding value. Any values are phisically stored in an appropriate resource file, which is automatically selected by the framework depending on selected language and by the current running controller.     
 
-So, when you run `https://localhost/webmvcframework/examples/cms/localization?locale=en` framework, automatically select the resource file:   
+So, when we running `https://localhost/webmvcframework/examples/cms/localization?locale=en` WebMVC framework automatically selects the resource file:   
 
- `locales/en/controllers/examples/cms/Localization.txt`   which contains:  
+ `locales/en/controllers/examples/cms/Localization.txt`, which contains:  
 
 ```
 #Comment:Translations for controller Localization
@@ -161,7 +161,7 @@ Exit=Exit (TOC)
 InfoMessage=Click Settings->Language settings to change language. Traslations are placed into "locales" folder.
 ```
 
-and, also, it selects the file  `locales/en/applicaton.txt`  which contains:
+as well as the file  `locales/en/applicaton.txt`,  which contains:
 
 ```
 Welcome=Welcome
