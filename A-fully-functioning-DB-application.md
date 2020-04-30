@@ -1,6 +1,6 @@
 ## Introduction
 
-The purpose of this example is to provide a simple but fully functioning customer management application. The purpose of the application is to exposing all basic concepts of WebMC Framework:  
+The purpose of this example is to provide a simple but fully functioning customer management application, and also to exposing all basic concepts of WebMC Framework we discussed until now:
 
 * Controller
 * Models
