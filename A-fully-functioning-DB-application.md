@@ -55,10 +55,11 @@ The following figures show you the GUI for these pages:
 
 The left side showing the GUI for browsing customers with the ability to select a customer record for editing, or sending a mail easily. There is also a function to add a new record.
 The right side showing the GUI for a customer record. The same GUI can be used for implementing two different operative mode can be done on a customer record. The first, in the upper left, is regarding the **editing mode** where the user can show and update data, or delete a customer record previously selected. The second, in the bottom right, is regarding the **inserting mode** when the user needs to add a new customer to DB.
-Under a UML point of view, the right side may be considered as a single Use Case, the customer record, that can be extended with two different features: one regarding inserting, other for editing data.
-The consequence is that GUI templates we need are the following two: the first, on the left, for implementing the browsing, the second, on the right, for the customer's record in where both the insert and editing functions are managed.   
-https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/CustomerManagerTemplates.png
+Under a UML point of view, the right side may be considered as a single Use Case, the customer record, that can be extended with two different features: one regarding inserting, other for editing data.  
+In conclusion, we need the following two GUI templates:   
+![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/CustomerManagerTemplates.png)
 
+The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions of the shared data form fields.   
  
 Finally, we provide the **System Design** to organize the **Implementation** of the system,  by using two Web MVC Assemblies: `CustomersManager` for browsing customers and `CustomerRecord` for customer data manipulation.
 Because the system is very simple we do not have the need for any **Subsystems Design**
