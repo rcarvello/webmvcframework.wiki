@@ -1,7 +1,19 @@
 ## Introduction
 
-The purpose of this example is to provide a simple but fully functioning customer management application. The **Systems Requirements** of our system are the following:  
+The purpose of this example is to provide a simple but fully functioning customer management application. The purpose of the application is to exposing all basic concepts of WebMC Framework:  
 
+* Controller
+* Models
+* Views
+* Templates
+* OOP
+* Placeholders and Blocks
+* MVC Assembly
+* Database and ORM
+
+## System Requirements  
+
+The **Systems Requirements** of our system are the following:  
 A generic application user must be able:  
 
 * To store, manage, and retrieve information about customers. The information must be about the name, email, nationality (Italian or guest), and assurance level (low, middle or high) of any given customer; 
@@ -9,6 +21,8 @@ A generic application user must be able:
 * To select a customer from the list for showing, editing its data or, eventually, delete its record from the DB
 * To select a customer from the list for rapidly sending a mail
 * To add a new customer record to the DB 
+
+## System Design
 
 First of all, we need to define the **Database Design** to store and manage customers. In our system it is very simple, it consists of the single table  `customer` coded below:
 
