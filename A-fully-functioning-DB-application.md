@@ -7,9 +7,10 @@ A generic application user must be able:
 * To store, manage, and retrieve information about customers. The information must be about the name, email, nationality (Italian or guest), and assurance level (low, middle or high) of any given customer; 
 * To browse customers list
 * To select a customer from the list for showing, editing its data or, eventually, delete its record from the DB
+* To select a customer from the list for rapidly sending a mail
 * To add a new customer record to the DB 
 
-First of all, we need to define the **Database Design** to store and manage customers. In our system it is very simple, just the  single table  `customer` below:
+First of all, we need to define the **Database Design** to store and manage customers. In our system it is very simple, it consists of the single table  `customer` coded below:
 
 ```sql
 
@@ -42,12 +43,18 @@ ALTER TABLE `customer`
   MODIFY `customer_id` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;
 ``` 
-As you can see in the SQL code above, the `customer` table design stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normal forms](https://en.wikipedia.org/wiki/Database_normalization) (no duplicate tuples), and a Unique index for the email field (**Non-Functional Requirement**). You always must remember having the care to be compliant with DB design principles,  when building a database.
+As you can see in the SQL code above, the `customer` table stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normal forms](https://en.wikipedia.org/wiki/Database_normalization regarding no duplicate tuples), and a Unique index for the email field (** a Non-Functional Requirement**). Note that, when building a database, you should always be compliant with DB design principles.
 
-Due to the simplicity of the system, we made a rapid  "System Analysis" for deciding its  **GUI Design**  capable of covering all previous system requirements. So, we decided to provide two user scenarios, or better two web pages, for the purpose.
+Due to the simplicity of the system, we made a rapid  "System Analysis" for establishing its  **GUI Design**  capable of covering all previous system requirements. So, we decided to provide two user scenarios, or better two web pages, for the purpose.
 
-* One for providing the browsing and, then, a customer selection
-* The second for providing the showing or editing of a customer record previously selected from the browsing, as well as to delete it, or for adding a new one.
+* One for providing the customer's list, from which the user should be able to select a customer for editing it's data or,  also, adding a new one.
+* The second for providing the showing or editing of a customer record previously selected, as well as to delete it, or for insert data regarding a new one.  
+The following figures show you the GUI for these pages:  
+
+![CustomersManager APP](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/CustomerManagerApp.png)
+
+The left side showing the GUI for browsing with the ability to select a customer record for editing, or sending a mail easily. There is also a function to add a new record.
+The right side showing the GUI for a customer record. The same GUI can be used for implementing two different operative mode can be done on a customer record. The first, in the upper left, is regarding the **editing mode** where the user can show and update data, or delete a customer record previously selected. The second, in the bottom right, is regarding the **inserting mode** when the user needs to add a new customer to DB.
 
 Finally, we provide the **System Design** to organize the **Implementation** of the system,  by using two Web MVC Assemblies: `CustomersManager` for browsing customers and `CustomerRecord` for customer data manipulation.
 Because the system is very simple we do not have the need for any **Subsystems Design**
