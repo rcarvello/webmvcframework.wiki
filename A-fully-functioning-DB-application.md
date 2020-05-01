@@ -13,8 +13,8 @@ The purpose of this example is to provide a simple but fully functioning custome
 
 ## System Requirements  
 
-The **Systems Requirements** of our system are the following:  
-The user of the CRM application must be able:  
+Requirements of our system are the following:  
+CRM User must be able:  
 
 * To store, manage, and retrieve information about customers. The information must be about the name, email, nationality (Italian or guest), and assurance level (low, middle or high) of any given customer; 
 * To browse customers list
