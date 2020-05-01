@@ -71,12 +71,14 @@ The following figures show you the GUI for these pages:
 ![CustomersManager APP](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/CustomerManagerApp.png)
 
 The left side showing the GUI for browsing customers with the ability to select a customer record for editing, or sending a mail easily. There is also a function to add a new record.
-The right side showing the GUI for a customer record. The same GUI can be used for implementing two different operative mode can be done on a customer record. The first, in the upper left, is regarding the **editing mode** where the user can show and update data, or delete a customer record previously selected. The second, in the bottom right, is regarding the **inserting mode** when the user needs to add a new customer to DB.
-Under a UML point of view, the right side may be considered as a single Use Case, the customer record, that can be extended with two different features: one regarding inserting, other for editing data.  
-In conclusion, we need the following two GUI templates:   
+The right side showing the GUI for a customer record. The same GUI can be used for implementing two different operative mode can be done on a customer record. The first, in the upper left, is regarding the **editing mode** where the user can show and update data, or delete a customer record previously selected. The second, in the bottom right, is regarding the **inserting mode** when the user needs to add a new customer to DB.  
+
+> Under a _UML_ point of view, the right side may be considered as a single _Use Case_, the customer record, that can be _extended_ with two different features: one regarding inserting, other for editing data.    
+
+In conclusion, the GUI Design may be defined with the following two GUI templates:   
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/CustomerManagerTemplates.png)
 
-The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions of the shared data form fields. Furthermore, all templates are provided with a responsive design (look, for example, at the navigation bar).
+The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions of the shared data form fields. Furthermore, all templates are provided with a responsive design (look, for example, at the navigation bar). You may also note like some UI elements, in both templates, are designed only for be showed in particular circumstances. For example, red message "_no customer_" will be shown only when no customers are stored in the DB. Furthermore, the red section "Errors" and, also, buttons regarding form submission will be processed depending, respectively on DB errors and the record inserting mode or editing. 
 
 ### Application Design 
 Finally, we provide the **Application Design** to organize the **Implementation** of the system,  by using two **Web MVC Assemblies**: 
