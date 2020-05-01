@@ -117,8 +117,8 @@ file `templates\customers_manager.html.tpl`
 <nav class="navbar navbar-default">
     <div class="container">
         <div class="navbar-header">
-            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
-                    aria-expanded="false" aria-controls="navbar">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" 
+            data-target="#navbar" aria-expanded="false" aria-controls="navbar">
                 <span class="sr-only">Toggle navigation</span>
                 <span class="icon-bar"></span>
                 <span class="icon-bar"></span>
@@ -154,8 +154,10 @@ file `templates\customers_manager.html.tpl`
                     <tr>
 
                         <th scope="row">
-                            <a class="btn btn-info" href="customer_record/open/{CustomerID}"><i class="fa fa-edit"></i>&nbsp;Edit</a>
-                            <a class="btn btn-warning" href="mailto:{CustomerEmail}"> <i class="fa fa-address-card-o"></i>&nbsp;Email</a>
+                            <a class="btn btn-info" href="customer_record/open/{CustomerID}">
+                            <i class="fa fa-edit"></i>&nbsp;Edit</a>
+                            <a class="btn btn-warning" href="mailto:{CustomerEmail}"> 
+                            <i class="fa fa-address-card-o"></i>&nbsp;Email</a>
                         </th>
                         <td>{CustomerName}</td>
                         <td>{CustomerEmail}</td>
