@@ -86,10 +86,10 @@ Finally, we provide the **Application Design** for organizing system development
 * `CustomerRecord` for customer data manipulation.  
 Because the system is very simple we do not have the need for any **Subsystems Design**  
 
-The implementation details of both assemblies will be exposed in the section below
-CustomersManager
 ## System Implementation
+The implementation details of both assemblies will be exposed in the section below
 
+### CustomersManager
 The following sections contain the template and MVC source code of `CustomersManager` assembly.
 
 file `templates\customers_manager.html.tpl`   
@@ -251,4 +251,105 @@ class CustomersManager extends Controller
     }
 }
 
+```
+The controller just initializes View and Model. Then retrieve customers data from DB managed by them Model and provide the View with them for processing   
+
+file `models\CustomersManager.php`   
+
+```php
+namespace models;
+
+use framework\Model;
+
+class CustomersManager extends Model
+{
+    /**
+    * Object constructor.
+    *
+    */
+    public function __construct()
+    {
+        parent::__construct();
+    }
+
+    /**
+    * Autorun method. Put your code here for running it after object creation.
+    * @param mixed|array|null $parameters Additional parameters to manage
+    *
+    */
+    protected function autorun($parameters = null)
+    {
+
+    }
+
+
+    public function getCustomers()
+    {
+        // Notice: we use PHP HereDoc to specify SQL string
+        $this->sql = <<<SQL
+        SELECT 
+            customer_id as CustomerID,
+            name as CustomerName,
+            email as CustomerEmail   
+        FROM
+            customer
+        ORDER BY
+            name;
+SQL;
+        $this->updateResultSet();
+        // The mysqli result set already has the format:
+        // array( array('CustomerID'=>'','CustomerName'=>'','CustomerEmail'=>''),)
+        return $this->getResultSet();
+    }
+}
+```
+The Model just implements the necessary SQL statement for retrieving customers from MySQL database.   
+
+file `views\CustomersManager.php`   
+
+```php
+namespace views;
+
+use framework\View;
+
+class CustomersManager extends View
+{
+
+    /**
+     * Object constructor.
+     *
+     * @param string|null $tplName The html template containing the static design.
+     */
+    public function __construct($tplName = null)
+    {
+        if (empty($tplName))
+            $tplName = "/customers_manager";
+        parent::__construct($tplName);
+    }
+
+    /**
+     * Render CustomersList Block
+     *
+     * @param \mysqli_result $customers
+     * @throws \framework\exceptions\BlockNotFoundException
+     * @throws \framework\exceptions\NotInitializedViewException
+     * @throws \framework\exceptions\VariableNotFoundException
+     */
+    public function setCustomersBlock(\mysqli_result $customers)
+    {
+        if ($customers->num_rows > 0) {
+            $this->hide("NoCustomers");
+            $this->openBlock("CustomersList");
+            while ($customer = $customers->fetch_object()) {
+                $this->setVar("CustomerID", $customer->CustomerID);
+                $this->setVar("CustomerName", $customer->CustomerName);
+                $this->setVar("CustomerEmail", $customer->CustomerEmail);
+                $this->parseCurrentBlock();
+            }
+            $this->setBlock();
+        } else {
+            $this->hide("CustomersList");
+        }
+    }
+}
 ```
