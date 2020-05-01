@@ -23,7 +23,7 @@ A generic application user must be able:
 * To add a new customer record to the DB 
 
 ## System Design
-Before developing the system we need to design it. We organize it in the following sections:  
+We organized the System Design under the following sections:  
 
 ### Database Design
 First of all, we need to define the **Database Design** to store and manage customers. In our system it is very simple, it consists of the single table  `customer` coded below:
