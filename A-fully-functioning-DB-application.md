@@ -78,14 +78,177 @@ The right side showing the GUI for a customer record. The same GUI can be used f
 In conclusion, the GUI Design may be defined with the following two GUI templates:   
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/CustomerManagerTemplates.png)
 
-The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions on a common section showing form fields. Furthermore, all templates are provided with a responsive design (look, for example, at the navigation bar). You may also note like some UI elements, in both templates, are designed only to be only showed in particular circumstances. For example, the red message "_no customer_" will be shown only when no customers are stored in the DB. Furthermore, the red section "Errors" or buttons regarding form submission will be respectively processed depending, on the occurrence of a DB error or by analyzing if the record is in inserting mode or editing. 
+The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions on a common section showing form fields. Furthermore, all templates are built with a responsive design (look, for example, at the navigation bar) provided by [Bootstrap](https://getbootstrap.com/), a wonderful HTML/CSS/JS web framework for designing amazing Web GUI. You may also note like some UI elements, in both templates, are designed only to be only shown in particular circumstances. For example, the red message "_no customer_" will be shown only when no customers are stored in the DB. Furthermore, the red section "Errors" or buttons regarding form submission will be respectively processed depending, on the occurrence of a DB error or by analyzing if the record is in inserting mode or editing. 
 
 ### Application Design 
 Finally, we provide the **Application Design** for organizing system development. We define the following two **Web MVC Assemblies** for implementing the application : 
-* `CustomersManager` for browsing customers  
+* `` for browsing customers  
 * `CustomerRecord` for customer data manipulation.  
 Because the system is very simple we do not have the need for any **Subsystems Design**  
 
 The implementation details of both assemblies will be exposed in the section below
-
+CustomersManager
 ## System Implementation
+
+The following sections contain the template and MVC source code of `CustomersManager` assembly.
+
+file `templates\customers_manager.html.tpl`   
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customers Manager</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap core CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet"
+          media="screen">
+
+    <!-- Fonts Awesome -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.js"></script>
+    <![endif]-->
+</head>
+<body>
+<nav class="navbar navbar-default">
+    <div class="container">
+        <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar"
+                    aria-expanded="false" aria-controls="navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="#">CRM Simple</a>
+        </div>
+        <div id="navbar" class="navbar-collapse collapse">
+            <ul class="nav navbar-nav">
+                <li><a href="#">Home</a></li>
+                <li class="active"><a href="{GLOBAL:SITEURL}/customers_manager">Customers</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <div class="row">
+        <div class="col col-12">
+            <h1>Customers Manager</h1>
+            <hr>
+            <div class="table-responsive-lg">
+                <table class="table table-hover">
+                    <thead>
+                    <tr>
+                        <th scope="col">Actions</th>
+                        <th scope="col">Customer name</th>
+                        <th scope="col">Email</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <!-- BEGIN CustomersList -->
+                    <tr>
+
+                        <th scope="row">
+                            <a class="btn btn-info" href="customer_record/open/{CustomerID}"><i class="fa fa-edit"></i>&nbsp;Edit</a>
+                            <a class="btn btn-warning" href="mailto:{CustomerEmail}"> <i class="fa fa-address-card-o"></i>&nbsp;Email</a>
+                        </th>
+                        <td>{CustomerName}</td>
+                        <td>{CustomerEmail}</td>
+                    </tr>
+                    <!-- END CustomersList -->
+                    </tbody>
+                    <tfoot>
+                        <!-- BEGIN NoCustomers -->
+                        <tr>
+                            <td colspan="3" class="text-danger text-center">
+                                No customer
+                            </td>
+                        </tr>
+                        <!-- END NoCustomers -->
+                        <tr>
+                            <td colspan="3">
+                                <a class="btn btn-primary" href="customer_record"><i class="fa fa-plus"></i>&nbsp;Add a new customer</a>
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<!-- Include all compiled plugins (below), or include individual files as needed -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/js/bootstrap.min.js"></script>
+</body>
+</html>
+
+```
+
+file `controllers\CustomersManager.php`
+```php
+namespace controllers;
+
+use framework\Controller;
+use framework\Model;
+use framework\View;
+use models\CustomersManager as CustomersManagerModel;
+use views\CustomersManager as CustomersManagerView;
+
+class CustomersManager extends Controller
+{
+    protected $view;
+    protected $model;
+
+    /**
+    * Object constructor.
+    *
+    * @param View $view
+    * @param Model $mode
+    */
+    public function __construct(View $view=null, Model $model=null)
+    {
+        $this->view = empty($view) ? $this->getView() : $view;
+        $this->model = empty($model) ? $this->getModel() : $model;
+        parent::__construct($this->view,$this->model);
+    }
+
+    /**
+    * Autorun method. Put your code here for running it after object creation.
+    * @param mixed|null $parameters Parameters to manage
+    *
+    */
+    protected function autorun($parameters = null)
+    {
+       $customers = $this->model->getCustomers();
+       $this->view->setCustomersBlock($customers);
+    }
+
+    /**
+    * Inizialize the View by loading static design of /customers_manager.html.tpl
+    * managed by views\CustomersManager class
+    *
+    */
+    public function getView()
+    {
+        $view = new CustomersManagerView("/customers_manager");
+        return $view;
+    }
+
+    /**
+    * Inizialize the Model by loading models\CustomersManager class
+    *
+    */
+    public function getModel()
+    {
+        $model = new CustomersManagerModel();
+        return $model;
+    }
+}
+
+```
