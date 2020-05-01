@@ -23,7 +23,9 @@ A generic application user must be able:
 * To add a new customer record to the DB 
 
 ## System Design
+Before developing the system we need to design it. We organize it in the following sections:  
 
+### Database Design
 First of all, we need to define the **Database Design** to store and manage customers. In our system it is very simple, it consists of the single table  `customer` coded below:
 
 ```sql
@@ -59,6 +61,7 @@ COMMIT;
 ``` 
 As you can see in the SQL code above, the `customer` table stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normal forms](https://en.wikipedia.org/wiki/Database_normalization regarding no duplicate tuples), and a Unique index for the email field (** a Non-Functional Requirement**). Note that, when building a database, you should always be compliant with DB design principles.
 
+### GUI Design  
 Due to the simplicity of the system, we made a rapid  "System Analysis" for establishing its  **GUI Design**  capable of covering all previous system requirements. So, we decided to provide two user scenarios, or better two web pages, for the purpose.
 
 * One for providing the customer's list, from which the user should be able to select a customer for editing it's data or,  also, adding a new one.
@@ -74,7 +77,8 @@ In conclusion, we need the following two GUI templates:
 ![](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/CustomerManagerTemplates.png)
 
 The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions of the shared data form fields. Furthermore, all templates are provided with a responsive design (look, for example, at the navigation bar).
- 
+
+### Application Design 
 Finally, we provide the **System Design** to organize the **Implementation** of the system,  by using two Web MVC Assemblies: `CustomersManager` for browsing customers and `CustomerRecord` for customer data manipulation.
 Because the system is very simple we do not have the need for any **Subsystems Design**
 
