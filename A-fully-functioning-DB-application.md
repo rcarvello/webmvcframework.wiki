@@ -81,9 +81,11 @@ In conclusion, the GUI Design may be defined with the following two GUI template
 The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions on a common section showing form fields. Furthermore, all templates are provided with a responsive design (look, for example, at the navigation bar). You may also note like some UI elements, in both templates, are designed only to be only showed in particular circumstances. For example, the red message "_no customer_" will be shown only when no customers are stored in the DB. Furthermore, the red section "Errors" or buttons regarding form submission will be respectively processed depending, on the occurrence of a DB error or by analyzing if the record is in inserting mode or editing. 
 
 ### Application Design 
-Finally, we provide the **Application Design** to organize the **Implementation** of the system,  by using two **Web MVC Assemblies**: 
+Finally, we provide the **Application Design** for organizing system development. We define the following two **Web MVC Assemblies** for implementing the application : 
 * `CustomersManager` for browsing customers  
 * `CustomerRecord` for customer data manipulation.  
+Because the system is very simple we do not have the need for any **Subsystems Design**  
 
-Because the system is very simple we do not have the need for any **Subsystems Design**
+The implementation details of both assemblies will be exposed in the section below
 
+## System Implementation
