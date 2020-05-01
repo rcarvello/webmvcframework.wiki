@@ -80,8 +80,7 @@ The first template, on the left, is used for implementing the browsing, the seco
 
 ### Application Design 
 Finally, we provide the **Application Design** to organize the **Implementation** of the system,  by using two **Web MVC Assemblies**: 
-* `CustomersManager` for browsing customers
- and 
+* `CustomersManager` for browsing customers  
 * `CustomerRecord` for customer data manipulation.  
 
 Because the system is very simple we do not have the need for any **Subsystems Design**
