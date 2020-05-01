@@ -79,6 +79,10 @@ In conclusion, we need the following two GUI templates:
 The first template, on the left, is used for implementing the browsing, the second, on the right, for the customer's record. In the last one, both the insert and editing functions are implemented as extensions of the shared data form fields. Furthermore, all templates are provided with a responsive design (look, for example, at the navigation bar).
 
 ### Application Design 
-Finally, we provide the **System Design** to organize the **Implementation** of the system,  by using two Web MVC Assemblies: `CustomersManager` for browsing customers and `CustomerRecord` for customer data manipulation.
+Finally, we provide the **Application Design** to organize the **Implementation** of the system,  by using two **Web MVC Assemblies**: 
+* `CustomersManager` for browsing customers
+ and 
+* `CustomerRecord` for customer data manipulation.  
+
 Because the system is very simple we do not have the need for any **Subsystems Design**
 
