@@ -252,7 +252,7 @@ class CustomersManager extends Controller
 }
 
 ```
-The controller just initializes View and Model. Then retrieve customers data from DB managed by them Model and provide the View with them for processing   
+The controller just initializes View and Model. Then retrieve customers' data (from Model)  to be processed by the View.  
 
 file `models\CustomersManager.php`   
 
@@ -353,3 +353,5 @@ class CustomersManager extends View
     }
 }
 ```
+
+The View renders the customer list by [processing the template Block](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks#repetitions-andor-dynamic-valorizations-of-the-content) `CustomersList`. If no data are retrieved from Model it shows an information text. To perform this action it uses the [block hiding](https://github.com/rcarvello/webmvcframework/wiki/Hiding-and-replacing-the-content-of-a-block#hiding-and-replacing-the-content-of-a-block) features 
