@@ -359,7 +359,8 @@ class CustomersManager extends View
 The View renders the customer list by [processing the template Block](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks#repetitions-andor-dynamic-valorizations-of-the-content) `CustomersList`. If no data are retrieved from Model it shows an information text. To perform this action it uses the [block hiding](https://github.com/rcarvello/webmvcframework/wiki/Hiding-and-replacing-the-content-of-a-block#hiding-and-replacing-the-content-of-a-block) feature  
 
 ### CustomerRecord
-
+In the next sections, we show you the codes about the Customer record management for editing or inserting data.
+Main news regarding Model and the auto-generated DataBase Bean class from the MySQL Table we can obtain through the utility we previously discussed here
 file `templates\customer_record.html.tpl`
 
 ```html
