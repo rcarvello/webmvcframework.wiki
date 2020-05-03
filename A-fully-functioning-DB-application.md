@@ -1212,3 +1212,7 @@ class CustomerRecord extends View
 }
 
 ```
+
+The View initializes the GUI elements depending on the Model (and by its status) it receives. Look at the `initFormFields` method. So behaviors of all GUI elements are depending on inserting or updating mode, which is strictly related to the database bean status. The status can be expressed with the following roles: 
+* inserting mode = when no record is selected by the given bean
+* updating mode = an existing record is selected by the given bean
