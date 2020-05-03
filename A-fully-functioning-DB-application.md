@@ -5,7 +5,7 @@ The purpose of this example is to provide a simple but fully functioning custome
 * Controller
 * Model
 * View
-* Templates
+* Template
 * Placeholders and Blocks
 * OOP
 * MVC Assembly
