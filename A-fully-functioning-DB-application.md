@@ -1218,7 +1218,7 @@ The View initializes the GUI elements depending on the Model (and by its status)
 * updating mode = an existing record is selected by the received bean
 
 ## Conclusion
-The example we just discussed is a simple demonstration for the basic features of Web MVC framework and its ORM engine for easily building and database application.
+The example we just discussed is a simple demonstration for the basic features of the Web MVC framework and its ORM engine for easily building of database applications.
 In the next pages of the current wiki, we expose you how to improve this basic example with advanced functionalities  like:
 * Internationalization
 * Hierarchical MVC (HMVC) for content decompositions ad reuse
