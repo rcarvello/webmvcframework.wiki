@@ -1126,6 +1126,89 @@ class CustomerRecord extends Controller
     }
 }
 ```
-Controllers, depending on form submission, is able to performs the right action on database. It intereacts with the View below by passing it the model (look at `autorun` method). Also note the default behavior for controller is to show the record in Inserting Mode
+The controller, depending on form submission, is able to perform the right action on the database by using the Model, which is the customer database bean. It interacts with the View below by passing it the model (look at `autorun` method). Also, note the default behavior for the controller is to show the record in Inserting Mode. For handling record update it provides the `open` method. Thi method just selects the given customer record and performs a redirection if the customer is not found in the table, then it executes the `autorun` method.
 
 file 'views\CustomerRecord.php'
+
+```php
+namespace views;
+
+use framework\View;
+
+class CustomerRecord extends View
+{
+
+    /**
+    * Object constructor.
+    *
+    * @param string|null $tplName The html template containing the static design.
+    */
+    public function __construct($tplName = null)
+    {
+        if (empty($tplName))
+            $tplName = "/customer_record";
+        parent::__construct($tplName);
+    }
+
+    public function initFormFields(\models\CustomerRecord $model){
+        $name = isset($_POST["name"]) ? $_POST["name"] : $model->getName();
+        $email = isset($_POST["email"]) ? $_POST["email"] : $model->getEmail();
+        $nationality = isset($_POST["nationality"]) ? $_POST["nationality"] : $model->getNationality();
+        $assurance = isset($_POST["assurance"]) ? $_POST["assurance"] : $model->getAssurance();
+        $customer_id = isset($_POST["customer_id"]) ? $_POST["customer_id"] : $model->getCustomerId();
+
+        $this->setVar("name", $name);
+        $this->setVar("email", $email);
+        $this->initCustomerNationalities($model->getCustomerNationalitiesList(),$nationality);
+        $this->initCustomerAssurances($model->getCustomerAssurancesList(),$assurance);
+        $this->setVar("customer_id", $customer_id);
+
+        if (empty($model->getCustomerId())) {
+            $this->setVar("Operation", "New Customer");
+            $this->hide("EditMode");
+        } else {
+            $this->setVar("Operation", "Edit Customer");
+            $this->hide("AddMode");
+
+        }
+
+        if (!$model->isSqlError()){
+            $this->hide("DBError");
+        } else {
+            $this->setVar("Errors", $model->lastSqlError());
+
+        }
+    }
+
+    private function initCustomerNationalities($nationalities,$checkedItem = ""){
+        $this->openBlock("NationalitiesCheckboxes");
+        foreach ($nationalities  as $nationality) {
+            $this->setVar("nationality", $nationality[0]);
+            if ($checkedItem == $nationality[0]) {
+                $this->setVar("is_checked", "checked");
+            } else {
+                $this->setVar("is_checked", "");
+            }
+            $this->setVar("nationality_text", $nationality[1]);
+            $this->parseCurrentBlock();
+        }
+        $this->setBlock();
+    }
+
+    private function initCustomerAssurances($assurances, $selectedIdem = ""){
+        $this->openBlock("AssuranceOptions");
+        foreach ($assurances  as $assurance) {
+            $this->setVar("assurance", $assurance[0]);
+            if ($selectedIdem == $assurance[0]) {
+                $this->setVar("is_selected", "selected");
+            } else {
+                $this->setVar("is_selected", "");
+            }
+            $this->setVar("assurance_text", $assurance[1]);
+            $this->parseCurrentBlock();
+        }
+        $this->setBlock();
+    }
+}
+
+```
