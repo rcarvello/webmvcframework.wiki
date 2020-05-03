@@ -82,7 +82,7 @@ The first template, on the left, is used for implementing the browsing, the seco
 
 ### Application Design 
 Finally, we provide the **Application Design** for organizing system development. We define the following two **Web MVC Assemblies** for implementing the application : 
-* `` for browsing customers  
+* `CustomersManager` for browsing customers  
 * `CustomerRecord` for customer data manipulation.  
 Because the system is very simple we do not have the need for any **Subsystems Design**  
 
@@ -90,7 +90,7 @@ Because the system is very simple we do not have the need for any **Subsystems D
 The implementation details of both assemblies will be exposed in the section below
 
 ### CustomersManager
-The following sections contain the template and MVC source code of `CustomersManager` assembly.
+The following sections contain the template and MVC source code of the `CustomersManager` assembly.
 
 file `templates\customers_manager.html.tpl`   
 ```html
