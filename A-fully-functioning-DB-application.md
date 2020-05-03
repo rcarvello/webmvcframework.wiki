@@ -59,7 +59,7 @@ ALTER TABLE `customer`
   MODIFY `customer_id` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;
 ``` 
-As you can see in the SQL code above, the `customer` table stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normalization](https://en.wikipedia.org/wiki/Database_normalization regarding no duplicate tuples) regarding no duplicate tuples, and a Unique index for the email field (** a Non-Functional Requirement**). Note that, when building a database, you should always be compliant with DB design principles.
+As you can see in the SQL code above, the `customer` table stores the name, email, nationality, and assurance level (listed in system requirements). It also defines an incremental primary key, required by [DB normalization](https://en.wikipedia.org/wiki/Database_normalization) regarding no duplicate tuples, and a Unique index for the email field (** a Non-Functional Requirement**). Note that, when building a database, you should always be compliant with DB design principles.
 
 ### GUI Design  
 Due to the simplicity of the system, we made a rapid  "System Analysis" for establishing its  **GUI Design**  capable of covering all previous system requirements. So, we decided to provide two user scenarios, or better two web pages, for the purpose.
