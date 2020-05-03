@@ -1214,5 +1214,13 @@ class CustomerRecord extends View
 ```
 
 The View initializes the GUI elements depending on the Model (and by its status) it receives. Look at the `initFormFields` method. So behaviors of all GUI elements are depending on inserting or updating mode, which is strictly related to the database bean status. The status can be expressed with the following roles: 
-* inserting mode = when no record is selected by the given bean
-* updating mode = an existing record is selected by the given bean
+* inserting mode = when no record is selected by the received bean 
+* updating mode = an existing record is selected by the received bean
+
+## Conclusion
+The example we just discussed is a simple demonstration for the basic features of Web MVC framework and its ORM engine for easily building and database application.
+In the next pages of the current wiki, we expose you how to improve this basic example with advanced functionalities  like:
+* Internationalization
+* Hierarchical MVC (HMVC) for content decompositions ad reuse
+* Authentication and role-based access management
+* Component-Based development
