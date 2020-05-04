@@ -1044,14 +1044,14 @@ class CustomerRecord extends Controller
     /**
      * Manage open action of a customer record
      *
-     * @param $customerID
+     * @param int $customerID The customer id you need to select
      * @throws \framework\exceptions\NotInitializedViewException
      */
     public function open($customerID)
     {
 
-        $this->model->select($customerID);
-        if (empty($this->model->getCustomerId()))
+        $currentRecord = $this->model->select($customerID);
+        if (!$currentRecord)
             $this->closeAndRedirect();
         $this->autorun();
         $this->render();
