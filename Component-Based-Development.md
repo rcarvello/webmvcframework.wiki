@@ -21,4 +21,4 @@ operations regarding select, insert, delete and update operations.  The framewor
 There also two more advantages of using WebMC components:
 1. The first is because each  WebMVC component is designed like an MVC Assembly. In fact, it assembles a Controller, Model, View, and a Template. So a developer can easily customize its GUI  just by updating its Template according to the needs of the application. The component internal logic will remain fully reusable without the need for any source code modifications.
 
-2. It's very easy to use and to aggregate many components into a parent controller for building complex application pages regarding the database management.
+2. Because components are designed like MVC assemblies, developers can also use and aggregate many of them into one parent controller for the purpose of building a complex application page regarding database management. In the provided examples you will find a typical DB application implemented in  `controllers\examples\db\PartListManager` that uses differents components each other assembled.
