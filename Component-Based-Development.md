@@ -12,4 +12,13 @@ A widely used definition is due to UML:
 </p>
 
 A component may be replaced by another if and only if their provided and required interfaces are identical. This idea is the underpinning for the plug-and-play capability of component-based systems and promotes software reuse.  
-For recurring problems occurring during the implementation of data-intensive applications, WebMVC provides software components that can be reused to easy software development. In WebMVC, a component is just like a ready to use MVC unit, that exhibits a recurring behavioral pattern, whose reuse reduces the development effort. The next pages show how to use the components provided by the framework.
+For recurring problems occurring during the implementation of data-intensive applications, WebMVC provides software components that can be reused to easy software development. 
+Framework’s components, in fact, realize common **Aspects** that can occur, in a similar way, into different
+web applications. Many of these aspects are regarding the database, for example, data listing, data listing with
+sorting, data listing with filtering, data listing with pagination, record management with common table’s
+operations regarding select, insert, delete and update operations.  The framework offers a set of pre-built components for implementing the necessary server logic for these common database management aspects. 
+
+There also two more advantages of using WebMC components:
+1. The first is because each  WebMVC component is designed like an MVC Assembly. In fact, it assembles a Controller, Model, View, and a Template. So a developer can easily customize its GUI  just by updating its Template according to the needs of the application. The component internal logic will remain fully reusable without the need for any source code modifications.
+
+2. It's very easy to use and to aggregate many components into a parent controller for building complex application pages regarding the database management.
