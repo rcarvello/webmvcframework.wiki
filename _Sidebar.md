@@ -26,7 +26,7 @@
    3. [Content Based decomposition and HMVC](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
    4. [Decomposition by localization](https://github.com/rcarvello/webmvcframework/wiki/Decomposition-by-Internationalization--and-Localization)
    5. [Skills and technologies decomposition](https://github.com/rcarvello/webmvcframework/wiki/Skills-and-technologies-decomposition)
-   6. [Component Based Development](#)
+   6. [Component Based Development](https://github.com/rcarvello/webmvcframework/wiki/Component-based-development)
    7. [Business Objects](#)
 8. [Content observing](#)
 ## Securing WebMVC
