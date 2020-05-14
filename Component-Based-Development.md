@@ -7,3 +7,9 @@ In [Sommerville](https://en.wikipedia.org/wiki/Ian_Sommerville_(software_enginee
 A widely used definition is due to UML:  
 
 > “A modular part of a system, that encapsulates its content and whose manifestation is replaceable within its environment. A component defines its behavior in terms of provided and required interfaces".
+<p align="center">
+<img src="https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/umlcomponent.png">
+</p>
+
+A component may be replaced by another if and only if their provided and required interfaces are identical. This idea is the underpinning for the plug-and-play capability of component-based systems and promotes software reuse.  
+For recurring problems occurring during the implementation of data-intensive applications, WebMVC provides software components that can be reused to easy software development. In WebMVC, a component is just like a ready to use MVC unit, that exhibits a recurring behavioral pattern, whose reuse reduces the development effort. The next pages show how to use the components provided by the framework.
