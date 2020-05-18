@@ -22,8 +22,11 @@ web applications. Many of these aspects are regarding the database, for example,
 sorting, data listing with filtering, data listing with pagination, record management with common table’s
 operations regarding select, insert, delete and update operations.  The framework offers a set of pre-built components for implementing the necessary server logic for these common database management aspects.   
 
-You must keep in mind that, unlike a canonical component that implements a generic reusable behavior, a component designed for the web must possibly also consider the graphic layout that it will have to expose in the GUI. For this reason, WebMCV components are equipped with specific functions to manage this need, and there are two major advantages to use WebMC components:
+You must keep in mind that, unlike a canonical component that implements a generic and reusable behavior, a component designed for the web must possibly also consider the graphic layout that it will have to expose on the GUI. For this reason, WebMCV components are equipped with specific functions to manage this need, and there are two major advantages for using them:
 
 1. The first is because each  WebMVC component is designed like an MVC Assembly. In fact, it assembles a Controller, Model, View, and a Template. So a developer can easily customize its GUI  just by updating its Template according to the needs of the application. The component internal logic will remain fully reusable without the need for any source code modifications.
 
-2. Because components are designed like MVC assemblies, developers can also use and aggregate many of them into one parent controller for the purpose of building a complex application page regarding database management. In the provided examples you will find a typical DB application implemented [here](https://www.webmvcframework.com/examples/db/part_list_manager) (`controllers\examples\db\PartListManager`) that uses differents components each other assembled.
+2. Because components are designed like MVC assemblies, developers can also use and aggregate many of them into one parent controller for the purpose of building a complex application page regarding database management. In the provided examples you will find a typical DB application implemented [here](https://www.webmvcframework.com/examples/db/part_list_manager) (`controllers\examples\db\PartListManager`) that uses different components assembled into one root Controller.
+
+## Conclusion
+Now you learned about the roles and goals of the components, in the next pages you will find a detailed description for all WebMVC components
