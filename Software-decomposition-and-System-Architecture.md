@@ -200,7 +200,7 @@ For example, a "Manager" would be a business object where its attributes can be 
 
 <tr>
     <td><b>CBD</b></td>
-    <td>Building system recurring aspects assembling <b>reusable components</b></td>
+    <td>Building system recurring aspects by assembling <b>reusable components</b></td>
 </tr>
 
 <tr>
