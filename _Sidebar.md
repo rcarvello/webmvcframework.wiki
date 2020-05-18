@@ -38,8 +38,8 @@
    5. [Encryption](#)
    6. [Securing your application files](#)
 ## Components
-10. [Using components](#)
-    1. [DataRepeater](#)
+10. [Using components](https://github.com/rcarvello/webmvcframework/wiki/Using-Component)
+    1. [DataRepeater](https://github.com/rcarvello/webmvcframework/wiki/DataRepeater)
     2. [Sorter](#)
     3. [Paginator](#)
     4. [Searcher](#)
