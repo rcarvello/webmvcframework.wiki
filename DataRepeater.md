@@ -245,11 +245,11 @@ class SimpleDataRepeater extends Controller
 }
 ```
 
-In the above code, you will find the following methods. Each one uses different data source and initialization mode for the DataRepeater component
+In the above code, you will find the following methods. Each one uses different data source and initialization mode for the DataRepeater component:
 
-* useArray(); 
-* useDB();
-* manualSetupArray();
-* manualSetupDB();
+* `useArray()` 
+* `useDB()`
+* `manualSetupArray()`
+* `manualSetupDB()`
 
 Please read code comments and implementations for technical details about using DataRepeater. Let only one of them be uncommented inside the `autorun` method for showing it's output.
