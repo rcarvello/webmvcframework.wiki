@@ -77,7 +77,7 @@ class SimpleDataRepeater extends View
     
 }
 ```
-Below we show the `models\SimpleDataRepetaer.php` in which we coded two methods `getPartsFromArray()`  and `getPartsFromDB()` providing respectively data from array and DB. You will find the DDL of the table `part` [here](https://github.com/rcarvello/webmvcframework/blob/master/sql/mrp.sql) (lines from 171 to 198)
+Below we show the `models\SimpleDataRepetaer.php` in which we coded two methods `getPartsFromArray()`  and `getPartsFromDB()` (read code comments) providing respectively data from array and DB. You will find the DDL of the table `part` [here](https://github.com/rcarvello/webmvcframework/blob/master/sql/mrp.sql) (lines from 171 to 198)
 
 ```php
 <?php
