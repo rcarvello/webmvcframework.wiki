@@ -22,7 +22,7 @@ web applications. Many of these aspects are regarding the database, for example,
 sorting, data listing with filtering, data listing with pagination, record management with common table’s
 operations regarding select, insert, delete and update operations.  The framework offers a set of pre-built components for implementing the necessary server logic for these common database management aspects.   
 
-You must keep in mind that, unlike a canonical component that implements a generic and reusable behavior, a component designed for the web must possibly also consider the graphic layout that it will have to expose on the GUI. For this reason, WebMCV components are equipped with specific functions to manage this need, and there are two major advantages for using them:
+You must keep in mind that, unlike a canonical component that implements a reusable behavior, a component designed for the web must possibly also consider the graphic layout that it will have to expose on the GUI. For this reason, WebMCV components are equipped with specific functions to manage this need, and there are two major advantages for using them:
 
 1. The first is because each  WebMVC component is designed like an MVC Assembly. In fact, it assembles a Controller, Model, View, and a Template. So a developer can easily customize its GUI  just by updating its Template according to the needs of the application. The component internal logic will remain fully reusable without the need for any source code modifications.
 
