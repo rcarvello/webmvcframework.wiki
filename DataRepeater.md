@@ -53,6 +53,74 @@ First of all the code for `templates\simple_data_repeater.html.tpl` where a Bloc
 </div>
 </html>
 ```
+Here the simple `views\SimpleDataRepetaer.php`
+```php
+<?php
+namespace views;
+
+use framework\View;
+
+class SimpleDataRepeater extends View
+{
+
+    /**
+    * Object constructor.
+    *
+    * @param string|null $tplName The html template containing the static design.
+    */
+    public function __construct($tplName = null)
+    {
+        if (empty($tplName))
+            $tplName = "/simple_data_repeater";
+        parent::__construct($tplName);
+    }
+    
+}
+```
+Below we show the `models\SimpleDataRepetaer.php` in which we coded two methods `getPartsFromArray()`  and `getPartsFromDB()` providing respectively data from array and DB. You will find the DDL of the table `part` [here](https://github.com/rcarvello/webmvcframework/blob/master/sql/mrp.sql) (lines from 171 to 198)
+
+```php
+<?php
+
+namespace models;
+
+use framework\Model;
+
+class SimpleDataRepeater extends Model
+{
+
+    public function getPartsFromArray()
+    {
+
+        $users = array(
+            array('part_code' => '1', 'description' => 'description 1'),
+            array('part_code' => '2', 'description' => 'description 2'),
+            array('part_code' => '3', 'description' => 'description 3'),
+
+        );
+        return $users;
+    }
+
+    /**
+     * Provides parts from table part
+     *
+     * @return \mysqli_result
+     * @note  resultset must be in a proper keys and number of columns
+     * required by the Block which is used by the Datarepeater
+     * component.
+     */
+    public function getPartsFromDB()
+    {
+       $this->sql = "SELECT part_code,description FROM part";
+       $this->updateResultSet();
+    }
+
+}
+```
+
+
+
+
 
 
 
