@@ -118,17 +118,138 @@ class SimpleDataRepeater extends Model
 }
 ```
 
+Finally the code for `controllers\SimpleDataRepeater`
+```php
+<?php
+
+namespace controllers;
+
+use framework\components\DataRepeater;
+use framework\Controller;
+use framework\Model;
+use framework\View;
+use models\SimpleDataRepeater as SimpleDataRepeaterModel;
+use views\SimpleDataRepeater as SimpleDataRepeaterView;
+
+class SimpleDataRepeater extends Controller
+{
+    protected $view;
+    protected $model;
+
+    /**
+     * SimpleDataRepeater constructor.
+     *
+     * @param View|null $view
+     * @param Model|null $model
+     * @throws \framework\exceptions\TemplateNotFoundException
+     */
+    public function __construct(View $view=null, Model $model=null)
+    {
+        $this->view = empty($view) ? $this->getView() : $view;
+        $this->model = empty($model) ? $this->getModel() : $model;
+        parent::__construct($this->view,$this->model);
+    }
+
+    /**
+    * Autorun method. Put your code here for running it after object creation.
+    * @param mixed|null $parameters Parameters to manage
+    *
+    */
+    protected function autorun($parameters = null)
+    {
+        $this->useArray();
+        // $this->useDB();
+        // $this->manualSetupArray();
+        // $this->manualSetupDB();
+    }
+
+    /**
+     * DataReapeter smart initialization and usage with array values
+     *
+     * @throws \ReflectionException
+     * @throws \framework\exceptions\NotInitializedViewException
+     * @throws \framework\exceptions\TemplateNotFoundException
+     * @throws \framework\exceptions\VariableNotFoundException
+     */
+    public function useArray(){
+        $parts = $this->model->getPartsFromArray();
+        $repeater = new DataRepeater($this->view,null,"Parts",$parts);
+        $this->bindComponent($repeater);
+    }
+
+
+    /**
+     * DataReapeter smart initialization and usage with DB values
+     *
+     * @throws \ReflectionException
+     * @throws \framework\exceptions\NotInitializedViewException
+     * @throws \framework\exceptions\TemplateNotFoundException
+     * @throws \framework\exceptions\VariableNotFoundException
+     */
+    public function useDB() {
+        $this->model->getPartsFromDB();
+        $repeater = new DataRepeater($this->view,$this->model,"Parts",null);
+        $this->bindComponent($repeater);
+    }
+
+
+    /**
+     *  DataReapeter manual initialization and usage with array values
+     */
+    public function manualSetupArray(){
+        $parts = $this->model->getPartsFromArray();
+        $repeater = new DataRepeater();
+        $repeater->setView($this->view);
+        $repeater->setContentToBlock("Parts");
+
+        $repeater->setValuesFromArray($parts);
+        $repeater->render();
+    }
+
+    /**
+     *  DataReapeter manual initialization and usage with DB values
+     */
+    public function manualSetupDB(){
+        $this->model->getPartsFromDB();
+        $repeater = new DataRepeater();
+        $repeater->setView($this->view);
+        $repeater->setModel($this->model);
+        $repeater->setContentToBlock("Parts");
+
+        $repeater->setValuesFromModel();
+        $repeater->render();
+    }
 
 
 
+    /**
+    * Initialize the View by loading static design of /simple_data_repeater.html.tpl
+    * managed by views\SimpleDataRepeater class
+    *
+    */
+    public function getView()
+    {
+        $view = new SimpleDataRepeaterView("/simple_data_repeater");
+        return $view;
+    }
 
+    /**
+    * Initialize the Model by loading models\SimpleDataRepeater class
+    *
+    */
+    public function getModel()
+    {
+        $model = new SimpleDataRepeaterModel();
+        return $model;
+    }
+}
+```
 
+In the above code, you will find the following methods. Each one uses different data source and initialization mode for the DataRepeater component
 
+* useArray(); 
+* useDB();
+* manualSetupArray();
+* manualSetupDB();
 
-
-
-Given that DataRepeater is a component that populates variables of a template block with data coming from data soyrces:
-
-
-     	
-where the controller UserListDataRepeater shown in example 7.1.a uses the component DataRepeater to populate a block and inheritance to extend the controller UserList. The constructor of DataRepeater takes as parameters: a view, a model, the name of the template block to manipulate, and a reference to an array.  Apparently, the MVC unit UserListDataRepeater seems more complicated than UserList because it has 6 components instead of 4. However, the inheritance can be avoided, if you wish, completing the definition of example 7.1.a with the methods of the controller UserList, and then removing it from the MVC unit. Furthermore, the definition of views\UserList is somewhat simplified, as shown in the example 7.1.b; this simplification becomes more evident when we have to substitute many placeholders in a template.
+Please read code comments and implementations for technical details about using DataRepeater
