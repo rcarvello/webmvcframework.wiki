@@ -29,4 +29,4 @@ You must keep in mind that, unlike a canonical component that implements a reusa
 2. Because components are designed like MVC assemblies, developers can also use and aggregate many of them into one parent controller for the purpose of building a complex application page regarding database management. In the provided examples you will find a typical DB application implemented [here](https://www.webmvcframework.com/examples/db/part_list_manager) (`controllers\examples\db\PartListManager`) that uses different components assembled into one root Controller.
 
 ## Conclusion
-Now you learned about the roles and goals of the components, in the next pages you will find a detailed description for all WebMVC components
+Now you learned about the roles and goals of the components, in the [this section](https://github.com/rcarvello/webmvcframework/wiki/Using-Components) you will find a detailed description for all WebMVC components
