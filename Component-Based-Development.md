@@ -18,7 +18,8 @@ web applications. Many of these aspects are regarding the database, for example,
 sorting, data listing with filtering, data listing with pagination, record management with common table’s
 operations regarding select, insert, delete and update operations.  The framework offers a set of pre-built components for implementing the necessary server logic for these common database management aspects. 
 
-There also two more advantages of using WebMC components:
+## WebMVC Components advantages
+There are two major advantages to use WebMC components are the following::
 1. The first is because each  WebMVC component is designed like an MVC Assembly. In fact, it assembles a Controller, Model, View, and a Template. So a developer can easily customize its GUI  just by updating its Template according to the needs of the application. The component internal logic will remain fully reusable without the need for any source code modifications.
 
 2. Because components are designed like MVC assemblies, developers can also use and aggregate many of them into one parent controller for the purpose of building a complex application page regarding database management. In the provided examples you will find a typical DB application implemented in  `controllers\examples\db\PartListManager` that uses differents components each other assembled.
