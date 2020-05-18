@@ -252,4 +252,4 @@ In the above code, you will find the following methods. Each one uses different 
 * manualSetupArray();
 * manualSetupDB();
 
-Please read code comments and implementations for technical details about using DataRepeater
+Please read code comments and implementations for technical details about using DataRepeater. Let only one of them be uncommented inside the `autorun` method for showing it's output.
