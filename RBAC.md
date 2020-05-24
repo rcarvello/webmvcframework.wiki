@@ -1,15 +1,15 @@
 WebMVC uses a security model known as _**RBAC**_, "_Role Based Access Control_".  
 RBAC establishes that:
 
-  a) Each system user must be authenticated, identified and assigned to an application role (i.e. admin, user, power user and so on).  
-  b) Afterward, a user,  after logging in, can access only to web pages that were designed to be having a restricted access only to its own role.   
-c) Roles can (or not) restrict user access to web pages. They can also restrict database record operations,  like INSERT, UPDATE or DELETE.
+  a) Every user must be authenticated, identified, and assigned to an application role (i.e. admin, user, power user, and so on).  
+  b) Afterward, a user,  after logging in, can access only to web pages that were designed to be having restricted access only to its own role.   
+c) Roles can (or not) restrict user access to web pages. They can also restrict database record operations,  like INSERT, UPDATE, or DELETE.
 
 WebMVC, let you implementing  a),b) and, c) by providing you services for:
 
 1) Defining the database tables in which to store: users, credentials, roles, and assignment of a role to users
 2) Implementing a login mechanism for authenticating and identifying users.
-3) Implementing a mechanism to establish that the access for execution of a given MVC assemblies is allowed only to an authenticated user and/or who has the appropriate role.
+3) Implementing a mechanism to establish that the access for execution of given MVC assemblies is allowed only to an authenticated user and/or who has the appropriate role.
 4) Limiting database record operations depending on user role
 
 ## Database tables for storing users, credentials, roles, and assignment of a role to users.
