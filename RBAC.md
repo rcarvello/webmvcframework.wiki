@@ -9,7 +9,7 @@ WebMVC, let you implementing  a),b) and, c) by providing you services for:
 
 1) Defining the database tables in which to store: users, credentials, roles, and assignment of a role to users
 2) Implementing a login mechanism for authenticating and identifying users.
-3) Implementing a mechanism to establish that the access for execution of a given controller is allowed only to an authenticated user and/or who has the appropriate role.
+3) Implementing a mechanism to establish that the access for execution of a given MVC assemblies is allowed only to an authenticated user and/or who has the appropriate role.
 4) Limiting database record operations depending on user role
 
 ## Database tables for storing users, credentials, roles, and assignment of a role to users.
