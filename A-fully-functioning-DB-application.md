@@ -1,6 +1,6 @@
 ## Introduction
 
-The purpose of this example is to provide a simple but fully functioning customer management application, and also to exposing all basic concepts of WebMC Framework we discussed until now:
+The purpose of this example is to provide a simple but fully functioning customer management application, and also for exposing all basic concepts of WebMC Framework we discussed right now:
 
 * Controller
 * Model
@@ -13,10 +13,10 @@ The purpose of this example is to provide a simple but fully functioning custome
 
 ## System Requirements  
 
-Requirements of our system are the following:  
+First of all, we need to define the system requirements, they are the following:  
 CRM User must be able:  
 
-* To store, manage, and retrieve information about customers. The information must be about the name, email, nationality (Italian or guest), and assurance level (low, middle or high) of any given customer; 
+* To store, manage, and retrieve information about customers. The information must be about the name, email, nationality (Italian or guest), and assurance level (low, middle, or high) of any given customer; 
 * To browse customers list
 * To select a customer from the list for showing, editing its data or, eventually, delete its record from the DB
 * To select a customer from the list for rapidly sending a mail
