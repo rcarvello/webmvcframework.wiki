@@ -3,7 +3,7 @@ To follow this tutorial, you will need:
 
 One Debian 10 server with Apache installed 
 
-### Step 1 — Enabling mod_rewrite
+### Step 1 - Enabling mod_rewrite
 First we need to activate mod_rewrite. It’s already installed, but it’s disabled on a default Apache installation. 
 Use the a2enmod command to enable the module:
 
@@ -15,7 +15,7 @@ This will activate the module or alert you that the module is already enabled. T
  
 mod_rewrite is now fully enabled. 
 
-Step 2 — Configure Apache2 Virtual Host
+### Step 2 - Configure Apache2 Virtual Host
 Before you start using mod_rewrite you’ll need to set up and secure a few more settings.
 
 By default, Apache prohibits using rewrite (with is configured by the framework into .htaccess file) so first, you need to allow changes to the site configuration. Open the default Apache configuration file using nano or your favorite text editor:
