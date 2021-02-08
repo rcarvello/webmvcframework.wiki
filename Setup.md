@@ -68,7 +68,7 @@ define("DEFAULT_LOGIN_PAGE", "common/login");
 define ("MYSQL_MODE_FULL_GROUP_BY",false);
 ```
 
-Finally, make sure you set it properly Apache configuration for enabling mod_rewrite. Look here for details
+Finally, make sure you set it properly Apache configuration for enabling mod_rewrite. Look [here](https://github.com/rcarvello/webmvcframework/wiki/Configuring-apache-mod-rewrite) for details
 
 ## Whats next
 In the next section, we show you how to configure some [advanced option](https://github.com/rcarvello/webmvcframework/wiki/Advanced-configuration). Alternatively, you can start understanding [how WebMVC works](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC).
