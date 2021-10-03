@@ -2,7 +2,7 @@
 We can extend the idea of dynamic substitution of a placeholder with some value to the case where we have to handle a block of content and we need to perform some actions on it. For this purpose, WebMVC uses the concept of **Block**.
 
 ## Handling blocks by using Template, View, and Controller
-A Block is nothing more than a piece of code (typically HTML but it can be also Javascript or CSS) delimited by two comments that mark its endpoints. A content inside a block is usually subject to an action in order to generate a dynamic page in the browser. The management of blocks is a useful feature of WebMVC for computing dynamic actions like:   
+A Block is nothing more than a piece of code (typically HTML but it can be also Javascript or CSS inside the HTML) delimited by two comments for marking its beginning and ending limit. The content inside a block is usually subject to an action in order to generate a dynamic page in the browser. The block management is a useful feature of WebMVC for computing dynamic actions like:   
 
 * [Content repetition and/or valorization](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks#repetitions-andor-dynamic-valorizations-of-the-content)
 * [Content replacement and hiding](https://github.com/rcarvello/webmvcframework/wiki/Hiding-and-replacing-the-content-of-a-block)
