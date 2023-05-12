@@ -66,6 +66,14 @@ define("DEFAULT_LOGIN_PAGE", "common/login");
  *  to OFF.
  */
 define ("MYSQL_MODE_FULL_GROUP_BY",false);
+
+.......
+
+
+/**
+ * Defines a constant for a temporary folder
+ */
+define("APP_TEMP_PATH", "D:\\gitmvc\\temp");
 ```
 
 Finally, make sure you set it properly Apache configuration for enabling mod_rewrite. Look [here](https://github.com/rcarvello/webmvcframework/wiki/Configuring-apache-mod-rewrite) for details
