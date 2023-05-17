@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to the **webmvcframework** wiki.   
+Welcome to the **webmvcframework** [WIKI](https://github.com/rcarvello/webmvcframework/wiki).   
 The package webmvcframework, with the acronym of **WebMVC**, is a powerful object-oriented PHP framework, suitable as a web design and development tool.   
 You can use WebMVC to effectively create small and medium-sized web projects regarding data-intensive web applications, sites, mobile web apps and web APIs.
 
