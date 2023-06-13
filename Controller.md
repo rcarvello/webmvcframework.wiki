@@ -84,7 +84,7 @@ class HelloWorld extends Controller
 ```
 Now type the following address:   
 
-`http://localhost/hello_world/say_hello_message/Mark` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/Mark)   
+`http://localhost/hello_world/say_hello_message/Mark` [(Click to run)](https://www.webmvcframework.com/webmvc/hello_world/say_hello_message/Mark)   
 
 The output will be   
  
@@ -92,7 +92,7 @@ The output will be
 
 Also type:     
  
-`http://localhost/hello_world/say_hello_message/John` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello_message/John)   
+`http://localhost/hello_world/say_hello_message/John` [(Click to run)](https://www.webmvcframework.com/webmvc/hello_world/say_hello_message/John)   
   
 The output now will be:   
   
