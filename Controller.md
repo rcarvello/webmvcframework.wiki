@@ -27,7 +27,7 @@ The figure below shows you the path for **HelloWorld.php**. Note that **you must
 
 At this point, the only thing you have to understand is how to instantiate the `HelloWorld` Controller and execute its `sayHello` method. Just open your favorite web browser and type the following URL address:     
 
-`http://localhost/hello_world/say_hello` [(Click to run)](https://www.webmvcframework.com/hello_world/say_hello)   
+`http://localhost/hello_world/say_hello` [(Click to run)](https://www.webmvcframework.com/webmvc/hello_world/say_hello)   
   
 You should see:  
 
