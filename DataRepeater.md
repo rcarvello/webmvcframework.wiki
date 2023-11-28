@@ -264,4 +264,7 @@ In the above code, you will find the following methods. Each one uses different 
 
 * `manualSetupDB()`: It manually renders model data into the Block labeled Parts by manually setting the DataRepeater Instance. 
 
-Please read the code comments and implementations for technical details regarding the methods above. Let only one of them be uncommented inside the `autorun` method for showing its output when running `SimpleDataRepeater`.
+Please read the code comments and implementations for technical details regarding the methods above. 
+Let only one of them be uncommented inside the `autorun` method for showing its output when running `SimpleDataRepeater`.
+
+![WebMVC Folders Structure](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/DataRepeater.png)
