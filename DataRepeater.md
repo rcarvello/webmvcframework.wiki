@@ -1,4 +1,10 @@
-The simpler component made available by WebMVC is `framework\components\DataRepeater` to easy the displaying of data coming from a given source.  Two possible scenarios where the DataRepeater can be conveniently used are when: a list of records from a database or data stored in an array must be provided in the output according to a given visualization structure.   
+The simpler component made available by WebMVC is `framework\components\DataRepeater` to easy the displaying of data coming from a given source.  Two possible scenarios where the DataRepeater can be conveniently used are when:
+ 
+* a list of records from a database 
+* or data stored in an array 
+
+must be provided in the output according to a given visualization structure.   
+
 In the example above example, implemented by coding the `SimpleDataRepeater` assembly, we show how an instance of `framework\components\DataRepeater` will provide data repetition from different data sources, array and DB,  and how you can use it.  
 
 First of all the code for `templates\simple_data_repeater.html.tpl` where a Block Parts is designed to renders data.
@@ -13,12 +19,9 @@ First of all the code for `templates\simple_data_repeater.html.tpl` where a Bloc
 
     <!-- Bootstrap core CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.4/css/bootstrap.min.css" rel="stylesheet" media="screen">
-
-    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.2/html5shiv.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/respond.js/1.4.2/respond.js"></script>
-    <![endif]-->
+
 </head>
 <body>
 
@@ -40,12 +43,12 @@ First of all the code for `templates\simple_data_repeater.html.tpl` where a Bloc
                     </tr>
                 </thead>
                 <tbody>
-                   	<!-- BEGIN Parts -->
+                     <!-- BEGIN Parts -->
                      <tr>
                         <td>{part_code}</td>
                         <td>{description}</td>
                     </tr> 
-                	<!-- END Parts -->
+                    <!-- END Parts -->
                 </tbody>
             </table>
         </div>
@@ -53,7 +56,7 @@ First of all the code for `templates\simple_data_repeater.html.tpl` where a Bloc
 </div>
 </html>
 ```
-Here the simple `views\SimpleDataRepetaer.php`
+Here is the simple `views\SimpleDataRepetaer.php`
 ```php
 <?php
 namespace views;
