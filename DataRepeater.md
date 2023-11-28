@@ -250,7 +250,7 @@ class SimpleDataRepeater extends Controller
 
 In the above code, you will find the following methods. Each one uses different (optionally) parameters to instantiate the DataRepeater component:
 
-                                             new DataRepeater( [View] , [Model] , [Template Block], [Array] )
+                               new DataRepeater( [View] , [Model] , [Template Block], [Array] )
 
 * `useArray()`: It automatically renders array data into the Block labeled Parts. 
 
