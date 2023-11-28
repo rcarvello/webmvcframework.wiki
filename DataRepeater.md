@@ -226,7 +226,7 @@ class SimpleDataRepeater extends Controller
 
 
     /**
-    * Initialize the View by loading static design of /simple_data_repeater.html.tpl
+    * Initialize the View by loading the static design of /simple_data_repeater.html.tpl
     * managed by views\SimpleDataRepeater class
     *
     */
@@ -250,15 +250,15 @@ class SimpleDataRepeater extends Controller
 
 In the above code, you will find the following methods. Each one uses different (optionally) parameters to instantiate the DataRepeater component:
 
-new DataRepeater(**$this->view**,**DATA FROM MODEL**,**TEMPLATE BLOCK**, **DATA FROM ARRAY**)
+                                             new DataRepeater( [View] , [Model] , [Template Block], [Array] )
 
 * `useArray()`: It automatically renders array data into the Block labeled Parts. 
 
-``` new DataRepeater($this->view,null,"Parts",$parts) ```
+   `new DataRepeater($this->view,null,"Parts",$parts)`
 
 * `useDB()`: It automatically renders model data into the Block labeled Parts. 
 
-``` new DataRepeater($this->view,$this->model,"Parts",null); ```
+   `new DataRepeater($this->view,$this->model,"Parts",null)`
 
 * `manualSetupArray()`: It manually renders array data into the Block labeled Parts by manually setting the DataRepeater Instance. 
 
