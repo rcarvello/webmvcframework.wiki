@@ -253,9 +253,11 @@ In the above code, you will find the following methods. Each one uses different 
 new DataRepeater(**$this->view**,**DATA FROM MODEL**,**TEMPLATE BLOCK**, **DATA FROM ARRAY**)
 
 * `useArray()`: It automatically renders array data into the Block labeled Parts. 
+
 ``` new DataRepeater($this->view,null,"Parts",$parts) ```
 
 * `useDB()`: It automatically renders model data into the Block labeled Parts. 
+
 ``` new DataRepeater($this->view,$this->model,"Parts",null); ```
 
 * `manualSetupArray()`: It manually renders array data into the Block labeled Parts by manually setting the DataRepeater Instance. 
