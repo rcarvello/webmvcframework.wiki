@@ -248,11 +248,18 @@ class SimpleDataRepeater extends Controller
 }
 ```
 
-In the above code, you will find the following methods. Each one uses different data source and initialization mode for the DataRepeater component:
+In the above code, you will find the following methods. Each one uses different (optionally) parameters to instantiate the DataRepeater component:
 
-* `useArray()` 
-* `useDB()`
-* `manualSetupArray()`
-* `manualSetupDB()`
+new DataRepeater(**$this->view**,**DATA FROM MODEL**,**TEMPLATE BLOCK**, **DATA FROM ARRAY**)
 
-Please read code comments and implementations for technical details regarding the methods above. Let only one of them be uncommented inside the `autorun` method for showing it's output when running `SimpleDataRepeater`.
+* `useArray()`: It automatically renders array data into the Block labeled Parts. 
+``` new DataRepeater($this->view,null,"Parts",$parts) ```
+
+* `useDB()`: It automatically renders model data into the Block labeled Parts. 
+``` new DataRepeater($this->view,$this->model,"Parts",null); ```
+
+* `manualSetupArray()`: It manually renders array data into the Block labeled Parts by manually setting the DataRepeater Instance. 
+
+* `manualSetupDB()`: It manually renders model data into the Block labeled Parts by manually setting the DataRepeater Instance. 
+
+Please read the code comments and implementations for technical details regarding the methods above. Let only one of them be uncommented inside the `autorun` method for showing its output when running `SimpleDataRepeater`.
