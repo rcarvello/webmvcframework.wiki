@@ -259,10 +259,21 @@ If you only want to restrict access to authenticated users only, independently f
 
 ## Limiting database record operations depending on user role
 
-The `framework\User` class provides you with all methods and helpers for handling user status every time and everywhere (into controller, model or view) you need.
+The `framework\User` class provides you with all methods and helpers for handling user status every time you need and from everywhere too (inside of a controller, model, or view).
 For example:
 * `isLogged` Checks if user is logged
 * `checkForLogin` Checks if a user is logged in. If none it redirects to the appropriate login page.
 * `login` manually login
 * `logout` manually logout
 * and more ... (look at `framework\User`)
+
+To evaluate the user role you can use `getRole` method and then establish the right database operation required from your application.
+Below is an example of code that you can, independently, put inside a controller, model, or view to illustrate how to grant db operation:
+```php
+$user = new framework\User();
+$userRole = $user->getRole(); 
+if ($userRole == 100) {
+ // custom code to allow add or update a record
+}
+// custom code to read a record
+```
