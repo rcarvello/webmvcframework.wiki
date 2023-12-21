@@ -250,4 +250,8 @@ So if you try to access to:
 ``
  http://localhost/examples/cms/inner_blocks
 ``
+you:
+* If you never logged in before, then you will be redirected to the `login` Controller/Page
+* After authentication (or if you are previously authenticated) framework checks if you have an appropriate role granted into `controller\examples\cms\InnerBlocks` (defined with the first two lines of code into the constructor)
+* If you successfully match the role then the framework lets you access and execute `controller\examples\cms\InnerBlocks`, otherwise you will be redirected to login and a login warning message will be shown (optionally passed as a parameter to `restrictToRBAC` 
 
