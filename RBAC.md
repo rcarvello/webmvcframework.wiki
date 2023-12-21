@@ -5,7 +5,7 @@ RBAC establishes that:
   b) Afterward, a user,  after logging in, can access only to web pages that were designed to be having restricted access only to its own role.   
 c) Roles can (or not) restrict user access to web pages. They can also restrict database record operations,  like INSERT, UPDATE, or DELETE.
 
-WebMVC, let you implementing  a),b) and, c) by providing you services for:
+WebMVC, let you implement a),b) and, c) by providing you services for:
 
 1) Defining the database tables in which to store: users, credentials, roles, and assignment of a role to users
 2) Implementing a login mechanism for authenticating and identifying users.
@@ -19,7 +19,7 @@ The figure below shows you the tables diagram:
 
 ![System Architecture](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/RBACdb.png)
 
-These tables define the RBAC design will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout and so on (read comments):
+These tables define the RBAC design that will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout and so on (read comments):
 
 First of all "_getter_" methods:
 
@@ -174,3 +174,38 @@ define('ADMIN_ROLE_ID', 100);
 define('USER_ENABLED', 'enabled');
 
 ```
+
+## Using RBAC
+
+You can protect access and execution of a Controller by Using RBAC features
+To do this Abstract Controller class of WebMVC provides you with the following methods:
+```php
+  /**
+     * Restricts on RBAC. User role must have a role contained into RBACL.
+     *
+     * @param string $redirect The Controller url path to redirecting when access is denied.
+     *                         If null it redirects to the default login page.
+     * @param null|string $returnLink The return link after loggin in with the the dafault
+     *                    login page
+     * @param null|string $LoginWarningMessage A custom warning message to show
+     * @return User
+     */
+    protected function restrictToRBAC($redirect = null, $returnLink = null, $LoginWarningMessage = null)
+
+
+    /**
+     * Restricts access only to authenticated users
+     *
+     * @param string $redirect The Controller url path to redirecting when user is not logged in.
+     *                         If null it redirects to the default login page.
+     * @param null|string $returnLink The return link after loggin in with the the
+     *                                dafault login page
+     * @param null|string $LoginWarningMessage A custom warning message to show
+     * @return User
+     */
+    protected function restrictToAuthentication($redirect = null, $returnLink = null, $LoginWarningMessage = null)
+
+```
+So you can restrict access and execution of a Controller only to authenticated users or to users having a specific role.
+
+
