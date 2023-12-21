@@ -2,10 +2,10 @@ WebMVC uses a security model known as _**RBAC**_, "_Role Based Access Control_".
 RBAC establishes that:
 
   a) Every user must be authenticated, identified, and assigned to an application role (i.e. admin, user, power user, and so on).  
-  b) Afterward, a user,  after logging in, can access only to web pages that were designed to be having restricted access only to its own role.   
-c) Roles can (or not) restrict user access to web pages. They can also restrict database record operations,  like INSERT, UPDATE, or DELETE.
+  b) Afterward, a user,  after logging in, can access only web pages that were designed to have restricted access only to their role.   
+  c) Roles can (or not) restrict user access to web pages. They can also restrict database record operations,  like INSERT, UPDATE, or DELETE.
 
-WebMVC, let you implement a),b) and, c) by providing you services for:
+WebMVC, lets you implement a),b) and, c) by providing you services for:
 
 1) Defining the database tables in which to store: users, credentials, roles (access_level), and assignment of a role to users
 2) Implementing a login mechanism for authenticating and identifying users.
@@ -253,5 +253,7 @@ So if you try to access to:
 you:
 * If you never logged in before, then you will be redirected to the `login` Controller/Page
 * After authentication (or if you are previously authenticated) framework checks if you have an appropriate role granted into `controller\examples\cms\InnerBlocks` (defined with the first two lines of code into the constructor)
-* If you successfully match the role then the framework lets you access and execute `controller\examples\cms\InnerBlocks`, otherwise you will be redirected to login and a login warning message will be shown (optionally passed as a parameter to `restrictToRBAC` 
+* If you successfully match the role then the framework lets you access and execute `controller\examples\cms\InnerBlocks`, otherwise you will be redirected to login and a login warning message will be shown (optionally passed as a parameter to `restrictToRBAC`)
+
+If you only want to restrict access to authenticated users only, independently from role/access_level assigned to each user, you can use `restrictToAuthentication` method in a similar way described before.
 
