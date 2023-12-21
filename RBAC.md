@@ -205,7 +205,43 @@ To do this Abstract Controller class of WebMVC provides you with the following m
      */
     protected function restrictToAuthentication($redirect = null, $returnLink = null, $LoginWarningMessage = null)
 
+
+   /**
+     * Grants a user role for access
+     *
+     * @param int $role number
+     */
+    protected function grantRole($role)
+    {
+        $role = (int)$role;
+        $this->roleBasedACL[] = $role;
+    }
+
 ```
 So you can restrict access and execution of a Controller only to authenticated users or to users having a specific role.
+
+In controller\examples\cms\InnerBlocks you can find an example on how to implement RBAC. The following code section illustrates how the access
+restriction can be implemented into the controller\examples\cms\InnerBlocks class constructor.
+
+```php
+    /**
+    * Object constructor.
+    *
+    * @param View $view
+    * @param Model $mode
+    */
+    public function __construct(View $view=null, Model $model=null)
+    {
+        $this->grantRole(100);  // Administrator
+        $this->grantRole(60);   // Manager (see access_level table)
+        $this->restrictToRBAC(null,"examples/cms/inner_blocks");
+        // Alternatively it requires only to be an authenticated user
+        // $this->restrictToAuthentication(null,"examples/cms/inner_blocks");
+
+        $this->view = empty($view) ? $this->getView() : $view;
+        $this->model = empty($model) ? $this->getModel() : $model;
+        parent::__construct($this->view,$this->model);
+    }
+```
 
 
