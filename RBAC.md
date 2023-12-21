@@ -21,7 +21,7 @@ The figure below shows you the tables diagram:
 
 ![System Architecture](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/RBACdb.png)
 
-These tables define the RBAC design that will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout and so on (read comments):
+These tables define the RBAC design that will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout, and so on (read comments):
 
 First of all "_getter_" methods:
 
@@ -179,8 +179,8 @@ define('USER_ENABLED', 'enabled');
 
 ## Using RBAC
 
-You can protect access and execution of a Controller by Using RBAC features
-To do this Abstract Controller class of WebMVC provides you with the following methods:
+You can protect access and execution of a Controller by Using RBAC features.
+To do this the abstract Controller class of WebMVC provides you with the following methods:
 ```php
   /**
      * Restricts on RBAC. User role must have a role contained into RBACL.
@@ -257,3 +257,12 @@ you:
 
 If you only want to restrict access to authenticated users only, independently from role/access_level assigned to each user, you can use `restrictToAuthentication` method in a similar way described before.
 
+## Limiting database record operations depending on user role
+
+The `framework\User` class provides you with all methods and helpers for handling user status every time and everywhere (into controller, model or view) you need.
+For example:
+* `isLogged` Checks if user is logged
+* `checkForLogin` Checks if a user is logged in. If none it redirects to the appropriate login page.
+* `login` manually login
+* `logout` manually logout
+* and more ... (look at `framework\User`)
