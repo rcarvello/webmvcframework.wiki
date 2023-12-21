@@ -7,14 +7,16 @@ c) Roles can (or not) restrict user access to web pages. They can also restrict 
 
 WebMVC, let you implement a),b) and, c) by providing you services for:
 
-1) Defining the database tables in which to store: users, credentials, roles, and assignment of a role to users
+1) Defining the database tables in which to store: users, credentials, roles (access_level), and assignment of a role to users
 2) Implementing a login mechanism for authenticating and identifying users.
 3) Implementing a mechanism to establish that the access for execution of given MVC assemblies is allowed only to an authenticated user and/or who has the appropriate role.
 4) Limiting database record operations depending on user role
 
 ## Database tables for storing users, credentials, roles, and assignment of a role to users.
 
-You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles. User credentials will be given by its email and password and password will be optionally stored by using md5 or password_hash one-way encryption algorithm. In sample data, all md5 passwords are equal to "password".  
+You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles.
+In the example data access_level = 100 is for Administrators while 60 is for Managers.
+User credentials will be given by its email and password and password will be optionally stored by using md5 or password_hash one-way encryption algorithm. In sample data, all md5 passwords are equal to "password".  
 The figure below shows you the tables diagram:
 
 ![System Architecture](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/RBACdb.png)
@@ -243,5 +245,9 @@ restriction can be implemented into the controller\examples\cms\InnerBlocks clas
         parent::__construct($this->view,$this->model);
     }
 ```
-
+It means that just by writing the first three lines of code you restricted the execution only to Administrator (role 100)  and Manager (60).
+So if you try to access to:
+``
+ http://localhost/examples/cms/inner_blocks
+``
 
