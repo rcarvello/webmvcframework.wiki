@@ -223,8 +223,8 @@ To do this the abstract Controller class of WebMVC provides you with the followi
 ```
 So you can restrict access and execution of a Controller only to authenticated users or to users having a specific role.
 
-In controller\examples\cms\InnerBlocks you can find an example of how to implement RBAC. The following code section illustrates how the access
-restriction can be implemented into the controller\examples\cms\InnerBlocks class constructor.
+In `controller\examples\cms\InnerBlocks` you can find an example of how to implement RBAC. The following code section illustrates how the access
+restriction can be implemented into the `__construct ` class constructor.
 
 ```php
     /**
@@ -238,7 +238,7 @@ restriction can be implemented into the controller\examples\cms\InnerBlocks clas
         $this->grantRole(100);  // Administrator
         $this->grantRole(60);   // Manager (see access_level table)
         $this->restrictToRBAC(null,"examples/cms/inner_blocks");
-        // Alternatively it requires only to be an authenticated user
+        // Alternatively, you can limit access to only the authenticated user, regardless of role
         // $this->restrictToAuthentication(null,"examples/cms/inner_blocks");
 
         $this->view = empty($view) ? $this->getView() : $view;
@@ -251,17 +251,17 @@ So if you try to access to:
 ``
  http://localhost/examples/cms/inner_blocks
 ``
-you:
-* If you never logged in before, then you will be redirected to the `login` Controller/Page
-* After authentication (or if you are previously authenticated) framework checks if you have an appropriate role granted into `controller\examples\cms\InnerBlocks` (defined with the first two lines of code into the constructor)
-* If you successfully match the role then the framework lets you access and execute `controller\examples\cms\InnerBlocks`, otherwise you will be redirected to login and a login warning message will be shown (optionally passed as a parameter to `restrictToRBAC`)
+the response will be:
+* If you never logged in before, then you will be redirected to the `login` Controller/Page to specify your credentials
+* After authentication (or if you are previously authenticated) framework checks your credentials and, then if you have an appropriate role granted into `controller\examples\cms\InnerBlocks` (defined with the first two lines of code into the constructor)
+* If you successfully match the role then the framework lets you access and execute `controller\examples\cms\InnerBlocks`, otherwise you will be redirected to the login page and a login warning message will be shown (the message text is an optional parameter of  `restrictToRBAC` and `restrictToAuthentication`)
 
-If you only want to restrict access to authenticated users, independently from the role/access_level assigned to each user, you can use `restrictToAuthentication` method in a similar way described before.
+Finally, If you just want to restrict access to authenticated users, regardless of role/access_level assigned to each user, you can use `restrictToAuthentication` method in a similar way described before.
 
 ## Limiting database record operations depending on user role
 
-To evaluate the user role you can use `getRole` method of `framework\User` and then establish the right database operation required from your application.
-Below is an example of code that you can, independently, put inside a Model (as well as Controller or View) to illustrate how to grant db operation:
+To evaluate the user role you can simply use the "getRole" method of "framework\User" and thus determine the correct database operation that you need to implement and that is required by your application.
+Below is an example of code that you can, arbitrarily, put into a Model (as well as Controller or View) to illustrate how to implement a DB operation depending on the role of the current user logged in
 ```php
 
 // ...some code before
