@@ -179,7 +179,7 @@ define('USER_ENABLED', 'enabled');
 
 ## Using RBAC
 
-You can protect access and execution of a Controller by Using RBAC features.
+You can protect access and execution of a Controller by using RBAC features.
 To do this the abstract Controller class of WebMVC provides you with the following methods:
 ```php
   /**
