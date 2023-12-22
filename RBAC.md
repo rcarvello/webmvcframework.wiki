@@ -95,13 +95,12 @@ Here are some useful methods to manage user login and logout:
      *                The Controller URL for redirecting when the user is not logged in.
      *                If null it automatically redirects to the default login page.
      * @param null|string $returnLink 
-     *                The return link to be used for redirecting if the user is successful 
-     *                logged in.
+     *                The return link is to be used for redirecting if the user is successfully logged in.
      *                If null it (still) will be the default login page
      * @param null|string $LoginWarningMessage  
-     *                A custom warning message to show into the login form after 
+     *                A custom warning message to show in the login form after 
      *                unsuccessful login
-     *                If null it will be the a default message
+     *                If null it will be the default message
      *
      */
     public function checkForLogin($redirect=null, $returnLink=null, $LoginWarningMessage=null)
@@ -137,7 +136,7 @@ If you prefer to define and use your custom tables for storing and managing user
 /**
  *  Constant for the User MySQL Table
  */
-define("USER_TABLE","user");
+define("USER_TABLE", "user");
 
 /**
  *  Defines a constant for INT Primary Key field of the User MySQL Table
@@ -146,15 +145,15 @@ define("USER_ID","id_user");
 
 /**
  *  Defines a constant for the UNIQUE email field of the User MySQL Table
- *  Email is used as credential
+ *  Email is used as the credential
  */
 define("USER_EMAIL","email");
 
 /**
  *  Defines a constant for the password field of the User MySQL Table
- *  Password is used as credential
+ *  Password is used as the credential
  */
-define("USER_PASSWORD","password");
+define("USER_PASSWORD"," password");
 
 /**
  *  Defines a constant for the role field of the User MySQL Table
@@ -186,10 +185,9 @@ To do this the abstract Controller class of WebMVC provides you with the followi
   /**
      * Restricts on RBAC. User role must have a role contained into RBACL.
      *
-     * @param string $redirect The Controller url path to redirecting when access is denied.
+     * @param string $redirect The Controller URL path to redirecting when access is denied.
      *                         If null it redirects to the default login page.
-     * @param null|string $returnLink The return link after logging in with the dafault
-     *                    login page
+     * @param null|string $returnLink The return link after logging in with the default login page
      * @param null|string $LoginWarningMessage A custom warning message to show
      * @return User
      */
@@ -201,8 +199,7 @@ To do this the abstract Controller class of WebMVC provides you with the followi
      *
      * @param string $redirect The Controller URL path to redirecting when the user is not logged in.
      *                         If null it redirects to the default login page.
-     * @param null|string $returnLink The return link after logging in with the the
-     *                                default login page
+     * @param null|string $returnLink The return link after logging in with the default login page
      * @param null|string $LoginWarningMessage A custom warning message to show
      * @return User
      */
