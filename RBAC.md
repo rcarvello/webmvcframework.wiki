@@ -14,14 +14,15 @@ WebMVC, lets you implement a),b) and, c) by providing you services for:
 
 ## Database tables for storing users, credentials, roles, and assignment of a role to users.
 
-You can use the `sql\rbac.sql` script for automatically creating these tables. The generated tables will also contain sample data for users and roles.
-In the example data access_level = 100 is for Administrators while 60 is for Managers.
+You can use the `sql\rbac.sql` script to automatically create these tables. The generated tables will also contain sample data for users and roles.
+In the example, data access_level = 100 is for Administrators while 60 is for Managers.
 User credentials will be given by its email and password and password will be optionally stored by using md5 or password_hash one-way encryption algorithm. In sample data, all md5 passwords are equal to "password".  
 The figure below shows you the tables diagram:
 
 ![System Architecture](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/RBACdb.png)
 
-These tables define the RBAC design that will be automatically used by the framework. Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout, and so on (read comments):
+While tables are used to store the RBAC information regarding users and roles, the `framework\User` class provides you with all methods and helpers for handling user status every time you need and from everywhere (inside of a controller, model, or view).
+Specifically, the `framework/User.php` class will use tables and data for implementing the following methods that you can/must use during the development of your MVC classes for managing user authentication, login, logout, and so on (read comments):
 
 First of all "_getter_" methods:
 
@@ -29,7 +30,7 @@ First of all "_getter_" methods:
 <?php
 
     /**
-     * Gets user id. The id is the primary key
+     * Gets user ID. The id is the primary key
      *
      * @return int
      */
@@ -52,7 +53,7 @@ First of all "_getter_" methods:
     /**
      * Gets user role
      *
-     * @return int The number identifying user role
+     * @return int The number identifying the user role
      */
     public function getRole()
 
@@ -68,7 +69,7 @@ Here are some useful methods to manage user login and logout:
      * @param string $mail User email
      * @param string $password User password
      *
-     * @return bool true if login ok, else false
+     * @return bool True if login ok, else false
      */
     public function login($email, $password)
 
@@ -80,9 +81,9 @@ Here are some useful methods to manage user login and logout:
     public function logout()
 
     /**
-     * Checks if user is successful logged in
+     * Checks if a user is successfully logged in
      *
-     * @return bool true if logged in, else false
+     * @return bool True if logged in, else false
      */
     public function isLogged()
  
@@ -109,7 +110,7 @@ Here are some useful methods to manage user login and logout:
      * Auto-login by using Cookies
      *
      * @uses ChiperService
-     * It uses ChiperService class to decrypt Cookie
+     * It uses the ChiperService class to decrypt Cookie
      */
     public function autoLoginFromCookies()
 
@@ -130,7 +131,7 @@ If you prefer to define and use your custom tables for storing and managing user
 
 /**
  * Defines the constants for MySQL database User table.
- * Class User uses these information.
+ * Class User uses this information.
  */
 
 /**
@@ -187,7 +188,7 @@ To do this the abstract Controller class of WebMVC provides you with the followi
      *
      * @param string $redirect The Controller url path to redirecting when access is denied.
      *                         If null it redirects to the default login page.
-     * @param null|string $returnLink The return link after loggin in with the the dafault
+     * @param null|string $returnLink The return link after logging in with the dafault
      *                    login page
      * @param null|string $LoginWarningMessage A custom warning message to show
      * @return User
@@ -198,10 +199,10 @@ To do this the abstract Controller class of WebMVC provides you with the followi
     /**
      * Restricts access only to authenticated users
      *
-     * @param string $redirect The Controller url path to redirecting when user is not logged in.
+     * @param string $redirect The Controller URL path to redirecting when the user is not logged in.
      *                         If null it redirects to the default login page.
-     * @param null|string $returnLink The return link after loggin in with the the
-     *                                dafault login page
+     * @param null|string $returnLink The return link after logging in with the the
+     *                                default login page
      * @param null|string $LoginWarningMessage A custom warning message to show
      * @return User
      */
@@ -222,7 +223,7 @@ To do this the abstract Controller class of WebMVC provides you with the followi
 ```
 So you can restrict access and execution of a Controller only to authenticated users or to users having a specific role.
 
-In controller\examples\cms\InnerBlocks you can find an example on how to implement RBAC. The following code section illustrates how the access
+In controller\examples\cms\InnerBlocks you can find an example of how to implement RBAC. The following code section illustrates how the access
 restriction can be implemented into the controller\examples\cms\InnerBlocks class constructor.
 
 ```php
@@ -255,21 +256,15 @@ you:
 * After authentication (or if you are previously authenticated) framework checks if you have an appropriate role granted into `controller\examples\cms\InnerBlocks` (defined with the first two lines of code into the constructor)
 * If you successfully match the role then the framework lets you access and execute `controller\examples\cms\InnerBlocks`, otherwise you will be redirected to login and a login warning message will be shown (optionally passed as a parameter to `restrictToRBAC`)
 
-If you only want to restrict access to authenticated users only, independently from role/access_level assigned to each user, you can use `restrictToAuthentication` method in a similar way described before.
+If you only want to restrict access to authenticated users, independently from the role/access_level assigned to each user, you can use `restrictToAuthentication` method in a similar way described before.
 
 ## Limiting database record operations depending on user role
 
-The `framework\User` class provides you with all methods and helpers for handling user status every time you need and from everywhere too (inside of a controller, model, or view).
-For example:
-* `isLogged` Checks if user is logged
-* `checkForLogin` Checks if a user is logged in. If none it redirects to the appropriate login page.
-* `login` manually login
-* `logout` manually logout
-* and more ... (look at `framework\User`)
-
-To evaluate the user role you can use `getRole` method and then establish the right database operation required from your application.
-Below is an example of code that you can, independently, put inside a controller, model, or view to illustrate how to grant db operation:
+To evaluate the user role you can use `getRole` method of `framework\User` and then establish the right database operation required from your application.
+Below is an example of code that you can, independently, put inside a Model (as well as Controller or View) to illustrate how to grant db operation:
 ```php
+
+// ...some code before
 $user = new framework\User();
 $userRole = $user->getRole(); 
 if ($userRole == 100) {
