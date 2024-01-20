@@ -29,22 +29,38 @@ The Model handles the state of the application. The state is what your applicati
 The framework also provides you with a tool for automatically generating all the Model classes needed to manage all tables of a given MySQL schema.
 
 ## Handling incoming HTTP requests
-Now you learned that WebMVC, as a result of an HTTP request, loads and runs a Controller, connected in turn with the View and with the Model. Below, we show a flow diagram to illustrate you the interaction of all these entities:
+You just learn that WebMVC, as a result of an HTTP request, loads and runs a Controller, connected in turn with the View and with the Model.
+The following figure provides a clear overview of how the framework handles incoming HTTP requests and manages the flow of data and operations. 
 
 ![WebMVCRequestHandling](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCRequestHandling.png)   
 
-The flow description is the following;
-1. An incoming HTTP request is delivered to the Web MVC Dispatcher 
-2. The Dispatcher automatically recognizes in the HTTP request a call for a Controller execution. Then it uses the Loader to load the appropriate Controller class.
-3. The Loader imports Controller class and all its dependencies
-4. The Dispatcher is now enabled to instantiate the appropriate Controller
-   * 4b...z Its also possible that the Controller aggregates and manages the execution of one or more controllers. This is a feature of WebMVC known as "Hierarchical MVC". We will discuss it later,  in this [section](https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC)
-5. The Controller uses and runs the Model
-   * 5b Model connects to MySQL to retrieve or store data
-6. The Controller uses and runs the View
-   * 6b The View reads the static design of the web page from an HTML Template. The static design of the Template will be used by the View for generating the dynamic web page also by using data provided by the Model.
-7. The Controller, after loading and processing the Model and View, is enabled to provide back to the Dispatcher the output that was dynamically produced.
-8. Finally, the Dispatcher sends back the output as an HTTP response   
+Let's summarize the key points in the flow
+
+<div class="markdown prose w-full break-words dark:prose-invert light">
+
+<ol>
+<li><p><strong>Incoming HTTP Request:</strong></p><ul><li>An HTTP request is delivered to the WebMVC Dispatcher.</li></ul></li><li><p><strong>Dispatcher Recognition:</strong></p><ul>
+
+<li>The Dispatcher automatically recognizes the HTTP request as a call for Controller execution.</li></ul></li>
+
+<li><p><strong>Loader Usage:</strong></p><ul><li>The Dispatcher uses the Loader to load the appropriate Controller class.</li></ul></li><li><p><strong>Controller Loading and Instantiation:</strong></p><ul>
+
+<li><p>The Loader imports the Controller class and its dependencies.</p></li><li><p>The Dispatcher instantiates the appropriate Controller.</p></li><li><p><strong>Possibility of Hierarchical MVC:</strong></p>
+<ul><li>It's noted that the Controller might aggregate and manage the execution of one or more controllers, a feature known as "Hierarchical MVC." We will discuss it later,  in this <a href="https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC">section</a></li></ul>
+</li></ul></li>
+
+<li><p><strong>Model Execution:</strong></p><ul><li>The Controller uses and runs the Model.</li><li>The Model may connect to MySQL to retrieve or store data.</li></ul></li>
+
+<li><p><strong>View Execution:</strong></p><ul><li>The Controller uses and runs the View.</li><li>The View reads the static design of the web page from an HTML Template.</li><li>The static design, along with data from the Model, is used to generate the dynamic web page.</li></ul></li>
+
+<li><p><strong>Controller Output to Dispatcher:</strong></p><ul><li>After loading and processing the Model and View, the Controller provides the output dynamically produced back to the Dispatcher.</li></ul></li>
+
+<li><p><strong>Dispatcher HTTP Response:</strong></p><ul><li>Finally, the Dispatcher sends back the output as an HTTP response.</li></ul></li>
+
+</ol>
+
+<p>This flow illustrates a typical request-response cycle in the WebMVC framework, where the Dispatcher plays a central role in managing the flow of control, and the Model, View, and Controller collaborate to handle different aspects of the request.</p>
+</div>
 
 ## Naming convention 
 WebMVC requires that **you must mandatorily use PascalCase and camelCase notation for naming, respectively, classes and methods**. Furthermore is strictly recommended (but optional)  to use a unique name for all MVC parts.  For example, if you are designing the home page of your site, you can use the name "Home" for all classes such as the Controller, View, Model, and the name 'home' for the Template, You must also use the name 'Home' for many other files, such as language translation files,  which we will show you later. See the following figure:       
