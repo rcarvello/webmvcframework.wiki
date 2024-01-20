@@ -15,7 +15,7 @@ WebMVC defines:
 
 <div class="markdown prose w-full break-words dark:prose-invert light">
 
-<p>WebMvcFramework provides a comprehensive set of features that emphasize the principles of the Model-View-Controller (MVC) architecture, Separation of Concerns (SOC), and Hierarchical Model-View-Controller (HMVC). Here's a summary of the key features you mentioned:</p>
+<p>WebMvcFramework provides a comprehensive set of features that emphasize the principles of the Model-View-Controller (MVC) architecture, Separation of Concerns (SOC), and Hierarchical Model-View-Controller (HMVC). Here's a summary of the key features:</p>
 <ol>
 <li><p><strong>MVC Architecture:</strong></p>
 
