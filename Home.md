@@ -13,15 +13,32 @@ WebMVC defines:
 
 ## WebMVC features  
 
-Main features:   
-* Providing a set of functionalities to organize your application using the Model View Controller (MVC) architecture for acting the Separation of Concern (SOC) regarding Business, User Interface, and Processing responsibilities 
-* Let you organize an application in subsystems to cope with the complexity of big projects 
-* Extending the basic MVC architecture by providing hierarchical and composition capabilities (HMVC) among different Controllers. HMVC, by adopting the "divide and impera" paradigm, accelerates the development of complex web pages that can be realized through the composition of many smaller and simple MVC sections
-* Avoiding the mixing of client-side programming languages, like HTML, CSS, and JavaScript, necessary for building the GUI o web application, together with server-side programming languages, needed for implementing the application logic. By unmixing those technologies it improves the collaboration process among people having different skills (e.g. GUI, PHP and Database designers and developers) needed for building complex projects
-* Using only standard web technologies without introducing new ad hoc syntax both in client-side and server-side programming languages
-* Providing ORM code automatic generation by reversing engineering a given MySQL database schema
-* Bundling a set of ready to run and useful software components for implementing some recurring problems in web development
-* Providing facilities with pre-built and customizable solutions for the rapid development of frequently occurring software functionalities in a WEB application like internationalization, SEO URL, authentication, users management and role-based access control   
+WebMvcFramework provides a comprehensive set of features that emphasize the principles of the Model-View-Controller (MVC) architecture, Separation of Concerns (SOC), and Hierarchical Model-View-Controller (HMVC). Here's a summary of the key features you mentioned:
+
+1. **MVC Architecture**:
+    > WebMVC follows the Model-View-Controller architecture for organizing applications, separating concerns related to business logic, user interface, and processing responsibilities.
+
+2. **Subsystem Organization**:
+    > The framework allows for organizing applications into subsystems, which can be beneficial in managing the complexity of larger projects.
+
+3. **HMVC Support**:
+    > WebMVC extends the basic MVC architecture by providing Hierarchical and Composition capabilities (HMVC). This approach facilitates the development of complex web pages by dividing them into smaller and simpler MVC sections.
+
+ 4. **Technology Unmixing**:
+    > WebMVC aims to avoid mixing client-side programming languages (e.g., HTML, CSS, JavaScript) with server-side programming languages. This separation helps in collaboration among individuals with different skills required for building complex projects.
+
+ 5. **Standard Web Technologies**:
+    > The framework utilizes standard web technologies without introducing new syntax in client-side and server-side programming languages.
+
+ 6. **ORM Code Generation**:
+    > WebMVC offers automatic generation of Object-Relational Mapping (ORM) code by reverse engineering a given MySQL database schema.
+
+ 7. **Ready-to-Run Components**:
+    > The framework includes a set of pre-built and customizable software components that address common challenges in web development.
+
+ 8. **Facilities for Rapid Development**:
+    > WebMVC provides facilities and pre-built solutions for the rapid development of recurring functionalities in web applications, such as internationalization, SEO-friendly URLs, authentication, user management, and role-based access control.
+
 
 ## Why WebMVC
 
