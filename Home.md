@@ -28,7 +28,7 @@ WebMVC defines:
 <ul><li>WebMVC extends the basic MVC architecture by providing Hierarchical and Composition capabilities (HMVC). This approach facilitates the development of complex web pages by dividing them into smaller and simpler MVC sections.</li></ul></li>
 
 <li><p><strong>Technology Unmixing:</strong></p>
-<ul><li>WebMVC aims to avoid mixing client-side programming languages (e.g., HTML, CSS, JavaScript) with server-side programming languages. This separation helps in collaboration among individuals with different skills required for building complex projects.</li></ul></li>
+<ul><li>WebMVC aims to avoid mixing client-side programming languages (e.g., HTML, CSS, JavaScript) with server-side programming languages (PHP, SQL). This separation helps in collaboration among individuals with different skills required for building complex projects.</li></ul></li>
 
 <li><p><strong>Standard Web Technologies:</strong></p>
 <ul><li>The framework utilizes standard web technologies without introducing new syntax in client-side and server-side programming languages.</li></ul></li>
