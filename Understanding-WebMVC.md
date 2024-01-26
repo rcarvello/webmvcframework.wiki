@@ -39,11 +39,12 @@ Let's summarize the key points in the flow
 <div class="markdown prose w-full break-words dark:prose-invert light">
 
 <ol>
-<li><p><strong>Incoming HTTP Request:</strong></p><ul><li>An HTTP request is delivered to the WebMVC Dispatcher.</li></ul></li><li><p><strong>Dispatcher Recognition:</strong></p><ul>
+<li><p><strong>Incoming HTTP Request:</strong></p><ul><li>An HTTP request is delivered to the WebMVC Dispatcher.</li></ul></li>
+<li><p><strong>Using Dispatcher for Recognition of the Controller call:</strong></p><ul>
 
 <li>The Dispatcher automatically recognizes the HTTP request as a call for Controller execution.</li></ul></li>
 
-<li><p><strong>Loader Usage:</strong></p><ul><li>The Dispatcher uses the Loader to load the appropriate Controller class.</li></ul></li><li><p><strong>Controller Loading and Instantiation:</strong></p><ul>
+<li><p><strong>Importing and using Controller:</strong></p><ul><li>The Dispatcher uses the Loader to use and load the appropriate Controller class.</li></ul></li><li><p><strong>Controller Loading and Instantiation:</strong></p><ul>
 
 <li><p>The Loader imports the Controller class and its dependencies.</p></li><li><p>The Dispatcher instantiates the appropriate Controller.</p></li><li><p><strong>Possibility of Hierarchical MVC:</strong></p>
 <ul><li>It's noted that the Controller might aggregate and manage the execution of one or more controllers, a feature known as "Hierarchical MVC." We will discuss it later,  in this <a href="https://github.com/rcarvello/webmvcframework/wiki/Content-based-decomposition-and-HMVC">section</a></li></ul>
