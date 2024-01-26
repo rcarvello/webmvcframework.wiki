@@ -29,8 +29,8 @@ The Model handles the state of the application. The state is what your applicati
 The framework also provides you with a tool for automatically generating all the Model classes needed to manage all tables of a given MySQL schema.
 
 ## Handling incoming HTTP requests
-You just learn that WebMVC, as a result of an HTTP request, loads and runs a Controller, connected in turn with the View, Template and with the Model.
-The following figure provides a clear overview of how the framework handles incoming HTTP requests and manages the flow of data and operations. 
+Now you know how WebMVC, as a result of an HTTP request, loads and runs a Controller, connected in turn with the View, Template, and Model.
+The following figure shows you how the framework handles incoming HTTP requests and processes data and operations.  
 
 ![WebMVCRequestHandling](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/WebMVCRequestHandling.png)   
 
