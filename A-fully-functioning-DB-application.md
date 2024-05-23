@@ -1063,19 +1063,22 @@ class CustomerRecord extends Controller
      */
     private function handleFormActionsSubmission()
     {
-
-        if (isset($_POST["operation_update"])) {
-            $this->handlePostFields();
-            $this->model->updateCurrent();
-        }
-        if (isset($_POST["operation_delete"])) {
-            $this->model->delete($_POST["customer_id"]);
-            $this->closeAndRedirect();
-        }
-        if (isset($_POST["operation_insert"])) {
-            $this->handlePostFields();
-            $this->model->insert();
-            $this->closeAndRedirect();
+        try {
+            if (isset($_POST["operation_update"])) {
+                $this->handlePostFields();
+                $this->model->updateCurrent();
+            }
+            if (isset($_POST["operation_delete"])) {
+                $this->model->delete($_POST["customer_id"]);
+                $this->closeAndRedirect();
+            }
+            if (isset($_POST["operation_insert"])) {
+                $this->handlePostFields();
+                $this->model->insert();
+                $this->closeAndRedirect();
+            }
+        } catch (\mysqli_sql_exception $e) {
+            $_SESSION["mysql_error"] = $e->getMessage();
         }
     }
 
@@ -1172,11 +1175,11 @@ class CustomerRecord extends View
 
         }
 
-        if (!$model->isSqlError()){
+        if (!isset($_SESSION["mysql_error"])){
             $this->hide("DBError");
         } else {
-            $this->setVar("Errors", $model->lastSqlError());
-
+            $this->setVar("Errors", $_SESSION["mysql_error"]);
+            unset($_SESSION["mysql_error"]);
         }
     }
 
