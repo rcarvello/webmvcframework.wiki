@@ -64,7 +64,7 @@
 15. [Tools](#)
     1. [MVC instance skeleton builder](#)
     2. [MySQL ORM builder](#)
-    3. [Running Tests](https://github.com/rcarvello/webmvcframework/wiki/Running-Test-Case)
+    3. [Running Tests](https://github.com/rcarvello/webmvcframework/wiki/Running-Test-Cases)
 ## Best Practices
 16. [WebMVC Best Practices](#)
     1. [Naming convention summary](#)
