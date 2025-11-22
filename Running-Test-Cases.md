@@ -1,6 +1,6 @@
-To run test type 
+To run test type:
 ```
-vendor\\bin\\phpunit --display-all-issues --testdox
+vendor\bin\phpunit --display-all-issues --testdox
 
 PHPUnit 11.5.43 by Sebastian Bergmann and contributors.
 
@@ -14,17 +14,21 @@ Time: 00:00.216, Memory: 6.00 MB
 ````
 **Bean**
 
+
 ✔ Bean interface defines expected methods
 
 **Bean Adapter**
+
 
 ✔ Adapter delegates calls to underlying bean
 
 **Bean User**
 
+
 ✔ Bean user interface defines accessors
 
 **Controller**
+
 
 ✔ Get name returns fully qualified class name
 
@@ -46,6 +50,7 @@ Time: 00:00.216, Memory: 6.00 MB
 
 **Data Repeater** (**framework\\components\\DataRepeater**)
 
+
 ✔ Constructor with no parameters
 
 ✔ Constructor with view and model no block no data list
@@ -58,6 +63,7 @@ Time: 00:00.216, Memory: 6.00 MB
 
 **Dispatcher**
 
+
 ✔ Dispatcher parses url segments into properties
 
 ✔ Dispatcher supports subsystems
@@ -65,6 +71,7 @@ Time: 00:00.216, Memory: 6.00 MB
 ✔ Underscore to camel case converts seo names
 
 **Loader**
+
 
 ✔ Get directories merges subsystem paths
 
@@ -74,17 +81,20 @@ Time: 00:00.216, Memory: 6.00 MB
 
 **Model**
 
+
 ✔ Set and get result set
 
 ✔ Envelope sql wraps current query
 
 **RBAC**
 
+
 ✔ Set record permission grants add when permission present
 
 ✔ Set record permission leaves flag false when permission missing
 
 **User**
+
 
 ✔ Getters return assigned values
 
@@ -93,6 +103,7 @@ Time: 00:00.216, Memory: 6.00 MB
 ✔ Validate token honors expiration window
 
 **Validator**
+
 
 ✔ Required
 
@@ -114,6 +125,7 @@ Time: 00:00.216, Memory: 6.00 MB
 
 **View**
 
+
 ✔ Set var replaces placeholder in template
 
 ✔ Hide removes specific block
@@ -122,7 +134,6 @@ Time: 00:00.216, Memory: 6.00 MB
 
 ✔ Open block then parse then close then show
 
-OK
 
 ````
 Tests: 42, Assertions: 119
