@@ -1,3 +1,4 @@
+
 The simpler component made available by WebMVC is `framework\components\DataRepeater` to easy the displaying of data coming from a given source.  Two possible scenarios where the DataRepeater can be conveniently used are when:
  
 * a list of records from a database 

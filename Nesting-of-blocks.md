@@ -1,4 +1,5 @@
 ## Introduction
+
 There are two general purposes of using the nesting of blocks:
 1. Showing a set of different values when each value, in turn, contains a set of shared values 
 2. Showing a set of different values when each value, in turn, contains a set of custom values 

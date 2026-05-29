@@ -1,4 +1,5 @@
 ## Introduction
+
 We can extend the idea of dynamic substitution of a placeholder with some value to the case where we have to handle a block of content and we need to perform some actions on it. For this purpose, WebMVC uses the concept of **Block**.
 
 ## Handling blocks by using Template, View, and Controller

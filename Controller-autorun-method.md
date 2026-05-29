@@ -1,4 +1,5 @@
 ## Introduction 
+
 We learned how, by using the `__construct` method of the controller,  we can implement some actions to be automatically executed. However, having in some circumstances the goal of managing complex web pages, we could involve mixing, when writing the code for the constructor, of some generics actions together with more specialized ones. The `autorun` method gives you the ability to separate, outside the controller constructor, the coding of those specialized actions that must be automatically executed. As result of this separation, you will obtain a smart reuse of a controller any times you will need to extend it to a more specialized behavior.   
 
 ## Usage example of autorun 

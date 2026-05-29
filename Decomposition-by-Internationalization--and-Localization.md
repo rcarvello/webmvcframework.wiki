@@ -1,5 +1,4 @@
 ## Introduction 
-
 Definitions about internationalization and localization are:  
 
 _Internationalization_

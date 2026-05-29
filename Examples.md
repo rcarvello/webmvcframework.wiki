@@ -1,5 +1,4 @@
 ## Subsystem examples
-
 Into WebMVC package you will find different examples of source code located under the `examples` subfolder.
 They give you a demonstration of the main WebMVC functionalities, as well as,  how to organize software into subsystems. Subsystems of the provided examples are organized as follow:  
 

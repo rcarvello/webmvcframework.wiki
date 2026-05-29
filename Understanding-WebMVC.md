@@ -1,4 +1,5 @@
 ## Introduction
+
 This section provides you with a high-level overview of **Model**, **View**, and **Controller** of WebMVC and how it works to generate web pages.
 After reading this introduction, you should understand how the different parts of a WebMVC application are physically and logically organized and how they work together. You should also understand how the architecture of a WebMVC application differs from a standard PHP application.
 
@@ -69,8 +70,8 @@ WebMVC requires that **you must mandatorily use PascalCase and camelCase notatio
 
 ![Naming convention](https://github.com/rcarvello/webmvcframework/blob/master/docs/wiki_resource/naming_convention.png)  
 
->From a conceptual point of view, this means that you can specify a unique name that identifies the MVC triad cooperation. In this example, we call it _Home_ and it identifies a **WebMVC assembly** that will be generated at runtime for the aggregating of the MVC triad and the template.   
-Summarizing, a WebMVC assembly identifies an entity generated at runtime that will provide a primary service (typically a web page) and we can identify by a name. Then we can use this name for physically naming the MVC triad and template that cooperate together for producing the service. The name of a WebMVC assembly will match the Controller name of the triad and will be also used by the framework for providing to you an endpoint you will use for consuming the service.
+> From a conceptual point of view, this means that you can specify a unique name that identifies the MVC triad cooperation. In this example, we call it _Home_ and it identifies a **WebMVC assembly** that will be generated at runtime for the aggregating of the MVC triad and the template.   
+> Summarizing, a WebMVC assembly identifies an entity generated at runtime that will provide a primary service (typically a web page) and we can identify by a name. Then we can use this name for physically naming the MVC triad and template that cooperate together for producing the service. The name of a WebMVC assembly will match the Controller name of the triad and will be also used by the framework for providing to you an endpoint you will use for consuming the service.
 
 Although we can use the same name for the different MVC classes triad, the unique identification of a single class name still will be possible because WebMVC uses the **PHP namespaces** for encapsulating each class; this convention allows avoiding naming conflicts and the proliferation of names in complex projects. We will provide more details about using namespaces when they will be used for [managing subsystems](https://github.com/rcarvello/webmvcframework/wiki/Subsystems#subsystems-and-namespaces) for decomposing the system. 
 

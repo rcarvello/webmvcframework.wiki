@@ -1,5 +1,4 @@
 ## Introduction
-
 The architecture of WebMVC is designed by following the Separation of Concerns (SOC) design principle. 
 In the next section, we discuss the advantages deriving from SOC as well as by focusing on all possible organizational benefits due to the technologies separation provided by the framework.
 

@@ -1,4 +1,5 @@
 ## Introduction
+
 The code described in the [previous example](https://github.com/rcarvello/webmvcframework/wiki/View) shows in the browser the static web page designed in the file `home.html.tpl`. Now, consider the typical situation where you have to manage dynamic web pages.   
 In this section, we expose a structure for defining dynamic content by using some static entities designed into the Template. The static structure we are going to present will be later managed by the View for generating dynamic pages.
 

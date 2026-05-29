@@ -1,4 +1,5 @@
 ## Introduction
+
 WebMVC `framework\Model` extends PHP `\mysqli` class for a native interaction with MySQL. In this page, we will show you the basic steps for creating and connecting to a MySQL database as well as for the data retrieving.
 
 ## WebMVC and MySQL interaction

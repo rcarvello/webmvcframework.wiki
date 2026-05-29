@@ -1,4 +1,5 @@
 ## Introduction
+
 You are going to learn how fast is to start coding with the WebMVC framework.   
 We have already discussed the role of the Controller in the MVC design pattern [here](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC#understanding-controller).
 As follow of that, for designing and implementing your first application you only need a basic knowledge of OOP programming for writing special classes: the Controllers. In fact, by writing a Controller, also equipped with some public methods, WebMVC will enable you to instantiate and execute it's logic, simply by typing special HTTP requests from your browser. 

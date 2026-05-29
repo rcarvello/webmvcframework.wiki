@@ -1,5 +1,4 @@
 ## Introduction
-
 You can configure WebMVC to use customized options such as setting the directories for storing your controllers, models, views, and template, configure security options and much more.
 
 In this section, we will clarify these details to permit you to understand any configuration option.

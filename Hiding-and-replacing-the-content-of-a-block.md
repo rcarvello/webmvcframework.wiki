@@ -1,4 +1,5 @@
 ## Introduction 
+
 In the [previous page](https://github.com/rcarvello/webmvcframework/wiki/Handling-blocks), you learned how to dynamically generate content by repeating and valorizing many times a static content of a block. Another interesting feature you can do with a block is the capability to hide or to replace its content.
 
 ## Hiding and replacing the content of a block
