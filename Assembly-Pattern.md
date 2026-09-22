@@ -102,7 +102,7 @@ What distinguishes the Assembly Pattern from any one of these individually is th
 
 Because an Assembly's shape is a known, enumerable schema (§4.2), it becomes possible to build tooling that operates on whole Assemblies mechanically, rather than on individual files.
 
-### 8.1 `export-namespace`
+### 8.1 `export-namespace` (partially developed)
 
 Given a namespace, walks every known slot's `{resource_root}/{namespace}` directory and copies (or deletes, in `--clean` mode) everything found, into a distributable `exports/` tree with the same structure. Since it iterates over *namespaces* rather than individual Assembly names, it operates one level above a single Assembly — it exports every Assembly living in that namespace at once.
 
