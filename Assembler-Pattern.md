@@ -1,10 +1,8 @@
-# The Assembly Pattern
-
 *Architectural concept — WebMVC Framework*
 
 ## 1. Overview
 
-The **Assembly Pattern** is the organizing principle by which WebMVC Framework groups every artifact belonging to a single logical feature — controller, model, view, template, language resources, client-side assets, and more — into one cohesive, addressable unit, without requiring any explicit wiring code.
+The **Assembler Pattern** is the organising principle by which WebMVC Framework groups every artifact belonging to a single logical feature — controller, model, view, template, language resources, client-side assets, and more — into one cohesive, addressable unit, without requiring any explicit wiring code.
 
 An Assembly is identified by exactly one **identity key**: the pair `(namespace, name)`. Every file that participates in that Assembly is located by the framework purely through a path convention built from that key — never through configuration files, dependency injection containers, or manual `require`/`include` statements.
 
@@ -14,7 +12,7 @@ In short: **the naming convention is not cosmetic — it is the binding mechanis
 
 Traditional layered architectures organize code *by technical layer first* (all controllers together, all models together, all views together). This makes a single logical feature — e.g. "Product" — scattered across many top-level folders, discoverable only by knowing (or grepping for) its name in each one.
 
-The Assembly Pattern keeps the layer-first folder structure (for consistency with the rest of the framework's routing and autoloading conventions) but makes the **name** the true unit of cohesion. A developer — or a tool — that knows `(store, Product)` can deterministically enumerate every artifact that belongs to that feature, across every layer, without inspecting any code.
+The Assembler Pattern keeps the layer-first folder structure (for consistency with the rest of the framework's routing and autoloading conventions) but makes the **name** the true unit of cohesion. A developer — or a tool — that knows `(store, Product)` can deterministically enumerate every artifact that belongs to that feature, across every layer, without inspecting any code.
 
 This gives the framework three properties for free:
 - **Discoverability** — any artifact belonging to an Assembly can be found by pattern alone.
@@ -65,7 +63,7 @@ This table is not exhaustive by design — it is the current, enumerable schema,
 
 ## 5. Path Resolution Rule
 
-Every slot follows the same generalized template:
+Every slot follows the same generalised template:
 
 ```
 {resource_root}/{optional_resource_subpath}/{namespace}/{Name}{slot_extension}
@@ -89,14 +87,14 @@ No Assembly is ever "registered" anywhere — its existence is entirely inferred
 
 ## 7. Relationship to Established Patterns
 
-The Assembly Pattern is not a single textbook pattern but a deliberate combination of ideas from several:
+The Assembler Pattern is not a single textbook pattern but a deliberate combination of ideas from several:
 
 - **Convention over Configuration** (Ruby on Rails lineage) — but applied *across multiple layers simultaneously* under one shared key, rather than to a single layer (e.g. table→model naming).
 - **Vertical Slice / Feature-Oriented Architecture** — the true unit of organization is the feature (`Product`), not the technical layer, even though the physical folder structure remains layer-first for consistency with routing/autoloading.
 - **Page Controller pattern** — extended to bundle the view and template as first-class members of the same unit, rather than the controller alone.
 - **Open/Closed resource schema** — similar in spirit to plugin/extension architectures, where new "slot types" can be introduced without modifying the resolution mechanism itself.
 
-What distinguishes the Assembly Pattern from any one of these individually is that the binding key is shared across an *open-ended* set of resource types, not a fixed set of layers.
+What distinguishes the Assembler Pattern from any one of these individually is that the binding key is shared across an *open-ended* set of resource types, not a fixed set of layers.
 
 ## 8. Tooling Around Assemblies
 
