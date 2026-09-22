@@ -85,7 +85,7 @@ Finally, we can use the endpoint `http:/server/home` for running the controller 
 Note that the convention we discussed so far, of using a single name for all the main parts of MVC assembly, is not mandatory. If you prefer you can also decide to name classes and templates by using the traditional suffixes, eg. `HomeController.php`, `HomeModel.php`, `HomeView.php` and `home_template.html.tpl`    
 
 ## Insights on the Assembler Pattern of PHP Web MVC Framework
-Read more about the *Architectural concept — WebMVC Framework* [The Assembler Pattern in Web MVC](https://github.com/rcarvello/webmvcframework/wiki/Assembly-Pattern).
+Read more about the *Architectural concept — WebMVC Framework* [The Assembler Pattern in Web MVC](https://github.com/rcarvello/webmvcframework/wiki/Assembler-Pattern).
 
 ## Summary
 We covered the basic concepts you need to understand before using the WebMVC framework to develop an application.
