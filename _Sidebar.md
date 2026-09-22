@@ -5,7 +5,7 @@
    1. [Apache mod rewrite](https://github.com/rcarvello/webmvcframework/wiki/Configuring-apache-mod-rewrite)
    2. [Options](https://github.com/rcarvello/webmvcframework/wiki/Advanced-configuration)
 3. [Understanding WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Understanding-WebMVC)
-   1. [Assembly Pattern of WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Assemply-pattern)
+   1. [Assembly Pattern of WebMVC](https://github.com/rcarvello/webmvcframework/wiki/Assembly-pattern)
 ## Basic concepts
 4. [Controller](https://github.com/rcarvello/webmvcframework/wiki/Controller)
    1. [Handling of HTTP Request Methods](https://github.com/rcarvello/webmvcframework/wiki/Handling-of-HTTP-Request-Methods)
